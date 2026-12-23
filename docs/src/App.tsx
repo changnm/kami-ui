@@ -1,4 +1,4 @@
-import { Button, Kbd, Sheet, SheetContent, SheetHeader, SheetTitle, SheetTrigger, cn, useTheme } from '@nmeowt/kami-ui';
+import { Button, buttonVariants, Kbd, Sheet, SheetContent, SheetHeader, SheetTitle, SheetTrigger, cn, useTheme } from '@nmeowt/kami-ui';
 import { CommandDialog, Command, CommandEmpty, CommandGroup, CommandInput, CommandItem, CommandList } from '@nmeowt/kami-ui/command';
 import { Menu, Moon, Search, Sun } from 'lucide-react';
 import { useEffect, useState, useSyncExternalStore } from 'react';
@@ -12,6 +12,7 @@ import { Components } from './pages/components.tsx';
 import { DocsNav, DocsPage, useNav } from './pages/docs.tsx';
 import { Home } from './pages/home.tsx';
 import { Themes } from './pages/themes.tsx';
+import { GITHUB, GitHubIcon, NPM, NpmIcon } from './links.tsx';
 
 const PAGES = { home: Home, components: Components, blocks: Blocks, themes: Themes };
 
@@ -83,6 +84,8 @@ export function App() {
           <div className="ml-auto flex items-center gap-1">
             <Button variant="outline" size="sm" onClick={() => setSearch(true)} className="text-muted-foreground"><Search /><span className="max-sm:sr-only">{t('Search', 'Tìm kiếm')}</span><Kbd className="max-sm:hidden">⌘K</Kbd></Button>
             <Button variant="ghost" size="icon" lang={locale === 'en' ? 'vi' : 'en'} aria-label={t('Chuyển sang tiếng Việt', 'Switch to English')} onClick={() => setLocale(locale === 'en' ? 'vi' : 'en')}><Flag locale={locale === 'en' ? 'vi' : 'en'} /></Button>
+            <a href={GITHUB} target="_blank" rel="noreferrer" aria-label="GitHub" className={cn(buttonVariants({ variant: 'ghost', size: 'icon' }), 'max-sm:hidden')}><GitHubIcon /></a>
+            <a href={NPM} target="_blank" rel="noreferrer" aria-label="npm" className={cn(buttonVariants({ variant: 'ghost', size: 'icon' }), 'max-sm:hidden')}><NpmIcon /></a>
             <Button variant="ghost" size="icon" aria-label={dark ? t('Light theme', 'Giao diện sáng') : t('Dark theme', 'Giao diện tối')} onClick={() => setTheme(dark ? 'light' : 'dark')}>{dark ? <Sun /> : <Moon />}</Button>
           </div>
         </div>
@@ -104,7 +107,7 @@ export function App() {
 
       <main className="flex-1">{Page ? <Page /> : <DocsPage id={id} />}</main>
 
-      <footer className="border-t py-6 text-center text-muted-foreground">Kami UI {pkg.version} · {t('The KamiMind UI library', 'Thư viện giao diện của KamiMind')}</footer>
+      <footer className="border-t py-6 text-center text-muted-foreground">Kami UI {pkg.version} · {t('The KamiMind UI library', 'Thư viện giao diện của KamiMind')} · <a href={GITHUB} target="_blank" rel="noreferrer" className="focus-ring rounded-sm underline-offset-4 hover:underline">GitHub</a> · <a href={NPM} target="_blank" rel="noreferrer" className="focus-ring rounded-sm underline-offset-4 hover:underline">npm</a></footer>
     </div>
   );
 }

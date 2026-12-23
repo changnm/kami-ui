@@ -1,6 +1,6 @@
 {
   "name": "@nmeowt/kami-ui",
-  "version": "0.4.0",
+  "version": "0.4.1",
   "description": "React component library built on Base UI and Tailwind CSS: themable with one variable, with chat, media and slide components",
   "license": "MIT",
   "repository": {
@@ -134,7 +134,7 @@
   "publishConfig": {
     "access": "public"
   },
-  "homepage": "https://github.com/changnm/kami-ui#readme",
+  "homepage": "https://kami-ui-nmeowt.vercel.app",
   "bugs": {
     "url": "https://github.com/changnm/kami-ui/issues"
   }

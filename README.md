@@ -13,6 +13,12 @@
   <img src="https://img.shields.io/badge/types-included-3178c6" alt="TypeScript types included">
 </p>
 
+<p align="center">
+  <a href="https://kami-ui-nmeowt.vercel.app"><b>Live demo and docs</b></a> ·
+  <a href="https://github.com/changnm/kami-ui">GitHub</a> ·
+  <a href="https://www.npmjs.com/package/@nmeowt/kami-ui">npm</a>
+</p>
+
 ## Features
 
 - **Accessible primitives.** Keyboard, focus, overlays and screen reader support come from Base UI.

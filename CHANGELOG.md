@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.4.1
+
+- Added links to the live demo and docs, GitHub and npm; `homepage` now points to the docs site.
+- The docs site has GitHub and npm links, and a Vercel config.
+- Fixed the dark mode `Switch` example in the docs.
+
 ## 0.4.0
 
 First release.
