@@ -1,4 +1,4 @@
-import { DropdownMenuItem, UserMenu, toast } from '@kami/ui';
+import { DropdownMenuItem, UserMenu, toast } from 'kami-ui';
 
 export default function Demo() {
   return (

@@ -1,4 +1,4 @@
-import { Button, ChatMessage, ChatMessages, ChatSuggestions } from '@kami/ui';
+import { Button, ChatMessage, ChatMessages, ChatSuggestions } from 'kami-ui';
 import { useState } from 'react';
 
 export default function Demo() {

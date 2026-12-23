@@ -1,4 +1,4 @@
-import { SlideFrame } from '@kami/ui';
+import { SlideFrame } from 'kami-ui';
 
 export type Theme = { id: string; name: string; bg: string; ink: string; accent: string };
 

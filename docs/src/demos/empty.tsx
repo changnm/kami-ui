@@ -1,4 +1,4 @@
-import { Button, Empty, EmptyContent, EmptyDescription, EmptyHeader, EmptyTitle } from '@kami/ui';
+import { Button, Empty, EmptyContent, EmptyDescription, EmptyHeader, EmptyTitle } from 'kami-ui';
 
 export default function Demo() {
   return (

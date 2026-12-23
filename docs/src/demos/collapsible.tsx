@@ -1,4 +1,4 @@
-import { Button, Collapsible, CollapsibleContent, CollapsibleTrigger } from '@kami/ui';
+import { Button, Collapsible, CollapsibleContent, CollapsibleTrigger } from 'kami-ui';
 
 export default function Demo() {
   return (

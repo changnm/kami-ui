@@ -1,4 +1,4 @@
-import { Button, Field, FieldDescription, FieldGroup, FieldLabel, Input, Label, Separator, Switch, Tabs, TabsContent, TabsList, TabsTrigger, toast } from '@kami/ui';
+import { Button, Field, FieldDescription, FieldGroup, FieldLabel, Input, Label, Separator, Switch, Tabs, TabsContent, TabsList, TabsTrigger, toast } from 'kami-ui';
 
 export default function Settings() {
   return (

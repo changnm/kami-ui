@@ -1,4 +1,4 @@
-import { Tabs, TabsContent, TabsList, TabsTrigger, buttonVariants, cn } from '@kami/ui';
+import { Tabs, TabsContent, TabsList, TabsTrigger, buttonVariants, cn } from 'kami-ui';
 import { ArrowLeft, ArrowRight } from 'lucide-react';
 import type { ComponentType } from 'react';
 import { Code } from '../code.tsx';
@@ -43,7 +43,7 @@ function ComponentBody({ doc }: { doc: Doc }) {
   const t = useT();
   const Demo = demos[`../demos/${doc.id}.tsx`];
   const source = sources[`../demos/${doc.id}.tsx`];
-  const from = source.match(/from '(@kami\/ui[^']*)'/)?.[1] ?? '@kami/ui';
+  const from = source.match(/from '(kami-ui[^']*)'/)?.[1] ?? 'kami-ui';
   return (
     <>
       <Tabs defaultValue="preview">

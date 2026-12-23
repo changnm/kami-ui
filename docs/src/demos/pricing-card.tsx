@@ -1,4 +1,4 @@
-import { Button, PricingCard } from '@kami/ui';
+import { Button, PricingCard } from 'kami-ui';
 
 export default function Demo() {
   return (

@@ -1,8 +1,8 @@
 import {
   Badge, Button, Card, CardContent, CardDescription, CardHeader, CardTitle, Sidebar, SidebarContent, SidebarGroup, SidebarGroupLabel,
   SidebarMenu, SidebarMenuButton, SidebarMenuItem, SidebarProvider, Table, TableBody, TableCell, TableHead, TableHeader, TableRow,
-} from '@kami/ui';
-import { ChartContainer, ChartTooltip, ChartTooltipContent } from '@kami/ui/chart';
+} from 'kami-ui';
+import { ChartContainer, ChartTooltip, ChartTooltipContent } from 'kami-ui/chart';
 import { CreditCard, Home, Users } from 'lucide-react';
 import { useState } from 'react';
 import { Bar, BarChart, XAxis } from 'recharts';

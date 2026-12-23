@@ -1,4 +1,4 @@
-import { Tabs, TabsContent, TabsList, TabsTrigger } from '@kami/ui';
+import { Tabs, TabsContent, TabsList, TabsTrigger } from 'kami-ui';
 
 export default function Demo() {
   return (

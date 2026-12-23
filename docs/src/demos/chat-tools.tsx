@@ -1,4 +1,4 @@
-import { ChatThinking, ChatTools, type ToolCall } from '@kami/ui';
+import { ChatThinking, ChatTools, type ToolCall } from 'kami-ui';
 
 const TOOLS: ToolCall[] = [
   { id: '1', name: 'search_docs', status: 'done', input: { query: 'pricing' }, output: { found: 3 } },

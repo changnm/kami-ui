@@ -1,4 +1,4 @@
-import { Button, Sheet, SheetContent, SheetHeader, SheetTitle, SheetTrigger } from '@kami/ui';
+import { Button, Sheet, SheetContent, SheetHeader, SheetTitle, SheetTrigger } from 'kami-ui';
 
 export default function Demo() {
   return (

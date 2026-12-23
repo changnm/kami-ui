@@ -1,4 +1,4 @@
-import { Pagination, PaginationContent, PaginationItem, PaginationLink } from '@kami/ui';
+import { Pagination, PaginationContent, PaginationItem, PaginationLink } from 'kami-ui';
 
 export default function Demo() {
   return (

@@ -1,4 +1,4 @@
-import { Checkbox, Label } from '@kami/ui';
+import { Checkbox, Label } from 'kami-ui';
 
 export default function Demo() {
   return (

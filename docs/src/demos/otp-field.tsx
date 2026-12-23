@@ -1,4 +1,4 @@
-import { OtpField, toast } from '@kami/ui';
+import { OtpField, toast } from 'kami-ui';
 
 export default function Demo() {
   return (

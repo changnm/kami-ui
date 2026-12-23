@@ -1,4 +1,4 @@
-import { Button, Tooltip, TooltipContent, TooltipTrigger } from '@kami/ui';
+import { Button, Tooltip, TooltipContent, TooltipTrigger } from 'kami-ui';
 
 export default function Demo() {
   return (

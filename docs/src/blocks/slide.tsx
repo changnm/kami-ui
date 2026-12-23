@@ -1,8 +1,8 @@
 import {
   Button, ColorPicker, DeckCard, GenerationProgress, OutlineEditor, PanelSection, PromptInput, SlideFrame, SlidePresenter,
   SlideRail, TemplatePicker, Textarea, ZoomControl, moveItem, useElementSize, useIsMobile,
-} from '@kami/ui';
-import { ChartDialog, SlideChart, type SlideChartData } from '@kami/ui/chart-dialog';
+} from 'kami-ui';
+import { ChartDialog, SlideChart, type SlideChartData } from 'kami-ui/chart-dialog';
 import { ArrowLeft, ChartColumn, Play } from 'lucide-react';
 import { useEffect, useState } from 'react';
 import { SLIDES, Slide, THEMES } from './sample-slides.tsx';

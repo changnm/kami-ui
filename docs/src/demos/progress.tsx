@@ -1,4 +1,4 @@
-import { Progress } from '@kami/ui';
+import { Progress } from 'kami-ui';
 
 export default function Demo() {
   return (

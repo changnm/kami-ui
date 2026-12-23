@@ -1,4 +1,4 @@
-import { Skeleton } from '@kami/ui';
+import { Skeleton } from 'kami-ui';
 
 export default function Demo() {
   return (

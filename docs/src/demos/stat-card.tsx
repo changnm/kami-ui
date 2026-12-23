@@ -1,4 +1,4 @@
-import { StatCard } from '@kami/ui';
+import { StatCard } from 'kami-ui';
 import { Users, Wallet } from 'lucide-react';
 
 export default function Demo() {

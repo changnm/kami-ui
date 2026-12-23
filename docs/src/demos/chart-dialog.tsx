@@ -1,5 +1,5 @@
-import { Button } from '@kami/ui';
-import { ChartDialog, DEFAULT_CHART, SlideChart } from '@kami/ui/chart-dialog';
+import { Button } from 'kami-ui';
+import { ChartDialog, DEFAULT_CHART, SlideChart } from 'kami-ui/chart-dialog';
 import { useState } from 'react';
 
 export default function Demo() {

@@ -6,7 +6,7 @@ The shared component library for KamiMind products, **built on [Base UI](https:/
 :root { --brand: #7048e8; }
 ```
 
-It also ships chat UI (`ChatMessages`, `PromptInput`…), conversation history for the sidebar and motion effects. `calendar`, `carousel`, `chart`, `command` and `markdown` are imported from subpaths, for example `@kami/ui/chart`.
+It also ships chat UI (`ChatMessages`, `PromptInput`…), conversation history for the sidebar and motion effects. `calendar`, `carousel`, `chart`, `command` and `markdown` are imported from subpaths, for example `kami-ui/chart`.
 
 ## Internationalization
 

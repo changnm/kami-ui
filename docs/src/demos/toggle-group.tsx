@@ -1,4 +1,4 @@
-import { ToggleGroup, ToggleGroupItem } from '@kami/ui';
+import { ToggleGroup, ToggleGroupItem } from 'kami-ui';
 import { AlignCenter, AlignLeft, AlignRight } from 'lucide-react';
 
 export default function Demo() {

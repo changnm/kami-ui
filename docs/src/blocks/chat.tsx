@@ -1,8 +1,8 @@
 import {
   ArtifactCard, ArtifactPanel, ArtifactSplit, Button, ChatMessage, ChatMessages, ChatSuggestions, ChatThinking, ChatTyping, ConversationList, CopyButton, PromptInput,
   Sidebar, SidebarContent, SidebarHeader, SidebarInset, SidebarProvider, SidebarTrigger, TextLoop, useSidebar, type Artifact, type Conversation,
-} from '@kami/ui';
-import { Markdown } from '@kami/ui/markdown';
+} from 'kami-ui';
+import { Markdown } from 'kami-ui/markdown';
 import { SquarePen } from 'lucide-react';
 import { useEffect, useRef, useState } from 'react';
 import { LANDING_HTML } from './sample-artifact.ts';

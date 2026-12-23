@@ -1,4 +1,4 @@
-import { Tabs, TabsContent, TabsList, TabsTrigger } from '@kami/ui';
+import { Tabs, TabsContent, TabsList, TabsTrigger } from 'kami-ui';
 import Dashboard from '../blocks/dashboard.tsx';
 import chatCode from '../blocks/chat.tsx?raw';
 import dashboardCode from '../blocks/dashboard.tsx?raw';

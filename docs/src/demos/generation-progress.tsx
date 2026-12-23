@@ -1,4 +1,4 @@
-import { Button, GenerationProgress } from '@kami/ui';
+import { Button, GenerationProgress } from 'kami-ui';
 import { useState } from 'react';
 
 const STEPS = ['Reading the document', 'Outlining', 'Writing content'];

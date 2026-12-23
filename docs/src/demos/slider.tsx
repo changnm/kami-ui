@@ -1,4 +1,4 @@
-import { Slider } from '@kami/ui';
+import { Slider } from 'kami-ui';
 
 export default function Demo() {
   return (

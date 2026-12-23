@@ -1,4 +1,4 @@
-import { SlideRail, moveItem } from '@kami/ui';
+import { SlideRail, moveItem } from 'kami-ui';
 import { useState } from 'react';
 import { SLIDES, Slide } from '../blocks/sample-slides.tsx';
 

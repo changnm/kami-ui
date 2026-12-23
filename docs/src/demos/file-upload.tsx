@@ -1,4 +1,4 @@
-import { Dropzone, FileItem } from '@kami/ui';
+import { Dropzone, FileItem } from 'kami-ui';
 import { useState } from 'react';
 
 export default function Demo() {

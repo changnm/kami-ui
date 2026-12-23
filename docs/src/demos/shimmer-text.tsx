@@ -1,4 +1,4 @@
-import { ShimmerText } from '@kami/ui';
+import { ShimmerText } from 'kami-ui';
 
 export default function Demo() {
   return (

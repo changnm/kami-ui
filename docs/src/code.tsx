@@ -1,4 +1,4 @@
-import { CodeBlock } from '@kami/ui';
+import { CodeBlock } from 'kami-ui';
 
 export function Code({ code, filename }: { code: string; filename?: string }) {
   const text = code.trim();

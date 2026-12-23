@@ -1,4 +1,4 @@
-import { OutlineEditor, type OutlineItem } from '@kami/ui';
+import { OutlineEditor, type OutlineItem } from 'kami-ui';
 import { useState } from 'react';
 
 export default function Demo() {

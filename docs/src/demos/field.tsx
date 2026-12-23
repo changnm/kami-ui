@@ -1,4 +1,4 @@
-import { Field, FieldDescription, FieldError, FieldGroup, FieldLabel, Input } from '@kami/ui';
+import { Field, FieldDescription, FieldError, FieldGroup, FieldLabel, Input } from 'kami-ui';
 
 export default function Demo() {
   return (

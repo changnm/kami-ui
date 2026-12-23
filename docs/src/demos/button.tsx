@@ -1,4 +1,4 @@
-import { Button } from '@kami/ui';
+import { Button } from 'kami-ui';
 import { Copy } from 'lucide-react';
 
 export default function Demo() {

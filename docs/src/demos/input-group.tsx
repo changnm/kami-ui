@@ -1,4 +1,4 @@
-import { InputGroup, InputGroupAddon, InputGroupInput } from '@kami/ui';
+import { InputGroup, InputGroupAddon, InputGroupInput } from 'kami-ui';
 import { Search } from 'lucide-react';
 
 export default function Demo() {

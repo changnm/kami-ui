@@ -1,8 +1,12 @@
 {
-  "name": "@kami/ui",
+  "name": "kami-ui",
   "version": "0.4.0",
   "description": "Shared UI library for Kami products, built on Base UI",
-  "license": "UNLICENSED",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/changnm/kami-ui.git"
+  },
   "type": "module",
   "sideEffects": [
     "*.css"
@@ -121,6 +125,6 @@
     "kami"
   ],
   "publishConfig": {
-    "access": "restricted"
+    "access": "public"
   }
 }

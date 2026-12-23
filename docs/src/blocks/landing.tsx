@@ -1,4 +1,4 @@
-import { Accordion, AccordionContent, AccordionItem, AccordionTrigger, Button, Marquee, NumberTicker, Reveal, ShimmerText } from '@kami/ui';
+import { Accordion, AccordionContent, AccordionItem, AccordionTrigger, Button, Marquee, NumberTicker, Reveal, ShimmerText } from 'kami-ui';
 import { ArrowRight, Languages, Music, Video } from 'lucide-react';
 
 const FEATURES = [[Video, 'Video', 'Turn a description into a short video.'], [Music, 'Music', 'Background tracks to match the mood.'], [Languages, 'Translation', 'Keeps your document formatting.']] as const;

@@ -1,4 +1,4 @@
-import { ChatMessage, ChatTyping, CopyButton } from '@kami/ui';
+import { ChatMessage, ChatTyping, CopyButton } from 'kami-ui';
 
 const ANSWER = 'Sure, here are three short title ideas for your video.';
 

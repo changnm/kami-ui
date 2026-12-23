@@ -1,4 +1,4 @@
-import { Button, Popover, PopoverContent, PopoverTrigger } from '@kami/ui';
+import { Button, Popover, PopoverContent, PopoverTrigger } from 'kami-ui';
 
 export default function Demo() {
   return (

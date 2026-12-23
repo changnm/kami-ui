@@ -1,4 +1,4 @@
-import { Button, PricingCard, ToggleGroup, ToggleGroupItem, toast } from '@kami/ui';
+import { Button, PricingCard, ToggleGroup, ToggleGroupItem, toast } from 'kami-ui';
 import { useState } from 'react';
 
 // Prices and features are sample data.

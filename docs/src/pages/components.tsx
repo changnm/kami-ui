@@ -1,4 +1,4 @@
-import { Input } from '@kami/ui';
+import { Input } from 'kami-ui';
 import { useState, type ComponentType } from 'react';
 import { DOCS, GROUP_VI } from '../content.ts';
 import { useDocsLocale, useT } from '../locale.ts';

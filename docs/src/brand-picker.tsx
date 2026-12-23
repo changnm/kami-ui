@@ -1,4 +1,4 @@
-import { cn } from '@kami/ui';
+import { cn } from 'kami-ui';
 import { BRANDS, setBrand, useBrand } from './brand.ts';
 import { useT } from './locale.ts';
 

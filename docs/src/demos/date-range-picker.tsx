@@ -1,4 +1,4 @@
-import { DateRangePicker, type DateRange } from '@kami/ui/date-range-picker';
+import { DateRangePicker, type DateRange } from 'kami-ui/date-range-picker';
 import { useState } from 'react';
 
 export default function Demo() {

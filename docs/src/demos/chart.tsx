@@ -1,4 +1,4 @@
-import { CHART_CATEGORIES, CHART_TYPE_NAMES, ChartTypeIcon, DEFAULT_CHART, SlideChart, type SlideChartType } from '@kami/ui/chart-dialog';
+import { CHART_CATEGORIES, CHART_TYPE_NAMES, ChartTypeIcon, DEFAULT_CHART, SlideChart, type SlideChartType } from 'kami-ui/chart-dialog';
 import { useState } from 'react';
 
 export default function Demo() {

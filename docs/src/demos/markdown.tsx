@@ -1,4 +1,4 @@
-import { Markdown } from '@kami/ui/markdown';
+import { Markdown } from 'kami-ui/markdown';
 
 const TEXT = `### Plan
 - **Scene 1:** opening

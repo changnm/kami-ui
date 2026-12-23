@@ -1,4 +1,4 @@
-import { Button, toast } from '@kami/ui';
+import { Button, toast } from 'kami-ui';
 
 export default function Demo() {
   return (

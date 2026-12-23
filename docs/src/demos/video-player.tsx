@@ -1,4 +1,4 @@
-import { VideoPlayer } from '@kami/ui';
+import { VideoPlayer } from 'kami-ui';
 // Sample video for the docs site. In your app, pass your own video URL to `src`.
 import sample from './sample.mp4';
 

@@ -1,4 +1,4 @@
-import { Badge } from '@kami/ui';
+import { Badge } from 'kami-ui';
 
 export default function Demo() {
   return (

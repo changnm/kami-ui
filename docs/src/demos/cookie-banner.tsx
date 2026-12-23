@@ -1,4 +1,4 @@
-import { CookieBanner } from '@kami/ui';
+import { CookieBanner } from 'kami-ui';
 import { useState } from 'react';
 
 export default function Demo() {

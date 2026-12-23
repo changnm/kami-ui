@@ -1,4 +1,4 @@
-import { Badge, Marquee } from '@kami/ui';
+import { Badge, Marquee } from 'kami-ui';
 
 export default function Demo() {
   return (

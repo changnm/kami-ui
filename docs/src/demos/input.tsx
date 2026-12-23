@@ -1,4 +1,4 @@
-import { Input } from '@kami/ui';
+import { Input } from 'kami-ui';
 
 export default function Demo() {
   return (

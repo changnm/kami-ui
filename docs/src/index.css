@@ -1,6 +1,6 @@
 @import "tailwindcss";
-@import "@kami/ui/theme.css";
-@import "@kami/ui/fonts.css";
+@import "kami-ui/theme.css";
+@import "kami-ui/fonts.css";
 
 #root { isolation: isolate; }
 html { scroll-behavior: auto; }

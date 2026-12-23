@@ -1,11 +1,11 @@
-import { Button, buttonVariants, toast } from '@kami/ui';
+import { Button, buttonVariants, toast } from 'kami-ui';
 import { ArrowRight, Blocks, Copy, Layers, Palette } from 'lucide-react';
 import { BrandPicker } from '../brand-picker.tsx';
 import { DOCS } from '../content.ts';
 import { useT } from '../locale.ts';
 import { Showcase } from '../showcase.tsx';
 
-const INSTALL = 'bun add @kami/ui';
+const INSTALL = 'bun add kami-ui';
 export function Home() {
   const t = useT();
   const features = [

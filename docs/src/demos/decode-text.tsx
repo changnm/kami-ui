@@ -1,4 +1,4 @@
-import { DecodeText } from '@kami/ui';
+import { DecodeText } from 'kami-ui';
 
 export default function Demo() {
   return (

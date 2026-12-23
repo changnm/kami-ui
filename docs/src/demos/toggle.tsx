@@ -1,4 +1,4 @@
-import { Toggle } from '@kami/ui';
+import { Toggle } from 'kami-ui';
 import { Bold } from 'lucide-react';
 
 export default function Demo() {

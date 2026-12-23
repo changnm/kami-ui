@@ -1,4 +1,4 @@
-import { NumberTicker } from '@kami/ui';
+import { NumberTicker } from 'kami-ui';
 
 export default function Demo() {
   return (

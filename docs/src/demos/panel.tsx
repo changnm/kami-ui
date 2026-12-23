@@ -1,4 +1,4 @@
-import { Input, PanelSection, PropertyRow } from '@kami/ui';
+import { Input, PanelSection, PropertyRow } from 'kami-ui';
 
 export default function Demo() {
   return (

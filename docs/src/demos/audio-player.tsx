@@ -1,4 +1,4 @@
-import { AudioPlayer } from '@kami/ui';
+import { AudioPlayer } from 'kami-ui';
 
 // Generate a 24-second WAV clip so the demo needs no external file.
 function tone() {

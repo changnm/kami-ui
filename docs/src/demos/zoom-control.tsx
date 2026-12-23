@@ -1,4 +1,4 @@
-import { ZoomControl } from '@kami/ui';
+import { ZoomControl } from 'kami-ui';
 import { useState } from 'react';
 
 export default function Demo() {

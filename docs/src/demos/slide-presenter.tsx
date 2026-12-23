@@ -1,4 +1,4 @@
-import { Button, SlidePresenter } from '@kami/ui';
+import { Button, SlidePresenter } from 'kami-ui';
 import { useState } from 'react';
 import { SLIDES, Slide } from '../blocks/sample-slides.tsx';
 
