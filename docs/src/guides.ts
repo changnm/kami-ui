@@ -73,7 +73,7 @@ export default defineConfig({
 
 export function ThemeSwitch() {
   const [theme, setTheme] = useTheme();
-  return <Switch label="Dark mode" checked={theme === 'dark'} onChange={(on) => setTheme(on ? 'dark' : 'light')} />;
+  return <Switch aria-label="Dark mode" checked={theme === 'dark'} onCheckedChange={(on) => setTheme(on ? 'dark' : 'light')} />;
 }` },
       { p: 'The choice is stored in localStorage under kami-theme. Put this in head to avoid a color flash on load:' },
       { lang: 'html', code: `<script>
@@ -179,7 +179,7 @@ export default defineConfig({
 
 export function ThemeSwitch() {
   const [theme, setTheme] = useTheme();
-  return <Switch label="Giao diện tối" checked={theme === 'dark'} onChange={(on) => setTheme(on ? 'dark' : 'light')} />;
+  return <Switch aria-label="Giao diện tối" checked={theme === 'dark'} onCheckedChange={(on) => setTheme(on ? 'dark' : 'light')} />;
 }` },
       { p: 'Lựa chọn được lưu trong localStorage với key kami-theme. Đặt đoạn sau trong thẻ head để không nháy màu khi tải trang:' },
       { lang: 'html', code: `<script>
