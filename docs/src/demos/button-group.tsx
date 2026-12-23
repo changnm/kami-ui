@@ -1,4 +1,4 @@
-import { Button, ButtonGroup } from 'kami-ui';
+import { Button, ButtonGroup } from '@nmeowt/kami-ui';
 
 export default function Demo() {
   return (

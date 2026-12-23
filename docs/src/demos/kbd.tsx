@@ -1,4 +1,4 @@
-import { Kbd, KbdGroup } from 'kami-ui';
+import { Kbd, KbdGroup } from '@nmeowt/kami-ui';
 
 export default function Demo() {
   return (

@@ -1,4 +1,4 @@
-import { TemplatePicker } from 'kami-ui';
+import { TemplatePicker } from '@nmeowt/kami-ui';
 import { useState } from 'react';
 import { Slide, THEMES } from '../blocks/sample-slides.tsx';
 

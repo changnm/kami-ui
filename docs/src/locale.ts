@@ -1,4 +1,4 @@
-import type { Locale } from 'kami-ui';
+import type { Locale } from '@nmeowt/kami-ui';
 import { useSyncExternalStore } from 'react';
 
 const KEY = 'kami-docs-locale';

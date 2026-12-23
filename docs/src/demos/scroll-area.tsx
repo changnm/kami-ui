@@ -1,4 +1,4 @@
-import { ScrollArea } from 'kami-ui';
+import { ScrollArea } from '@nmeowt/kami-ui';
 
 export default function Demo() {
   return (

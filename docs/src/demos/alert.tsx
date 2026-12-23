@@ -1,4 +1,4 @@
-import { Alert, AlertDescription, AlertTitle } from 'kami-ui';
+import { Alert, AlertDescription, AlertTitle } from '@nmeowt/kami-ui';
 import { Info } from 'lucide-react';
 
 export default function Demo() {

@@ -1,4 +1,4 @@
-import { Combobox, ComboboxContent, ComboboxEmpty, ComboboxInput, ComboboxItem, ComboboxList } from 'kami-ui';
+import { Combobox, ComboboxContent, ComboboxEmpty, ComboboxInput, ComboboxItem, ComboboxList } from '@nmeowt/kami-ui';
 
 const CITIES = ['Hanoi', 'Da Nang', 'Ho Chi Minh City', 'Can Tho'];
 

@@ -1,4 +1,4 @@
-import { Separator } from 'kami-ui';
+import { Separator } from '@nmeowt/kami-ui';
 
 export default function Demo() {
   return (

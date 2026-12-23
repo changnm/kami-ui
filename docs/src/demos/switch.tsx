@@ -1,4 +1,4 @@
-import { Label, Switch } from 'kami-ui';
+import { Label, Switch } from '@nmeowt/kami-ui';
 
 export default function Demo() {
   return (

@@ -3,7 +3,7 @@
   "configVersion": 1,
   "workspaces": {
     "": {
-      "name": "kami-ui",
+      "name": "@nmeowt/kami-ui",
       "dependencies": {
         "@base-ui/react": "^1.10.0",
         "@fontsource/be-vietnam-pro": "^5.3.1",

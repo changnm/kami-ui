@@ -1,4 +1,4 @@
-import { Calendar, type DateRange } from 'kami-ui/calendar';
+import { Calendar, type DateRange } from '@nmeowt/kami-ui/calendar';
 import { useState } from 'react';
 
 const later = (days: number) => new Date(Date.now() + days * 86_400_000);

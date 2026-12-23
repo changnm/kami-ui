@@ -1,4 +1,4 @@
-import { ThemeSelector } from 'kami-ui';
+import { ThemeSelector } from '@nmeowt/kami-ui';
 
 export default function Demo() {
   return (

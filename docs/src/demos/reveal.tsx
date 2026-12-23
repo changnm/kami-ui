@@ -1,4 +1,4 @@
-import { Button, Reveal } from 'kami-ui';
+import { Button, Reveal } from '@nmeowt/kami-ui';
 import { useState } from 'react';
 
 export default function Demo() {

@@ -1,4 +1,4 @@
-import { Button, ConfirmDialog, toast } from 'kami-ui';
+import { Button, ConfirmDialog, toast } from '@nmeowt/kami-ui';
 
 export default function Demo() {
   return (

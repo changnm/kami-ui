@@ -1,4 +1,4 @@
-import { Feedback, toast } from 'kami-ui';
+import { Feedback, toast } from '@nmeowt/kami-ui';
 
 export default function Demo() {
   return (

@@ -1,4 +1,4 @@
-import { KamiProvider } from 'kami-ui';
+import { KamiProvider } from '@nmeowt/kami-ui';
 import { StrictMode } from 'react';
 import { createRoot } from 'react-dom/client';
 import { App } from './App.tsx';

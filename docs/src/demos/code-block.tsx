@@ -1,7 +1,7 @@
-import { CodeBlock } from 'kami-ui';
+import { CodeBlock } from '@nmeowt/kami-ui';
 
 export default function Demo() {
-  const code = `import { Button } from 'kami-ui';
+  const code = `import { Button } from '@nmeowt/kami-ui';
 
 // The app's primary button.
 export function Save({ onSave }: { onSave: () => Promise<void> }) {

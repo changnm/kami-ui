@@ -1,5 +1,5 @@
 {
   "extends": "../tsconfig.json",
-  "compilerOptions": { "types": ["vite/client"], "paths": { "kami-ui": ["../src/index.ts"], "kami-ui/*": ["../src/*.tsx"] } },
+  "compilerOptions": { "types": ["vite/client"], "paths": { "@nmeowt/kami-ui": ["../src/index.ts"], "@nmeowt/kami-ui/*": ["../src/*.tsx"] } },
   "include": ["src"]
 }

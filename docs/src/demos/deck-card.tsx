@@ -1,4 +1,4 @@
-import { DeckCard, toast } from 'kami-ui';
+import { DeckCard, toast } from '@nmeowt/kami-ui';
 import { Slide } from '../blocks/sample-slides.tsx';
 
 export default function Demo() {

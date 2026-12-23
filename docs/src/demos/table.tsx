@@ -1,4 +1,4 @@
-import { Table, TableBody, TableCell, TableHead, TableHeader, TableRow } from 'kami-ui';
+import { Table, TableBody, TableCell, TableHead, TableHeader, TableRow } from '@nmeowt/kami-ui';
 
 export default function Demo() {
   return (

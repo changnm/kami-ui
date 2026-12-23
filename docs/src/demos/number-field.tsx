@@ -1,4 +1,4 @@
-import { NumberField } from 'kami-ui';
+import { NumberField } from '@nmeowt/kami-ui';
 import { useState } from 'react';
 
 export default function Demo() {

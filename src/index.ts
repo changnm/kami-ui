@@ -1,4 +1,4 @@
-// calendar, carousel, chart, command, date-range-picker, image-crop, markdown cần thư viện riêng, import qua subpath: kami-ui/chart
+// calendar, carousel, chart, command, date-range-picker, image-crop, markdown cần thư viện riêng, import qua subpath: @nmeowt/kami-ui/chart
 export * from "./cn.ts"
 export * from "./button.tsx"
 export * from "./button-group.tsx"

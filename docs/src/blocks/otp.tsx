@@ -1,4 +1,4 @@
-import { Button, Card, CardContent, CardDescription, CardHeader, CardTitle, OtpField, toast } from 'kami-ui';
+import { Button, Card, CardContent, CardDescription, CardHeader, CardTitle, OtpField, toast } from '@nmeowt/kami-ui';
 import { useState } from 'react';
 
 export default function Otp() {

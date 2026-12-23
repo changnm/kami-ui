@@ -1,4 +1,4 @@
-import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from 'kami-ui';
+import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from '@nmeowt/kami-ui';
 
 const ITEMS = [{ value: 'vi', label: 'Vietnamese' }, { value: 'en', label: 'English' }];
 

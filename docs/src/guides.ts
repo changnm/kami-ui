@@ -1,4 +1,4 @@
-import type { Locale } from 'kami-ui';
+import type { Locale } from '@nmeowt/kami-ui';
 
 export type Block = { h: string } | { p: string } | { list: string[] } | { lang: string; code: string };
 export type Guide = { id: string; title: string; blocks: Block[] };
@@ -12,14 +12,14 @@ const en: Guide[] = [
       { p: 'Kami UI components are built on Base UI (@base-ui/react), which handles keyboard, focus, overlays and screen readers. A few specialised parts use their own libraries: Calendar (react-day-picker), Command (cmdk), Carousel (embla), Chart (recharts), Toast (sonner). New components should use Base UI primitives; do not add Radix.' },
       { h: '1. Install' },
       { p: 'Before publishing, link it locally as described in "Local development". After publishing:' },
-      { lang: 'bash', code: 'bun add kami-ui' },
+      { lang: 'bash', code: 'bun add @nmeowt/kami-ui' },
       { h: '2. Load the CSS' },
       { p: 'Pick exactly one of two options. Apps using Tailwind v4:' },
-      { lang: 'css', code: '@import "tailwindcss";\n@import "kami-ui/theme.css";\n@import "kami-ui/fonts.css"; /* Be Vietnam Pro, drop it if the app has its own font */' },
+      { lang: 'css', code: '@import "tailwindcss";\n@import "@nmeowt/kami-ui/theme.css";\n@import "@nmeowt/kami-ui/fonts.css"; /* Be Vietnam Pro, drop it if the app has its own font */' },
       { p: 'Apps without Tailwind, or still on Tailwind v3:' },
-      { lang: 'css', code: '@import "kami-ui/styles.css"; /* prebuilt, includes a CSS reset */\n@import "kami-ui/fonts.css";' },
+      { lang: 'css', code: '@import "@nmeowt/kami-ui/styles.css"; /* prebuilt, includes a CSS reset */\n@import "@nmeowt/kami-ui/fonts.css";' },
       { h: '3. Wrap the app' },
-      { lang: 'tsx', code: `import { Button, KamiProvider, toast } from 'kami-ui';
+      { lang: 'tsx', code: `import { Button, KamiProvider, toast } from '@nmeowt/kami-ui';
 
 export function Root() {
   return (
@@ -41,7 +41,7 @@ export function Root() {
       { p: 'There are two ways to try the library in a real app before publishing. The examples assume two sibling folders: kami-ui and kami-slides.' },
       { h: 'Link: while editing the library' },
       { p: 'The app points straight at the kami-ui folder, so component edits show up immediately.' },
-      { lang: 'bash', code: '# terminal 1, in kami-ui\nbun link          # register the package, only once\nbun run watch\n\n# terminal 2, in kami-slides\nbun link kami-ui\nbun run dev' },
+      { lang: 'bash', code: '# terminal 1, in kami-ui\nbun link          # register the package, only once\nbun run watch\n\n# terminal 2, in kami-slides\nbun link @nmeowt/kami-ui\nbun run dev' },
       { p: 'With Vite the app needs two settings. Without dedupe you may get two copies of React and an "Invalid hook call" error. Without fs.allow the fonts are blocked.' },
       { lang: 'ts', code: `import { defineConfig, searchForWorkspaceRoot } from 'vite';
 
@@ -51,10 +51,10 @@ export default defineConfig({
 });` },
       { h: 'Pack: check before publishing' },
       { p: 'Build the exact file npm would publish and install it. This catches missing files or wrong exports that linking hides.' },
-      { lang: 'bash', code: '# in kami-ui, creates kami-ui-0.4.0.tgz\nbun pm pack\n\n# in kami-slides\nbun add ../kami-ui/kami-ui-0.4.0.tgz' },
+      { lang: 'bash', code: '# in kami-ui, creates nmeowt-kami-ui-0.4.0.tgz\nbun pm pack\n\n# in kami-slides\nbun add ../kami-ui/nmeowt-kami-ui-0.4.0.tgz' },
       { p: 'Bump the version each time you pack again, because the package manager may use a cached copy.' },
       { h: 'Switch to the published version' },
-      { lang: 'bash', code: 'bun add kami-ui@latest' },
+      { lang: 'bash', code: 'bun add @nmeowt/kami-ui@latest' },
       { p: 'No app code changes, because the import names stay the same.' },
     ],
   },
@@ -69,7 +69,7 @@ export default defineConfig({
       { lang: 'css', code: ':root {\n  --background: light-dark(#f4f6fc, #050813);\n  --card: light-dark(#ffffff, #121628);\n}' },
       { p: 'Dark mode is enabled with the .dark class or data-theme="dark". The theme uses light-dark() and oklch(from …), which need Chrome 123, Safari 18, Firefox 128 or newer.' },
       { h: 'Dark mode' },
-      { lang: 'tsx', code: `import { Switch, useTheme } from 'kami-ui';
+      { lang: 'tsx', code: `import { Switch, useTheme } from '@nmeowt/kami-ui';
 
 export function ThemeSwitch() {
   const [theme, setTheme] = useTheme();
@@ -88,14 +88,14 @@ export function ThemeSwitch() {
   {
     id: 'optional-deps', title: 'Optional dependencies',
     blocks: [
-      { p: 'These components are not in the kami-ui entry point. Import them from a subpath and install the extra library:' },
-      { list: ['kami-ui/calendar: react-day-picker, date-fns', 'kami-ui/carousel: embla-carousel-react', 'kami-ui/chart: recharts', 'kami-ui/command: cmdk', 'kami-ui/date-range-picker: react-day-picker, date-fns', 'kami-ui/image-crop: react-easy-crop', 'kami-ui/markdown: react-markdown, remark-gfm'] },
+      { p: 'These components are not in the @nmeowt/kami-ui entry point. Import them from a subpath and install the extra library:' },
+      { list: ['@nmeowt/kami-ui/calendar: react-day-picker, date-fns', '@nmeowt/kami-ui/carousel: embla-carousel-react', '@nmeowt/kami-ui/chart: recharts', '@nmeowt/kami-ui/command: cmdk', '@nmeowt/kami-ui/date-range-picker: react-day-picker, date-fns', '@nmeowt/kami-ui/image-crop: react-easy-crop', '@nmeowt/kami-ui/markdown: react-markdown, remark-gfm'] },
     ],
   },
   {
     id: 'publish', title: 'Publish',
     blocks: [
-      { p: 'The package is published to npm as kami-ui: public, MIT licensed. Anyone can download and read the published code.' },
+      { p: 'The package is published to npm as @nmeowt/kami-ui: public, MIT licensed. Anyone can download and read the published code.' },
       { h: 'npm' },
       { lang: 'bash', code: 'npm login\nbun publish --dry-run   # preview the file list without uploading\nbun publish' },
       { h: 'Every release' },
@@ -118,14 +118,14 @@ const vi: Guide[] = [
       { p: 'Component của Kami UI dựng trên Base UI (@base-ui/react): bàn phím, focus, lớp nổi và trình đọc màn hình do Base UI lo. Một số phần chuyên biệt dùng thư viện riêng: Calendar (react-day-picker), Command (cmdk), Carousel (embla), Chart (recharts), Toast (sonner). Khi viết component mới, dùng primitive của Base UI, không thêm Radix.' },
       { h: '1. Cài đặt' },
       { p: 'Trước khi publish, link từ máy theo trang "Dùng local". Sau khi publish:' },
-      { lang: 'bash', code: 'bun add kami-ui' },
+      { lang: 'bash', code: 'bun add @nmeowt/kami-ui' },
       { h: '2. Nạp CSS' },
       { p: 'Chọn đúng một trong hai cách. App dùng Tailwind v4:' },
-      { lang: 'css', code: '@import "tailwindcss";\n@import "kami-ui/theme.css";\n@import "kami-ui/fonts.css"; /* Be Vietnam Pro, bỏ nếu app tự có font */' },
+      { lang: 'css', code: '@import "tailwindcss";\n@import "@nmeowt/kami-ui/theme.css";\n@import "@nmeowt/kami-ui/fonts.css"; /* Be Vietnam Pro, bỏ nếu app tự có font */' },
       { p: 'App không dùng Tailwind, hoặc còn ở Tailwind v3:' },
-      { lang: 'css', code: '@import "kami-ui/styles.css"; /* đã build sẵn, có kèm CSS reset */\n@import "kami-ui/fonts.css";' },
+      { lang: 'css', code: '@import "@nmeowt/kami-ui/styles.css"; /* đã build sẵn, có kèm CSS reset */\n@import "@nmeowt/kami-ui/fonts.css";' },
       { h: '3. Bọc app' },
-      { lang: 'tsx', code: `import { Button, KamiProvider, toast } from 'kami-ui';
+      { lang: 'tsx', code: `import { Button, KamiProvider, toast } from '@nmeowt/kami-ui';
 
 export function Root() {
   return (
@@ -147,7 +147,7 @@ export function Root() {
       { p: 'Có hai cách thử thư viện trong app thật trước khi publish. Ví dụ dưới đây giả định hai thư mục nằm cạnh nhau: kami-ui và kami-slides.' },
       { h: 'Link: khi đang sửa thư viện' },
       { p: 'App trỏ thẳng vào thư mục kami-ui. Sửa component là app cập nhật ngay.' },
-      { lang: 'bash', code: '# cửa sổ 1, trong kami-ui\nbun link          # đăng ký gói, chỉ cần một lần\nbun run watch\n\n# cửa sổ 2, trong kami-slides\nbun link kami-ui\nbun run dev' },
+      { lang: 'bash', code: '# cửa sổ 1, trong kami-ui\nbun link          # đăng ký gói, chỉ cần một lần\nbun run watch\n\n# cửa sổ 2, trong kami-slides\nbun link @nmeowt/kami-ui\nbun run dev' },
       { p: 'Với Vite, app cần hai thiết lập. Thiếu dedupe thì có thể có hai bản React và gặp lỗi "Invalid hook call". Thiếu fs.allow thì font bị chặn.' },
       { lang: 'ts', code: `import { defineConfig, searchForWorkspaceRoot } from 'vite';
 
@@ -157,10 +157,10 @@ export default defineConfig({
 });` },
       { h: 'Pack: kiểm tra trước khi publish' },
       { p: 'Tạo đúng file mà npm sẽ phát hành rồi cài file đó. Cách này bắt được lỗi thiếu file hay sai exports mà link không thấy.' },
-      { lang: 'bash', code: '# trong kami-ui, tạo kami-ui-0.4.0.tgz\nbun pm pack\n\n# trong kami-slides\nbun add ../kami-ui/kami-ui-0.4.0.tgz' },
+      { lang: 'bash', code: '# trong kami-ui, tạo nmeowt-kami-ui-0.4.0.tgz\nbun pm pack\n\n# trong kami-slides\nbun add ../kami-ui/nmeowt-kami-ui-0.4.0.tgz' },
       { p: 'Mỗi lần pack lại nên tăng version, vì trình quản lý gói có thể dùng bản đã cache.' },
       { h: 'Chuyển sang bản đã publish' },
-      { lang: 'bash', code: 'bun add kami-ui@latest' },
+      { lang: 'bash', code: 'bun add @nmeowt/kami-ui@latest' },
       { p: 'Code trong app không phải đổi gì, vì tên import giữ nguyên.' },
     ],
   },
@@ -175,7 +175,7 @@ export default defineConfig({
       { lang: 'css', code: ':root {\n  --background: light-dark(#f4f6fc, #050813);\n  --card: light-dark(#ffffff, #121628);\n}' },
       { p: 'Giao diện tối bật bằng class .dark hoặc data-theme="dark". Theme dùng light-dark() và oklch(from …), cần Chrome 123, Safari 18, Firefox 128 trở lên.' },
       { h: 'Giao diện tối' },
-      { lang: 'tsx', code: `import { Switch, useTheme } from 'kami-ui';
+      { lang: 'tsx', code: `import { Switch, useTheme } from '@nmeowt/kami-ui';
 
 export function ThemeSwitch() {
   const [theme, setTheme] = useTheme();
@@ -194,14 +194,14 @@ export function ThemeSwitch() {
   {
     id: 'optional-deps', title: 'Gói kèm thư viện',
     blocks: [
-      { p: 'Các component này không nằm trong kami-ui, import qua subpath và cài thêm thư viện:' },
-      { list: ['kami-ui/calendar: react-day-picker, date-fns', 'kami-ui/carousel: embla-carousel-react', 'kami-ui/chart: recharts', 'kami-ui/command: cmdk', 'kami-ui/date-range-picker: react-day-picker, date-fns', 'kami-ui/image-crop: react-easy-crop', 'kami-ui/markdown: react-markdown, remark-gfm'] },
+      { p: 'Các component này không nằm trong @nmeowt/kami-ui, import qua subpath và cài thêm thư viện:' },
+      { list: ['@nmeowt/kami-ui/calendar: react-day-picker, date-fns', '@nmeowt/kami-ui/carousel: embla-carousel-react', '@nmeowt/kami-ui/chart: recharts', '@nmeowt/kami-ui/command: cmdk', '@nmeowt/kami-ui/date-range-picker: react-day-picker, date-fns', '@nmeowt/kami-ui/image-crop: react-easy-crop', '@nmeowt/kami-ui/markdown: react-markdown, remark-gfm'] },
     ],
   },
   {
     id: 'publish', title: 'Publish',
     blocks: [
-      { p: 'Gói phát hành lên npm với tên kami-ui: công khai, giấy phép MIT. Ai cũng tải và đọc được mã đã phát hành.' },
+      { p: 'Gói phát hành lên npm với tên @nmeowt/kami-ui: công khai, giấy phép MIT. Ai cũng tải và đọc được mã đã phát hành.' },
       { h: 'npm' },
       { lang: 'bash', code: 'npm login\nbun publish --dry-run   # xem trước danh sách file, chưa đẩy lên\nbun publish' },
       { h: 'Mỗi lần phát hành' },

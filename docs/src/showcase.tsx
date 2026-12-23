@@ -2,7 +2,7 @@ import {
   Avatar, AvatarFallback, AvatarGroup, Badge, Button, Card, CardContent, CardDescription, CardHeader, CardTitle, Checkbox,
   InputGroup, InputGroupAddon, InputGroupButton, InputGroupTextarea, Label, Progress, Slider, Switch,
   ToggleGroup, ToggleGroupItem, cn, toast,
-} from 'kami-ui';
+} from '@nmeowt/kami-ui';
 import { ArrowUp, Check, Image, Mic, Music, Pause, SkipBack, SkipForward, Sparkles, TrendingUp, Video } from 'lucide-react';
 
 // All data in these cards is sample data.

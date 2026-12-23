@@ -1,4 +1,4 @@
-import { Label, RadioGroup, RadioGroupItem } from 'kami-ui';
+import { Label, RadioGroup, RadioGroupItem } from '@nmeowt/kami-ui';
 
 export default function Demo() {
   return (

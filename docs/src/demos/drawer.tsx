@@ -1,4 +1,4 @@
-import { Button, Drawer, DrawerContent, DrawerHeader, DrawerTitle, DrawerTrigger } from 'kami-ui';
+import { Button, Drawer, DrawerContent, DrawerHeader, DrawerTitle, DrawerTrigger } from '@nmeowt/kami-ui';
 
 export default function Demo() {
   return (

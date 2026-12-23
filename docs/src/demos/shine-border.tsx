@@ -1,4 +1,4 @@
-import { ShineBorder } from 'kami-ui';
+import { ShineBorder } from '@nmeowt/kami-ui';
 
 export default function Demo() {
   return (

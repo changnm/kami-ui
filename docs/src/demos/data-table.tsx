@@ -1,4 +1,4 @@
-import { Badge, DataTable } from 'kami-ui';
+import { Badge, DataTable } from '@nmeowt/kami-ui';
 
 const ROWS = ['Alice', 'Ben', 'Chloe', 'David', 'Emma', 'Frank', 'Grace', 'Henry', 'Ivy'].map((name, i) => ({ id: String(i), name, plan: i % 3 ? 'Basic' : 'Standard', usage: (i * 137) % 900 }));
 

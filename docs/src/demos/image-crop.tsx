@@ -1,5 +1,5 @@
-import { Dropzone } from 'kami-ui';
-import { ImageCropDialog } from 'kami-ui/image-crop';
+import { Dropzone } from '@nmeowt/kami-ui';
+import { ImageCropDialog } from '@nmeowt/kami-ui/image-crop';
 import { useState } from 'react';
 
 export default function Demo() {

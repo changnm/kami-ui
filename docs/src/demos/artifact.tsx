@@ -1,4 +1,4 @@
-import { ArtifactCard, ArtifactPanel, ArtifactSplit, ChatMessage, type Artifact } from 'kami-ui';
+import { ArtifactCard, ArtifactPanel, ArtifactSplit, ChatMessage, type Artifact } from '@nmeowt/kami-ui';
 import { useState } from 'react';
 import { LANDING_HTML } from '../blocks/sample-artifact.ts';
 

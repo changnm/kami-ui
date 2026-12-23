@@ -1,4 +1,4 @@
-import { ColorPicker } from 'kami-ui';
+import { ColorPicker } from '@nmeowt/kami-ui';
 import { BrandPicker } from '../brand-picker.tsx';
 import { setBrand, useBrand } from '../brand.ts';
 import { Code } from '../code.tsx';

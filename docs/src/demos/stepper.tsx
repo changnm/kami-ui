@@ -1,4 +1,4 @@
-import { Button, Stepper } from 'kami-ui';
+import { Button, Stepper } from '@nmeowt/kami-ui';
 import { useState } from 'react';
 
 export default function Demo() {

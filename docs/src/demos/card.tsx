@@ -1,4 +1,4 @@
-import { Card, CardContent, CardDescription, CardHeader, CardTitle } from 'kami-ui';
+import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@nmeowt/kami-ui';
 
 export default function Demo() {
   return (

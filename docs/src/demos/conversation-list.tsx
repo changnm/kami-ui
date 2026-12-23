@@ -1,4 +1,4 @@
-import { ConversationList, Sidebar, SidebarContent, SidebarProvider, type Conversation } from 'kami-ui';
+import { ConversationList, Sidebar, SidebarContent, SidebarProvider, type Conversation } from '@nmeowt/kami-ui';
 import { useState } from 'react';
 
 const ago = (days: number) => Date.now() - days * 86_400_000;

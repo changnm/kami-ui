@@ -1,4 +1,4 @@
-import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from 'kami-ui';
+import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from '@nmeowt/kami-ui';
 
 export default function Demo() {
   return (

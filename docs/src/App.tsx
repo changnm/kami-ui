@@ -1,5 +1,5 @@
-import { Button, Kbd, Sheet, SheetContent, SheetHeader, SheetTitle, SheetTrigger, cn, useTheme } from 'kami-ui';
-import { CommandDialog, Command, CommandEmpty, CommandGroup, CommandInput, CommandItem, CommandList } from 'kami-ui/command';
+import { Button, Kbd, Sheet, SheetContent, SheetHeader, SheetTitle, SheetTrigger, cn, useTheme } from '@nmeowt/kami-ui';
+import { CommandDialog, Command, CommandEmpty, CommandGroup, CommandInput, CommandItem, CommandList } from '@nmeowt/kami-ui/command';
 import { Menu, Moon, Search, Sun } from 'lucide-react';
 import { useEffect, useState, useSyncExternalStore } from 'react';
 import { useDocsLocale, setLocale, useT } from './locale.ts';

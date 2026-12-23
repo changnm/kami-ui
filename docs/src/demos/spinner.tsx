@@ -1,4 +1,4 @@
-import { Spinner } from 'kami-ui';
+import { Spinner } from '@nmeowt/kami-ui';
 
 export default function Demo() {
   return (

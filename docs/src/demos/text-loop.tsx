@@ -1,4 +1,4 @@
-import { TextLoop } from 'kami-ui';
+import { TextLoop } from '@nmeowt/kami-ui';
 
 export default function Demo() {
   return (

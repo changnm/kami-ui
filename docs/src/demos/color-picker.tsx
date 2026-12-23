@@ -1,4 +1,4 @@
-import { ColorPicker } from 'kami-ui';
+import { ColorPicker } from '@nmeowt/kami-ui';
 import { useState } from 'react';
 
 export default function Demo() {

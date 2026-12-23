@@ -1,4 +1,4 @@
-import { PromptInput, toast, type PromptFile } from 'kami-ui';
+import { PromptInput, toast, type PromptFile } from '@nmeowt/kami-ui';
 import { useState } from 'react';
 
 export default function Demo() {
