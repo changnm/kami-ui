@@ -1,0 +1,3 @@
+/* Nguồn để build dist/styles.css: CSS hoàn chỉnh cho app không dùng Tailwind. */
+@import "tailwindcss" source(none);
+@import "./theme.css";

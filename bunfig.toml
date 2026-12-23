@@ -1,0 +1,3 @@
+[run]
+# Chạy cả các CLI (vite, tsc, tailwindcss) bằng Bun, không cần Node.
+bun = true

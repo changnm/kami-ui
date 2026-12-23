@@ -1,0 +1,191 @@
+/* Dành cho app dùng Tailwind v4. App không dùng Tailwind thì import styles.css. */
+@import "tw-animate-css";
+@import "./shadcn.css";
+/* Quét class trong package này, dù nó nằm trong node_modules hay được link từ ngoài. */
+@source "./";
+
+@custom-variant dark (&:where(.dark, .dark *, [data-theme="dark"], [data-theme="dark"] *));
+
+/* ── 1. Màu. App khác nhau ở đây, thường chỉ cần đổi --brand. Tên token giống shadcn. ── */
+:root {
+  color-scheme: light;
+  --brand: #ff5d22; /* cam KamiMind */
+  --radius: 0.75rem;
+}
+[data-theme="light"] { color-scheme: light; }
+.dark, [data-theme="dark"] { color-scheme: dark; }
+
+/*
+ * Mỗi token viết một lần: light-dark(sáng, tối).
+ * --primary là đúng màu brand; chữ trên nó tự chọn trắng hoặc đen theo độ sáng.
+ * --primary-text là bản đậm (sáng) / nhạt (tối) để viết chữ màu brand trên nền trang.
+ */
+:root, .dark, [data-theme] {
+  --primary: var(--brand);
+  --primary-foreground: oklch(from var(--brand) clamp(0.16, (0.74 - l) * 1000, 1) 0 0);
+  --primary-text: light-dark(oklch(from var(--brand) min(l, 0.52) c h), oklch(from var(--brand) max(l, 0.74) c h));
+  --primary-soft: light-dark(oklch(from var(--brand) 0.96 calc(c * 0.12) h), oklch(from var(--brand) 0.27 calc(c * 0.3) h));
+  --primary-soft-foreground: var(--primary-text);
+
+  --background: light-dark(#ffffff, #0a0a0a);
+  --foreground: light-dark(#0a0a0a, #fafafa);
+  --card: light-dark(#ffffff, #171717);
+  --card-foreground: var(--foreground);
+  --popover: light-dark(#ffffff, #1c1c1c);
+  --popover-foreground: var(--foreground);
+  --secondary: light-dark(#f4f4f4, #262626);
+  --secondary-foreground: var(--foreground);
+  --muted: light-dark(#f4f4f4, #262626);
+  --muted-foreground: light-dark(#636363, #a3a3a3);
+  --accent: light-dark(#f4f4f4, #2a2a2a); /* nền hover, như shadcn */
+  --accent-foreground: var(--foreground);
+  --destructive: light-dark(#c5221f, #ff8a80);
+  --border: light-dark(#e5e5e5, #2e2e2e);
+  --input: light-dark(#e5e5e5, #3a3a3a);
+  --ring: var(--primary);
+  --overlay: light-dark(rgb(0 0 0 / 0.4), rgb(0 0 0 / 0.6));
+
+  --chart-1: oklch(from var(--brand) 0.84 calc(c * 0.6) h);
+  --chart-2: oklch(from var(--brand) 0.72 c h);
+  --chart-3: oklch(from var(--brand) 0.64 c h);
+  --chart-4: oklch(from var(--brand) 0.54 c h);
+  --chart-5: oklch(from var(--brand) 0.45 c h);
+
+  --sidebar: light-dark(#fafafa, #171717);
+  --sidebar-foreground: var(--foreground);
+  --sidebar-primary: var(--primary);
+  --sidebar-primary-foreground: var(--primary-foreground);
+  --sidebar-accent: var(--primary-soft);
+  --sidebar-accent-foreground: var(--primary-soft-foreground);
+  --sidebar-border: var(--border);
+  --sidebar-ring: var(--ring);
+}
+
+/* ── 2. Nối token vào Tailwind: bg-primary, text-muted-foreground, border-border… ── */
+@theme inline {
+  --font-sans: "Be Vietnam Pro", system-ui, sans-serif;
+  --color-brand: var(--brand);
+  --text-color-primary: var(--primary-text);
+  --color-overlay: var(--overlay);
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-primary-soft: var(--primary-soft);
+  --color-primary-soft-foreground: var(--primary-soft-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-chart-1: var(--chart-1);
+  --color-chart-2: var(--chart-2);
+  --color-chart-3: var(--chart-3);
+  --color-chart-4: var(--chart-4);
+  --color-chart-5: var(--chart-5);
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-ring: var(--sidebar-ring);
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+}
+
+@layer base {
+  * { border-color: var(--border); outline-color: color-mix(in oklab, var(--ring) 50%, transparent); }
+  body {
+    font-family: "Be Vietnam Pro", system-ui, sans-serif;
+    font-size: 14px;
+    line-height: 1.5;
+    color: var(--foreground);
+    background: var(--background);
+    -webkit-font-smoothing: antialiased;
+  }
+  button:not(:disabled), [role="button"]:not([aria-disabled="true"]) { cursor: pointer; }
+}
+
+@utility focus-ring {
+  &:focus-visible { outline: 2px solid var(--ring); outline-offset: 2px; }
+}
+
+.kami-color .react-colorful { width: 100%; height: 150px; gap: 10px; }
+.kami-color .react-colorful__saturation { border-radius: 12px; border-bottom: 0; }
+.kami-color .react-colorful__hue { height: 12px; border-radius: 6px; }
+.kami-color .react-colorful__pointer { width: 18px; height: 18px; }
+
+/* ── Hiệu ứng (src/motion.tsx) ── */
+@property --kami-angle { syntax: "<angle>"; inherits: false; initial-value: 0deg; }
+@keyframes kami-shimmer { from { background-position: 100% 0; } to { background-position: -150% 0; } }
+@keyframes kami-shine { to { --kami-angle: 360deg; } }
+@keyframes kami-marquee { to { translate: calc(-100% - 1rem) 0; } }
+@keyframes kami-bar { 50% { scale: 1 0.35; } }
+@keyframes kami-dot { 0%, 60%, 100% { translate: 0 0; opacity: 0.4; } 30% { translate: 0 -4px; opacity: 1; } }
+
+@layer components {
+  .kami-shimmer {
+    background: linear-gradient(110deg, var(--muted-foreground) 40%, var(--brand) 50%, var(--muted-foreground) 60%) 0 0 / 250% 100%;
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+    animation: kami-shimmer 2.6s linear infinite;
+  }
+  .kami-shine {
+    position: absolute;
+    inset: 0;
+    border-radius: inherit;
+    pointer-events: none;
+    background: conic-gradient(from var(--kami-angle), transparent 0deg, color-mix(in oklab, var(--brand) 40%, transparent) 50deg, var(--brand) 100deg, transparent 150deg);
+    mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+    mask-composite: exclude;
+    animation: kami-shine linear infinite;
+  }
+  .kami-marquee { display: flex; gap: 1rem; overflow: hidden; }
+  .kami-marquee > div { display: flex; flex-shrink: 0; min-width: 100%; justify-content: space-around; align-items: center; gap: 1rem; animation: kami-marquee var(--marquee-duration) linear infinite; }
+  .kami-marquee:hover > div, .kami-marquee:focus-within > div { animation-play-state: paused; }
+  .kami-bar { animation: kami-bar ease-in-out infinite; }
+  .kami-dot { animation: kami-dot 1.2s ease-in-out infinite; }
+  @media (prefers-reduced-motion: reduce) {
+    .kami-shimmer { animation: none; background: none; color: var(--muted-foreground); }
+    .kami-shine, .kami-marquee > div, .kami-bar, .kami-dot { animation: none; }
+  }
+}
+
+/* Màu cú pháp của CodeBlock, tự đổi theo sáng và tối. */
+.kami-code {
+  --sh-keyword: light-dark(#c2255c, #ff85a1);
+  --sh-string: light-dark(#2b7a3d, #8ce99a);
+  --sh-comment: light-dark(#868e96, #7c838a);
+  --sh-class: light-dark(#8f5a00, #ffd166);
+  --sh-entity: light-dark(#0b7285, #66d9e8);
+  --sh-property: light-dark(#1864ab, #91caff);
+  --sh-jsxliterals: light-dark(#5f3dc4, #c5b3ff);
+  --sh-identifier: var(--foreground);
+  --sh-sign: light-dark(#5c636a, #adb5bd);
+}
+.kami-code-numbered code { counter-reset: kami-line; }
+.kami-code-numbered .sh__line::before {
+  counter-increment: kami-line;
+  content: counter(kami-line);
+  display: inline-block;
+  width: 2rem;
+  margin-right: 1rem;
+  text-align: right;
+  color: var(--muted-foreground);
+  opacity: .6;
+  user-select: none;
+}
