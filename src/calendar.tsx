@@ -214,7 +214,7 @@ function CalendarDayButton({
       data-range-middle={modifiers.range_middle}
       className={cn(
         "relative isolate z-10 flex aspect-square size-auto w-full min-w-(--cell-size) flex-col gap-0 rounded-full border-0 leading-none font-medium tabular-nums",
-        "data-[selected-single=true]:bg-primary data-[selected-single=true]:font-semibold data-[selected-single=true]:text-primary-foreground data-[selected-single=true]:shadow-md data-[selected-single=true]:shadow-brand/30 data-[selected-single=true]:hover:bg-primary/90",
+        "data-[selected-single=true]:bg-primary data-[selected-single=true]:font-semibold data-[selected-single=true]:text-primary-foreground data-[selected-single=true]:hover:bg-primary/90",
         "data-[range-start=true]:bg-primary data-[range-start=true]:text-primary-foreground data-[range-end=true]:bg-primary data-[range-end=true]:text-primary-foreground data-[range-middle=true]:bg-transparent data-[range-middle=true]:hover:bg-primary/15",
         // Hôm nay: chữ màu thương hiệu kèm một chấm, không tô nền để khỏi nhầm với ngày đang chọn.
         modifiers.today && "font-bold after:absolute after:bottom-1 after:size-1 after:rounded-full after:bg-current",

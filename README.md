@@ -74,9 +74,38 @@ export function App() {
 
 ## Theming
 
+One variable is enough:
+
 ```css
 :root { --brand: #7048e8; }
 ```
+
+The rest is optional. Keep it in one CSS block per app, with no component overrides:
+
+```css
+:root {
+  --brand: #3d5afe;                 /* primary, ring, charts, sidebar */
+  --primary-image: linear-gradient(105deg, #38c8ff, #3d5afe);  /* primary buttons */
+  --primary-hover-filter: brightness(1.1);
+  --primary-foreground: #fff;       /* text on primary, if the automatic one is wrong */
+  --radius: 1.25rem;                /* cards and panels */
+  --control-radius: 0.5rem;         /* buttons, inputs, tabs (pills by default) */
+  --kami-font: "Inter", system-ui, sans-serif;
+  --tint-strength: 6%;              /* needs <html data-tint> */
+}
+```
+
+For a per-user or runtime theme, pass the same settings from code. `applyTheme()` does the same outside `KamiProvider`. It runs in the browser, so use CSS for values that are fixed per app, to avoid a flash on load.
+
+```tsx
+import { KamiProvider } from '@nmeowt/kami-ui';
+
+<KamiProvider theme={{ brand: user.color, controlRadius: '0.5rem', tint: 6 }}>
+  <App />
+</KamiProvider>
+```
+
+`tint` mixes the brand color into backgrounds and borders with `color-mix()`, which DOM capture tools such as html2canvas cannot read. It is off by default.
 
 Other tokens such as `--background`, `--card` and `--border` can be overridden too. Use `light-dark(light, dark)` to set both themes:
 
@@ -100,15 +129,16 @@ export function ThemeSwitch() {
 | Group | Components |
 | --- | --- |
 | Actions | Button, ButtonGroup, Toggle, ToggleGroup, Toolbar |
-| Forms | Input, Textarea, Field, InputGroup, Label, NumberField, Select, Combobox, Checkbox, RadioGroup, Switch, Slider, ColorPicker, Calendar, Dropzone, OtpField, MultiSelect, DateRangePicker, ImageCropDialog |
-| Overlays | Dialog, AlertDialog, Sheet, Drawer, Popover, Tooltip, DropdownMenu, ContextMenu, Command, Toast, ConfirmDialog |
+| Forms | Input, Textarea, Field, InputGroup, Label, NumberField, Select, Combobox, Checkbox, RadioGroup, Switch, Slider, ColorPicker, SegmentedControl, Calendar, Dropzone, OtpField, MultiSelect, DateRangePicker, ImageCropDialog |
+| Overlays | Dialog, AlertDialog, Sheet, Drawer, Popover, Tooltip, DropdownMenu, ContextMenu, Command, Toast, ConfirmDialog, SettingsDialog, UpdatePrompt |
 | Navigation | Tabs, Breadcrumb, Pagination, Sidebar, Accordion, Collapsible |
-| Display | Card, Badge, Avatar, Alert, Empty, Table, Chart, Carousel, Progress, Spinner, Skeleton, Separator, ScrollArea, Kbd, Panel, Stepper, ErrorState |
+| Display | Card, Badge, Avatar, Alert, Empty, Table, Chart, Carousel, Progress, Spinner, Skeleton, Separator, ScrollArea, Kbd, Panel, Stepper, ErrorState, InfoHint |
 | Chat | PromptInput, ChatMessage, ChatMessages, ChatTools, Markdown, CodeBlock, Artifact |
 | Sidebar | ConversationList |
-| Effects | ShimmerText, TextLoop, NumberTicker, DecodeText, Reveal, ShineBorder, Marquee, SoundWave |
-| Data | DataTable, StatCard |
-| Product | PricingCard, UserMenu, ThemeSelector, AudioPlayer, Feedback, CookieBanner, VideoPlayer |
+| Effects | ShimmerText, TextLoop, NumberTicker, DecodeText, Reveal, ShineBorder, Marquee, SoundWave, StepFrame |
+| Data | DataTable, StatCard, SimpleBarChart |
+| Product | PricingCard, UserMenu, ThemeSelector, AudioPlayer, Feedback, CookieBanner, VideoPlayer, BrandSync |
+| Drag and drop | Sortable, SortableItem, SortableHandle |
 | Slide | SlideFrame, SlideRail, SlidePresenter, OutlineEditor, TemplatePicker, DeckCard, GenerationProgress, ChartDialog, ZoomControl, TableSizePicker |
 
 ## Optional dependencies
@@ -124,6 +154,7 @@ These are imported from subpaths. Install the extra library only if you use them
 | `@nmeowt/kami-ui/command` | `cmdk` |
 | `@nmeowt/kami-ui/image-crop` | `react-easy-crop` |
 | `@nmeowt/kami-ui/markdown` | `react-markdown remark-gfm` |
+| `@nmeowt/kami-ui/rich-text-editor` | `@tiptap/react @tiptap/starter-kit @tiptap/extensions @tiptap/pm` |
 
 ## Internationalization
 

@@ -1,0 +1,7753 @@
+{
+ "button": {
+  "components": [
+   {
+    "name": "Button",
+    "props": [
+     {
+      "name": "variant",
+      "type": "\"default\" | \"destructive\" | \"ghost\" | \"link\" | \"outline\" | \"secondary\"",
+      "required": false,
+      "default": "\"default\"",
+      "own": true
+     },
+     {
+      "name": "size",
+      "type": "\"default\" | \"icon\" | \"icon-lg\" | \"icon-sm\" | \"icon-xs\" | \"lg\" | \"sm\" | \"xs\"",
+      "required": false,
+      "default": "\"default\"",
+      "own": true
+     },
+     {
+      "name": "loading",
+      "type": "boolean",
+      "required": false,
+      "own": true
+     },
+     {
+      "name": "disabled",
+      "type": "boolean",
+      "required": false,
+      "own": false
+     }
+    ],
+    "extends": [
+     {
+      "label": "Base UI Button",
+      "href": "https://base-ui.com/react/components/button"
+     }
+    ]
+   }
+  ],
+  "types": []
+ },
+ "button-group": {
+  "components": [
+   {
+    "name": "ButtonGroup",
+    "props": [
+     {
+      "name": "orientation",
+      "type": "\"horizontal\" | \"vertical\"",
+      "required": false,
+      "own": true
+     }
+    ],
+    "extends": [
+     {
+      "label": "<div>"
+     }
+    ]
+   },
+   {
+    "name": "ButtonGroupSeparator",
+    "props": [
+     {
+      "name": "orientation",
+      "type": "Orientation",
+      "required": false,
+      "default": "\"vertical\"",
+      "own": false
+     }
+    ],
+    "extends": [
+     {
+      "label": "Separator"
+     }
+    ]
+   },
+   {
+    "name": "ButtonGroupText",
+    "props": [
+     {
+      "name": "render",
+      "type": "ComponentRenderFn<HTMLProps, {}> | ReactElement<unknown, string | JSXElementConstructor…",
+      "required": false,
+      "own": false
+     }
+    ],
+    "extends": [
+     {
+      "label": "<div>"
+     }
+    ]
+   }
+  ],
+  "types": []
+ },
+ "toggle": {
+  "components": [
+   {
+    "name": "Toggle",
+    "props": [
+     {
+      "name": "variant",
+      "type": "\"default\" | \"outline\"",
+      "required": false,
+      "default": "\"default\"",
+      "own": true
+     },
+     {
+      "name": "size",
+      "type": "\"default\" | \"lg\" | \"sm\"",
+      "required": false,
+      "default": "\"default\"",
+      "own": true
+     },
+     {
+      "name": "pressed",
+      "type": "boolean",
+      "required": false,
+      "own": false
+     },
+     {
+      "name": "defaultPressed",
+      "type": "boolean",
+      "required": false,
+      "own": false
+     },
+     {
+      "name": "disabled",
+      "type": "boolean",
+      "required": false,
+      "own": false
+     },
+     {
+      "name": "onPressedChange",
+      "type": "((pressed: boolean, eventDetails: { reason: \"none\"; event: Event; cancel: () => void; a…",
+      "required": false,
+      "own": false
+     },
+     {
+      "name": "value",
+      "type": "string",
+      "required": false,
+      "own": false
+     }
+    ],
+    "extends": [
+     {
+      "label": "Base UI Toggle",
+      "href": "https://base-ui.com/react/components/toggle"
+     }
+    ]
+   }
+  ],
+  "types": []
+ },
+ "toggle-group": {
+  "components": [
+   {
+    "name": "ToggleGroup",
+    "props": [
+     {
+      "name": "orientation",
+      "type": "\"horizontal\" | \"vertical\"",
+      "required": false,
+      "default": "\"horizontal\"",
+      "own": true
+     },
+     {
+      "name": "variant",
+      "type": "\"default\" | \"outline\"",
+      "required": false,
+      "own": true
+     },
+     {
+      "name": "size",
+      "type": "\"default\" | \"lg\" | \"sm\"",
+      "required": false,
+      "own": true
+     },
+     {
+      "name": "spacing",
+      "type": "number",
+      "required": false,
+      "default": "2",
+      "own": true
+     },
+     {
+      "name": "value",
+      "type": "readonly string[]",
+      "required": false,
+      "own": false
+     },
+     {
+      "name": "defaultValue",
+      "type": "readonly string[]",
+      "required": false,
+      "own": false
+     },
+     {
+      "name": "onValueChange",
+      "type": "((groupValue: string[], eventDetails: { reason: \"none\"; event: Event; cancel: () => voi…",
+      "required": false,
+      "own": false
+     },
+     {
+      "name": "disabled",
+      "type": "boolean",
+      "required": false,
+      "own": false
+     },
+     {
+      "name": "multiple",
+      "type": "boolean",
+      "required": false,
+      "own": false
+     }
+    ],
+    "extends": [
+     {
+      "label": "Base UI ToggleGroup",
+      "href": "https://base-ui.com/react/components/toggle-group"
+     }
+    ]
+   },
+   {
+    "name": "ToggleGroupItem",
+    "props": [
+     {
+      "name": "variant",
+      "type": "\"default\" | \"outline\"",
+      "required": false,
+      "default": "\"default\"",
+      "own": true
+     },
+     {
+      "name": "size",
+      "type": "\"default\" | \"lg\" | \"sm\"",
+      "required": false,
+      "default": "\"default\"",
+      "own": true
+     },
+     {
+      "name": "pressed",
+      "type": "boolean",
+      "required": false,
+      "own": false
+     },
+     {
+      "name": "defaultPressed",
+      "type": "boolean",
+      "required": false,
+      "own": false
+     },
+     {
+      "name": "disabled",
+      "type": "boolean",
+      "required": false,
+      "own": false
+     },
+     {
+      "name": "onPressedChange",
+      "type": "((pressed: boolean, eventDetails: { reason: \"none\"; event: Event; cancel: () => void; a…",
+      "required": false,
+      "own": false
+     },
+     {
+      "name": "value",
+      "type": "string",
+      "required": false,
+      "own": false
+     }
+    ],
+    "extends": [
+     {
+      "label": "Base UI Toggle",
+      "href": "https://base-ui.com/react/components/toggle"
+     }
+    ]
+   }
+  ],
+  "types": []
+ },
+ "toolbar": {
+  "components": [
+   {
+    "name": "Toolbar",
+    "props": [
+     {
+      "name": "ariaLabel",
+      "type": "string",
+      "required": true,
+      "own": true
+     }
+    ],
+    "extends": []
+   },
+   {
+    "name": "ToolbarButton",
+    "props": [
+     {
+      "name": "label",
+      "type": "string",
+      "required": true,
+      "own": true
+     },
+     {
+      "name": "icon",
+      "type": "ReactNode",
+      "required": true,
+      "own": true
+     },
+     {
+      "name": "shortcut",
+      "type": "string",
+      "required": false,
+      "own": true
+     },
+     {
+      "name": "showLabel",
+      "type": "boolean",
+      "required": false,
+      "own": true
+     },
+     {
+      "name": "disabled",
+      "type": "boolean",
+      "required": false,
+      "own": false
+     }
+    ],
+    "extends": []
+   },
+   {
+    "name": "ToolbarSeparator",
+    "props": [],
+    "extends": []
+   }
+  ],
+  "types": []
+ },
+ "input": {
+  "components": [
+   {
+    "name": "Input",
+    "props": [
+     {
+      "name": "disabled",
+      "type": "boolean",
+      "required": false,
+      "own": false
+     },
+     {
+      "name": "placeholder",
+      "type": "string",
+      "required": false,
+      "own": false
+     },
+     {
+      "name": "type",
+      "type": "HTMLInputTypeAttribute",
+      "required": false,
+      "own": false
+     },
+     {
+      "name": "value",
+      "type": "string | number | readonly string[]",
+      "required": false,
+      "own": false
+     },
+     {
+      "name": "defaultValue",
+      "type": "string | number | readonly string[]",
+      "required": false,
+      "own": false
+     }
+    ],
+    "extends": [
+     {
+      "label": "<input>"
+     }
+    ]
+   }
+  ],
+  "types": []
+ },
+ "textarea": {
+  "components": [
+   {
+    "name": "Textarea",
+    "props": [
+     {
+      "name": "disabled",
+      "type": "boolean",
+      "required": false,
+      "own": false
+     },
+     {
+      "name": "placeholder",
+      "type": "string",
+      "required": false,
+      "own": false
+     },
+     {
+      "name": "value",
+      "type": "string | number | readonly string[]",
+      "required": false,
+      "own": false
+     },
+     {
+      "name": "defaultValue",
+      "type": "string | number | readonly string[]",
+      "required": false,
+      "own": false
+     }
+    ],
+    "extends": [
+     {
+      "label": "<textarea>"
+     }
+    ]
+   }
+  ],
+  "types": []
+ },
+ "field": {
+  "components": [
+   {
+    "name": "Field",
+    "props": [
+     {
+      "name": "orientation",
+      "type": "\"horizontal\" | \"responsive\" | \"vertical\"",
+      "required": false,
+      "default": "\"vertical\"",
+      "own": true
+     }
+    ],
+    "extends": [
+     {
+      "label": "<div>"
+     }
+    ]
+   },
+   {
+    "name": "FieldLabel",
+    "props": [],
+    "extends": [
+     {
+      "label": "Label"
+     }
+    ]
+   },
+   {
+    "name": "FieldDescription",
+    "props": [],
+    "extends": [
+     {
+      "label": "<p>"
+     }
+    ]
+   },
+   {
+    "name": "FieldError",
+    "props": [
+     {
+      "name": "errors",
+      "type": "({ message?: string | undefined; } | undefined)[]",
+      "required": false,
+      "own": true
+     }
+    ],
+    "extends": [
+     {
+      "label": "<div>"
+     }
+    ]
+   },
+   {
+    "name": "FieldGroup",
+    "props": [],
+    "extends": [
+     {
+      "label": "<div>"
+     }
+    ]
+   },
+   {
+    "name": "FieldLegend",
+    "props": [
+     {
+      "name": "variant",
+      "type": "\"label\" | \"legend\"",
+      "required": false,
+      "default": "\"legend\"",
+      "own": true
+     }
+    ],
+    "extends": [
+     {
+      "label": "<legend>"
+     }
+    ]
+   },
+   {
+    "name": "FieldSeparator",
+    "props": [],
+    "extends": [
+     {
+      "label": "<div>"
+     }
+    ]
+   },
+   {
+    "name": "FieldSet",
+    "props": [],
+    "extends": [
+     {
+      "label": "<fieldset>"
+     }
+    ]
+   },
+   {
+    "name": "FieldContent",
+    "props": [],
+    "extends": [
+     {
+      "label": "<div>"
+     }
+    ]
+   },
+   {
+    "name": "FieldTitle",
+    "props": [],
+    "extends": [
+     {
+      "label": "<div>"
+     }
+    ]
+   }
+  ],
+  "types": []
+ },
+ "input-group": {
+  "components": [
+   {
+    "name": "InputGroup",
+    "props": [],
+    "extends": [
+     {
+      "label": "<div>"
+     }
+    ]
+   },
+   {
+    "name": "InputGroupAddon",
+    "props": [
+     {
+      "name": "align",
+      "type": "\"block-end\" | \"block-start\" | \"inline-end\" | \"inline-start\"",
+      "required": false,
+      "default": "\"inline-start\"",
+      "own": true
+     }
+    ],
+    "extends": [
+     {
+      "label": "<div>"
+     }
+    ]
+   },
+   {
+    "name": "InputGroupButton",
+    "props": [
+     {
+      "name": "variant",
+      "type": "\"default\" | \"destructive\" | \"ghost\" | \"link\" | \"outline\" | \"secondary\"",
+      "required": false,
+      "default": "\"ghost\"",
+      "own": true
+     },
+     {
+      "name": "loading",
+      "type": "boolean",
+      "required": false,
+      "own": true
+     },
+     {
+      "name": "size",
+      "type": "\"icon-sm\" | \"icon-xs\" | \"sm\" | \"xs\"",
+      "required": false,
+      "default": "\"xs\"",
+      "own": true
+     },
+     {
+      "name": "type",
+      "type": "\"button\" | \"reset\" | \"submit\"",
+      "required": false,
+      "default": "\"button\"",
+      "own": true
+     }
+    ],
+    "extends": [
+     {
+      "label": "Button"
+     }
+    ]
+   },
+   {
+    "name": "InputGroupText",
+    "props": [],
+    "extends": [
+     {
+      "label": "<span>"
+     }
+    ]
+   },
+   {
+    "name": "InputGroupInput",
+    "props": [
+     {
+      "name": "disabled",
+      "type": "boolean",
+      "required": false,
+      "own": false
+     },
+     {
+      "name": "placeholder",
+      "type": "string",
+      "required": false,
+      "own": false
+     },
+     {
+      "name": "value",
+      "type": "string | number | readonly string[]",
+      "required": false,
+      "own": false
+     },
+     {
+      "name": "defaultValue",
+      "type": "string | number | readonly string[]",
+      "required": false,
+      "own": false
+     }
+    ],
+    "extends": [
+     {
+      "label": "<input>"
+     }
+    ]
+   },
+   {
+    "name": "InputGroupTextarea",
+    "props": [
+     {
+      "name": "disabled",
+      "type": "boolean",
+      "required": false,
+      "own": false
+     },
+     {
+      "name": "placeholder",
+      "type": "string",
+      "required": false,
+      "own": false
+     },
+     {
+      "name": "value",
+      "type": "string | number | readonly string[]",
+      "required": false,
+      "own": false
+     },
+     {
+      "name": "defaultValue",
+      "type": "string | number | readonly string[]",
+      "required": false,
+      "own": false
+     }
+    ],
+    "extends": [
+     {
+      "label": "<textarea>"
+     }
+    ]
+   }
+  ],
+  "types": []
+ },
+ "label": {
+  "components": [
+   {
+    "name": "Label",
+    "props": [],
+    "extends": [
+     {
+      "label": "<label>"
+     }
+    ]
+   }
+  ],
+  "types": []
+ },
+ "number-field": {
+  "components": [
+   {
+    "name": "NumberField",
+    "props": [
+     {
+      "name": "label",
+      "type": "ReactNode",
+      "required": true,
+      "own": true
+     },
+     {
+      "name": "ariaLabel",
+      "type": "string",
+      "required": true,
+      "own": true
+     },
+     {
+      "name": "value",
+      "type": "number",
+      "required": true,
+      "own": true
+     },
+     {
+      "name": "onChange",
+      "type": "(value: number) => void",
+      "required": true,
+      "own": true
+     },
+     {
+      "name": "min",
+      "type": "number",
+      "required": false,
+      "own": true
+     },
+     {
+      "name": "max",
+      "type": "number",
+      "required": false,
+      "own": true
+     },
+     {
+      "name": "step",
+      "type": "number",
+      "required": false,
+      "default": "1",
+      "own": true
+     },
+     {
+      "name": "suffix",
+      "type": "string",
+      "required": false,
+      "own": true
+     }
+    ],
+    "extends": []
+   }
+  ],
+  "types": []
+ },
+ "select": {
+  "components": [
+   {
+    "name": "Select",
+    "props": [
+     {
+      "name": "name",
+      "type": "string",
+      "required": false,
+      "own": false
+     },
+     {
+      "name": "required",
+      "type": "boolean",
+      "required": false,
+      "own": false
+     },
+     {
+      "name": "disabled",
+      "type": "boolean",
+      "required": false,
+      "own": false
+     },
+     {
+      "name": "multiple",
+      "type": "Multiple",
+      "required": false,
+      "own": false
+     },
+     {
+      "name": "defaultOpen",
+      "type": "boolean",
+      "required": false,
+      "own": false
+     },
+     {
+      "name": "onOpenChange",
+      "type": "((open: boolean, eventDetails: SelectRootOpenChangeEventDetails) => void)",
+      "required": false,
+      "own": false
+     },
+     {
+      "name": "open",
+      "type": "boolean",
+      "required": false,
+      "own": false
+     },
+     {
+      "name": "modal",
+      "type": "boolean",
+      "required": false,
+      "own": false
+     },
+     {
+      "name": "items",
+      "type": "readonly Group<any>[] | readonly { label: ReactNode; value: any; }[] | Record<string, R…",
+      "required": false,
+      "own": false
+     },
+     {
+      "name": "defaultValue",
+      "type": "SelectInputValue<Value, Multiple>",
+      "required": false,
+      "own": false
+     },
+     {
+      "name": "value",
+      "type": "SelectInputValue<Value, Multiple>",
+      "required": false,
+      "own": false
+     },
+     {
+      "name": "onValueChange",
+      "type": "((value: SelectOutputValue<Value, Multiple> | (Multiple extends true ? never : null), e…",
+      "required": false,
+      "own": false
+     }
+    ],
+    "extends": []
+   },
+   {
+    "name": "SelectContent",
+    "props": [
+     {
+      "name": "side",
+      "type": "Side",
+      "required": false,
+      "default": "\"bottom\"",
+      "own": false
+     },
+     {
+      "name": "sideOffset",
+      "type": "number | OffsetFunction",
+      "required": false,
+      "default": "4",
+      "own": false
+     },
+     {
+      "name": "align",
+      "type": "Align",
+      "required": false,
+      "default": "\"center\"",
+      "own": false
+     },
+     {
+      "name": "alignOffset",
+      "type": "number | OffsetFunction",
+      "required": false,
+      "default": "0",
+      "own": false
+     },
+     {
+      "name": "alignItemWithTrigger",
+      "type": "boolean",
+      "required": false,
+      "default": "true",
+      "own": false
+     }
+    ],
+    "extends": [
+     {
+      "label": "Base UI Select.Popup",
+      "href": "https://base-ui.com/react/components/select"
+     },
+     {
+      "label": "Base UI Select.Positioner",
+      "href": "https://base-ui.com/react/components/select"
+     }
+    ]
+   },
+   {
+    "name": "SelectGroup",
+    "props": [],
+    "extends": [
+     {
+      "label": "Base UI Select.Group",
+      "href": "https://base-ui.com/react/components/select"
+     }
+    ]
+   },
+   {
+    "name": "SelectItem",
+    "props": [
+     {
+      "name": "value",
+      "type": "any",
+      "required": false,
+      "own": false
+     },
+     {
+      "name": "disabled",
+      "type": "boolean",
+      "required": false,
+      "own": false
+     }
+    ],
+    "extends": [
+     {
+      "label": "Base UI Select.Item",
+      "href": "https://base-ui.com/react/components/select"
+     }
+    ]
+   },
+   {
+    "name": "SelectLabel",
+    "props": [],
+    "extends": [
+     {
+      "label": "Base UI Select.GroupLabel",
+      "href": "https://base-ui.com/react/components/select"
+     }
+    ]
+   },
+   {
+    "name": "SelectScrollDownButton",
+    "props": [],
+    "extends": [
+     {
+      "label": "Select.ScrollDownArrow"
+     }
+    ]
+   },
+   {
+    "name": "SelectScrollUpButton",
+    "props": [],
+    "extends": [
+     {
+      "label": "Select.ScrollUpArrow"
+     }
+    ]
+   },
+   {
+    "name": "SelectSeparator",
+    "props": [
+     {
+      "name": "orientation",
+      "type": "Orientation",
+      "required": false,
+      "own": false
+     }
+    ],
+    "extends": [
+     {
+      "label": "Base UI Select.Separator",
+      "href": "https://base-ui.com/react/components/select"
+     }
+    ]
+   },
+   {
+    "name": "SelectTrigger",
+    "props": [
+     {
+      "name": "size",
+      "type": "\"default\" | \"sm\"",
+      "required": false,
+      "default": "\"default\"",
+      "own": true
+     },
+     {
+      "name": "disabled",
+      "type": "boolean",
+      "required": false,
+      "own": false
+     }
+    ],
+    "extends": [
+     {
+      "label": "Base UI Select.Trigger",
+      "href": "https://base-ui.com/react/components/select"
+     }
+    ]
+   },
+   {
+    "name": "SelectValue",
+    "props": [
+     {
+      "name": "placeholder",
+      "type": "ReactNode",
+      "required": false,
+      "own": false
+     }
+    ],
+    "extends": [
+     {
+      "label": "Base UI Select.Value",
+      "href": "https://base-ui.com/react/components/select"
+     }
+    ]
+   }
+  ],
+  "types": []
+ },
+ "combobox": {
+  "components": [
+   {
+    "name": "Combobox",
+    "props": [
+     {
+      "name": "name",
+      "type": "string",
+      "required": false,
+      "own": false
+     },
+     {
+      "name": "required",
+      "type": "boolean",
+      "required": false,
+      "own": false
+     },
+     {
+      "name": "disabled",
+      "type": "boolean",
+      "required": false,
+      "own": false
+     },
+     {
+      "name": "defaultOpen",
+      "type": "boolean",
+      "required": false,
+      "own": false
+     },
+     {
+      "name": "open",
+      "type": "boolean",
+      "required": false,
+      "own": false
+     },
+     {
+      "name": "items",
+      "type": "ComboboxItemCollection<Item, Value> | readonly any[] | readonly Group<any>[]",
+      "required": false,
+      "own": false
+     },
+     {
+      "name": "modal",
+      "type": "boolean",
+      "required": false,
+      "own": false
+     },
+     {
+      "name": "multiple",
+      "type": "Multiple",
+      "required": false,
+      "own": false
+     },
+     {
+      "name": "defaultValue",
+      "type": "ComboboxInputValue<Value, Multiple>",
+      "required": false,
+      "own": false
+     },
+     {
+      "name": "onOpenChange",
+      "type": "((open: boolean, eventDetails: OpenChangeEventDetails) => void)",
+      "required": false,
+      "own": false
+     },
+     {
+      "name": "value",
+      "type": "ComboboxInputValue<Value, Multiple>",
+      "required": false,
+      "own": false
+     },
+     {
+      "name": "onValueChange",
+      "type": "((value: ComboboxOutputValue<Value, Multiple> | (Multiple extends true ? never : null),…",
+      "required": false,
+      "own": false
+     }
+    ],
+    "extends": []
+   },
+   {
+    "name": "ComboboxInput",
+    "props": [
+     {
+      "name": "showTrigger",
+      "type": "boolean",
+      "required": false,
+      "default": "true",
+      "own": true
+     },
+     {
+      "name": "showClear",
+      "type": "boolean",
+      "required": false,
+      "default": "false",
+      "own": true
+     },
+     {
+      "name": "disabled",
+      "type": "boolean",
+      "required": false,
+      "default": "false",
+      "own": false
+     },
+     {
+      "name": "placeholder",
+      "type": "string",
+      "required": false,
+      "own": false
+     },
+     {
+      "name": "value",
+      "type": "string | number | readonly string[]",
+      "required": false,
+      "own": false
+     }
+    ],
+    "extends": []
+   },
+   {
+    "name": "ComboboxContent",
+    "props": [
+     {
+      "name": "anchor",
+      "type": "Element | RefObject<Element | null> | VirtualElement | (() => Element | VirtualElement …",
+      "required": false,
+      "own": false
+     },
+     {
+      "name": "side",
+      "type": "Side",
+      "required": false,
+      "default": "\"bottom\"",
+      "own": false
+     },
+     {
+      "name": "sideOffset",
+      "type": "number | OffsetFunction",
+      "required": false,
+      "default": "6",
+      "own": false
+     },
+     {
+      "name": "align",
+      "type": "Align",
+      "required": false,
+      "default": "\"start\"",
+      "own": false
+     },
+     {
+      "name": "alignOffset",
+      "type": "number | OffsetFunction",
+      "required": false,
+      "default": "0",
+      "own": false
+     }
+    ],
+    "extends": []
+   },
+   {
+    "name": "ComboboxList",
+    "props": [],
+    "extends": []
+   },
+   {
+    "name": "ComboboxItem",
+    "props": [
+     {
+      "name": "value",
+      "type": "any",
+      "required": false,
+      "own": false
+     },
+     {
+      "name": "disabled",
+      "type": "boolean",
+      "required": false,
+      "own": false
+     }
+    ],
+    "extends": []
+   },
+   {
+    "name": "ComboboxGroup",
+    "props": [
+     {
+      "name": "items",
+      "type": "readonly any[]",
+      "required": false,
+      "own": false
+     }
+    ],
+    "extends": []
+   },
+   {
+    "name": "ComboboxLabel",
+    "props": [],
+    "extends": []
+   },
+   {
+    "name": "ComboboxCollection",
+    "props": [],
+    "extends": []
+   },
+   {
+    "name": "ComboboxEmpty",
+    "props": [],
+    "extends": []
+   },
+   {
+    "name": "ComboboxSeparator",
+    "props": [
+     {
+      "name": "orientation",
+      "type": "Orientation",
+      "required": false,
+      "own": false
+     }
+    ],
+    "extends": []
+   },
+   {
+    "name": "ComboboxChips",
+    "props": [],
+    "extends": []
+   },
+   {
+    "name": "ComboboxChip",
+    "props": [
+     {
+      "name": "showRemove",
+      "type": "boolean",
+      "required": false,
+      "default": "true",
+      "own": true
+     }
+    ],
+    "extends": []
+   },
+   {
+    "name": "ComboboxChipsInput",
+    "props": [
+     {
+      "name": "disabled",
+      "type": "boolean",
+      "required": false,
+      "own": false
+     },
+     {
+      "name": "placeholder",
+      "type": "string",
+      "required": false,
+      "own": false
+     },
+     {
+      "name": "value",
+      "type": "string | number | readonly string[]",
+      "required": false,
+      "own": false
+     }
+    ],
+    "extends": []
+   },
+   {
+    "name": "ComboboxTrigger",
+    "props": [
+     {
+      "name": "disabled",
+      "type": "boolean",
+      "required": false,
+      "own": false
+     }
+    ],
+    "extends": []
+   },
+   {
+    "name": "ComboboxValue",
+    "props": [
+     {
+      "name": "placeholder",
+      "type": "ReactNode",
+      "required": false,
+      "own": false
+     }
+    ],
+    "extends": []
+   }
+  ],
+  "types": []
+ },
+ "checkbox": {
+  "components": [
+   {
+    "name": "Checkbox",
+    "props": [
+     {
+      "name": "name",
+      "type": "string",
+      "required": false,
+      "own": false
+     },
+     {
+      "name": "checked",
+      "type": "boolean",
+      "required": false,
+      "own": false
+     },
+     {
+      "name": "defaultChecked",
+      "type": "boolean",
+      "required": false,
+      "own": false
+     },
+     {
+      "name": "disabled",
+      "type": "boolean",
+      "required": false,
+      "own": false
+     },
+     {
+      "name": "onCheckedChange",
+      "type": "((checked: boolean, eventDetails: { reason: \"none\"; event: Event; cancel: () => void; a…",
+      "required": false,
+      "own": false
+     },
+     {
+      "name": "required",
+      "type": "boolean",
+      "required": false,
+      "own": false
+     },
+     {
+      "name": "value",
+      "type": "string",
+      "required": false,
+      "own": false
+     }
+    ],
+    "extends": [
+     {
+      "label": "Base UI Checkbox.Root",
+      "href": "https://base-ui.com/react/components/checkbox"
+     }
+    ]
+   }
+  ],
+  "types": []
+ },
+ "radio-group": {
+  "components": [
+   {
+    "name": "RadioGroup",
+    "props": [
+     {
+      "name": "disabled",
+      "type": "boolean",
+      "required": false,
+      "own": false
+     },
+     {
+      "name": "required",
+      "type": "boolean",
+      "required": false,
+      "own": false
+     },
+     {
+      "name": "name",
+      "type": "string",
+      "required": false,
+      "own": false
+     },
+     {
+      "name": "value",
+      "type": "any",
+      "required": false,
+      "own": false
+     },
+     {
+      "name": "defaultValue",
+      "type": "any",
+      "required": false,
+      "own": false
+     },
+     {
+      "name": "onValueChange",
+      "type": "((value: any, eventDetails: { reason: \"none\"; event: Event; cancel: () => void; allowPr…",
+      "required": false,
+      "own": false
+     }
+    ],
+    "extends": [
+     {
+      "label": "Base UI RadioGroup",
+      "href": "https://base-ui.com/react/components/radio-group"
+     }
+    ]
+   },
+   {
+    "name": "RadioGroupItem",
+    "props": [
+     {
+      "name": "value",
+      "type": "any",
+      "required": true,
+      "own": false
+     },
+     {
+      "name": "disabled",
+      "type": "boolean",
+      "required": false,
+      "own": false
+     },
+     {
+      "name": "required",
+      "type": "boolean",
+      "required": false,
+      "own": false
+     }
+    ],
+    "extends": [
+     {
+      "label": "Base UI Radio.Root",
+      "href": "https://base-ui.com/react/components/radio"
+     }
+    ]
+   }
+  ],
+  "types": []
+ },
+ "switch": {
+  "components": [
+   {
+    "name": "Switch",
+    "props": [
+     {
+      "name": "size",
+      "type": "\"default\" | \"sm\"",
+      "required": false,
+      "default": "\"default\"",
+      "own": true
+     },
+     {
+      "name": "checked",
+      "type": "boolean",
+      "required": false,
+      "own": false
+     },
+     {
+      "name": "defaultChecked",
+      "type": "boolean",
+      "required": false,
+      "own": false
+     },
+     {
+      "name": "disabled",
+      "type": "boolean",
+      "required": false,
+      "own": false
+     },
+     {
+      "name": "name",
+      "type": "string",
+      "required": false,
+      "own": false
+     },
+     {
+      "name": "onCheckedChange",
+      "type": "((checked: boolean, eventDetails: { reason: \"none\"; event: Event; cancel: () => void; a…",
+      "required": false,
+      "own": false
+     },
+     {
+      "name": "required",
+      "type": "boolean",
+      "required": false,
+      "own": false
+     },
+     {
+      "name": "value",
+      "type": "string",
+      "required": false,
+      "own": false
+     }
+    ],
+    "extends": [
+     {
+      "label": "Base UI Switch.Root",
+      "href": "https://base-ui.com/react/components/switch"
+     }
+    ]
+   }
+  ],
+  "types": []
+ },
+ "slider": {
+  "components": [
+   {
+    "name": "Slider",
+    "props": [
+     {
+      "name": "defaultValue",
+      "type": "number | readonly number[]",
+      "required": false,
+      "own": false
+     },
+     {
+      "name": "disabled",
+      "type": "boolean",
+      "required": false,
+      "own": false
+     },
+     {
+      "name": "max",
+      "type": "number",
+      "required": false,
+      "default": "100",
+      "own": false
+     },
+     {
+      "name": "min",
+      "type": "number",
+      "required": false,
+      "default": "0",
+      "own": false
+     },
+     {
+      "name": "name",
+      "type": "string",
+      "required": false,
+      "own": false
+     },
+     {
+      "name": "orientation",
+      "type": "Orientation",
+      "required": false,
+      "own": false
+     },
+     {
+      "name": "step",
+      "type": "number",
+      "required": false,
+      "own": false
+     },
+     {
+      "name": "value",
+      "type": "number | readonly number[]",
+      "required": false,
+      "own": false
+     },
+     {
+      "name": "onValueChange",
+      "type": "((value: number | readonly number[], eventDetails: SliderRootChangeEventDetails) => void)",
+      "required": false,
+      "own": false
+     }
+    ],
+    "extends": [
+     {
+      "label": "Base UI Slider.Root",
+      "href": "https://base-ui.com/react/components/slider"
+     }
+    ]
+   }
+  ],
+  "types": []
+ },
+ "color-picker": {
+  "components": [
+   {
+    "name": "ColorPicker",
+    "props": [
+     {
+      "name": "value",
+      "type": "string",
+      "required": true,
+      "own": true
+     },
+     {
+      "name": "onChange",
+      "type": "(hex: string) => void",
+      "required": true,
+      "own": true
+     },
+     {
+      "name": "ariaLabel",
+      "type": "string",
+      "required": true,
+      "own": true
+     },
+     {
+      "name": "swatches",
+      "type": "readonly { value: string; label: string; }[]",
+      "required": false,
+      "default": "[]",
+      "own": true
+     },
+     {
+      "name": "compact",
+      "type": "boolean",
+      "required": false,
+      "own": true
+     }
+    ],
+    "extends": []
+   }
+  ],
+  "types": []
+ },
+ "calendar": {
+  "components": [
+   {
+    "name": "Calendar",
+    "props": [
+     {
+      "name": "buttonVariant",
+      "type": "\"default\" | \"destructive\" | \"ghost\" | \"link\" | \"outline\" | \"secondary\"",
+      "required": false,
+      "default": "\"ghost\"",
+      "own": true
+     },
+     {
+      "name": "mode",
+      "type": "\"multiple\" | \"range\" | \"single\"",
+      "required": false,
+      "own": false
+     },
+     {
+      "name": "required",
+      "type": "boolean",
+      "required": false,
+      "own": false
+     },
+     {
+      "name": "classNames",
+      "type": "Partial<ClassNames>",
+      "required": false,
+      "own": false
+     },
+     {
+      "name": "captionLayout",
+      "type": "\"dropdown\" | \"dropdown-months\" | \"dropdown-years\" | \"label\"",
+      "required": false,
+      "default": "\"label\"",
+      "own": false
+     },
+     {
+      "name": "showOutsideDays",
+      "type": "boolean",
+      "required": false,
+      "default": "true",
+      "own": false
+     },
+     {
+      "name": "components",
+      "type": "Partial<CustomComponents>",
+      "required": false,
+      "own": false
+     },
+     {
+      "name": "disabled",
+      "type": "Matcher[] | Matcher",
+      "required": false,
+      "own": false
+     },
+     {
+      "name": "formatters",
+      "type": "Partial<Formatters>",
+      "required": false,
+      "own": false
+     },
+     {
+      "name": "locale",
+      "type": "Partial<DayPickerLocale>",
+      "required": false,
+      "own": false
+     }
+    ],
+    "extends": [
+     {
+      "label": "DayPicker"
+     },
+     {
+      "label": "Button"
+     }
+    ]
+   },
+   {
+    "name": "CalendarDayButton",
+    "props": [
+     {
+      "name": "day",
+      "type": "CalendarDay",
+      "required": true,
+      "own": false
+     },
+     {
+      "name": "modifiers",
+      "type": "Modifiers",
+      "required": true,
+      "own": false
+     },
+     {
+      "name": "locale",
+      "type": "Partial<DayPickerLocale>",
+      "required": false,
+      "own": true
+     }
+    ],
+    "extends": [
+     {
+      "label": "DayButton"
+     }
+    ]
+   }
+  ],
+  "types": []
+ },
+ "dialog": {
+  "components": [
+   {
+    "name": "Dialog",
+    "props": [
+     {
+      "name": "open",
+      "type": "boolean",
+      "required": false,
+      "own": false
+     },
+     {
+      "name": "defaultOpen",
+      "type": "boolean",
+      "required": false,
+      "own": false
+     },
+     {
+      "name": "modal",
+      "type": "\"trap-focus\" | boolean",
+      "required": false,
+      "own": false
+     },
+     {
+      "name": "onOpenChange",
+      "type": "((open: boolean, eventDetails: DialogRootChangeEventDetails) => void)",
+      "required": false,
+      "own": false
+     }
+    ],
+    "extends": [
+     {
+      "label": "Base UI Dialog.Root",
+      "href": "https://base-ui.com/react/components/dialog"
+     }
+    ]
+   },
+   {
+    "name": "DialogClose",
+    "props": [],
+    "extends": [
+     {
+      "label": "Base UI Dialog.Close",
+      "href": "https://base-ui.com/react/components/dialog"
+     }
+    ]
+   },
+   {
+    "name": "DialogContent",
+    "props": [
+     {
+      "name": "showCloseButton",
+      "type": "boolean",
+      "required": false,
+      "default": "true",
+      "own": true
+     }
+    ],
+    "extends": [
+     {
+      "label": "Base UI Dialog.Popup",
+      "href": "https://base-ui.com/react/components/dialog"
+     }
+    ]
+   },
+   {
+    "name": "DialogDescription",
+    "props": [],
+    "extends": [
+     {
+      "label": "Base UI Dialog.Description",
+      "href": "https://base-ui.com/react/components/dialog"
+     }
+    ]
+   },
+   {
+    "name": "DialogFooter",
+    "props": [
+     {
+      "name": "showCloseButton",
+      "type": "boolean",
+      "required": false,
+      "default": "false",
+      "own": true
+     }
+    ],
+    "extends": [
+     {
+      "label": "<div>"
+     }
+    ]
+   },
+   {
+    "name": "DialogHeader",
+    "props": [],
+    "extends": [
+     {
+      "label": "<div>"
+     }
+    ]
+   },
+   {
+    "name": "DialogOverlay",
+    "props": [],
+    "extends": [
+     {
+      "label": "Base UI Dialog.Backdrop",
+      "href": "https://base-ui.com/react/components/dialog"
+     }
+    ]
+   },
+   {
+    "name": "DialogPortal",
+    "props": [],
+    "extends": [
+     {
+      "label": "Base UI Dialog.Portal",
+      "href": "https://base-ui.com/react/components/dialog"
+     }
+    ]
+   },
+   {
+    "name": "DialogTitle",
+    "props": [],
+    "extends": [
+     {
+      "label": "Base UI Dialog.Title",
+      "href": "https://base-ui.com/react/components/dialog"
+     }
+    ]
+   },
+   {
+    "name": "DialogTrigger",
+    "props": [],
+    "extends": [
+     {
+      "label": "Base UI Dialog.Trigger",
+      "href": "https://base-ui.com/react/components/dialog"
+     }
+    ]
+   }
+  ],
+  "types": []
+ },
+ "alert-dialog": {
+  "components": [
+   {
+    "name": "AlertDialog",
+    "props": [
+     {
+      "name": "onOpenChange",
+      "type": "((open: boolean, eventDetails: AlertDialogRootChangeEventDetails) => void)",
+      "required": false,
+      "own": false
+     },
+     {
+      "name": "open",
+      "type": "boolean",
+      "required": false,
+      "own": false
+     },
+     {
+      "name": "defaultOpen",
+      "type": "boolean",
+      "required": false,
+      "own": false
+     }
+    ],
+    "extends": [
+     {
+      "label": "Base UI AlertDialog.Root",
+      "href": "https://base-ui.com/react/components/alert-dialog"
+     }
+    ]
+   },
+   {
+    "name": "AlertDialogAction",
+    "props": [
+     {
+      "name": "variant",
+      "type": "\"default\" | \"destructive\" | \"ghost\" | \"link\" | \"outline\" | \"secondary\"",
+      "required": false,
+      "own": true
+     },
+     {
+      "name": "size",
+      "type": "\"default\" | \"icon\" | \"icon-lg\" | \"icon-sm\" | \"icon-xs\" | \"lg\" | \"sm\" | \"xs\"",
+      "required": false,
+      "own": true
+     },
+     {
+      "name": "loading",
+      "type": "boolean",
+      "required": false,
+      "own": true
+     }
+    ],
+    "extends": [
+     {
+      "label": "Button"
+     }
+    ]
+   },
+   {
+    "name": "AlertDialogCancel",
+    "props": [
+     {
+      "name": "variant",
+      "type": "\"default\" | \"destructive\" | \"ghost\" | \"link\" | \"outline\" | \"secondary\"",
+      "required": false,
+      "default": "\"outline\"",
+      "own": true
+     },
+     {
+      "name": "size",
+      "type": "\"default\" | \"icon\" | \"icon-lg\" | \"icon-sm\" | \"icon-xs\" | \"lg\" | \"sm\" | \"xs\"",
+      "required": false,
+      "default": "\"default\"",
+      "own": true
+     }
+    ],
+    "extends": [
+     {
+      "label": "Base UI AlertDialog.Close",
+      "href": "https://base-ui.com/react/components/alert-dialog"
+     },
+     {
+      "label": "Button"
+     }
+    ]
+   },
+   {
+    "name": "AlertDialogContent",
+    "props": [
+     {
+      "name": "size",
+      "type": "\"default\" | \"sm\"",
+      "required": false,
+      "default": "\"default\"",
+      "own": true
+     }
+    ],
+    "extends": [
+     {
+      "label": "Base UI AlertDialog.Popup",
+      "href": "https://base-ui.com/react/components/alert-dialog"
+     }
+    ]
+   },
+   {
+    "name": "AlertDialogDescription",
+    "props": [],
+    "extends": [
+     {
+      "label": "AlertDialog.Description"
+     }
+    ]
+   },
+   {
+    "name": "AlertDialogFooter",
+    "props": [],
+    "extends": [
+     {
+      "label": "<div>"
+     }
+    ]
+   },
+   {
+    "name": "AlertDialogHeader",
+    "props": [],
+    "extends": [
+     {
+      "label": "<div>"
+     }
+    ]
+   },
+   {
+    "name": "AlertDialogMedia",
+    "props": [],
+    "extends": [
+     {
+      "label": "<div>"
+     }
+    ]
+   },
+   {
+    "name": "AlertDialogOverlay",
+    "props": [],
+    "extends": [
+     {
+      "label": "Base UI AlertDialog.Backdrop",
+      "href": "https://base-ui.com/react/components/alert-dialog"
+     }
+    ]
+   },
+   {
+    "name": "AlertDialogPortal",
+    "props": [],
+    "extends": [
+     {
+      "label": "Base UI AlertDialog.Portal",
+      "href": "https://base-ui.com/react/components/alert-dialog"
+     }
+    ]
+   },
+   {
+    "name": "AlertDialogTitle",
+    "props": [],
+    "extends": [
+     {
+      "label": "AlertDialog.Title"
+     }
+    ]
+   },
+   {
+    "name": "AlertDialogTrigger",
+    "props": [],
+    "extends": [
+     {
+      "label": "Base UI AlertDialog.Trigger",
+      "href": "https://base-ui.com/react/components/alert-dialog"
+     }
+    ]
+   }
+  ],
+  "types": []
+ },
+ "sheet": {
+  "components": [
+   {
+    "name": "Sheet",
+    "props": [
+     {
+      "name": "open",
+      "type": "boolean",
+      "required": false,
+      "own": false
+     },
+     {
+      "name": "defaultOpen",
+      "type": "boolean",
+      "required": false,
+      "own": false
+     },
+     {
+      "name": "modal",
+      "type": "\"trap-focus\" | boolean",
+      "required": false,
+      "own": false
+     },
+     {
+      "name": "onOpenChange",
+      "type": "((open: boolean, eventDetails: DialogRootChangeEventDetails) => void)",
+      "required": false,
+      "own": false
+     }
+    ],
+    "extends": [
+     {
+      "label": "Base UI Dialog.Root",
+      "href": "https://base-ui.com/react/components/dialog"
+     }
+    ]
+   },
+   {
+    "name": "SheetTrigger",
+    "props": [],
+    "extends": [
+     {
+      "label": "Base UI Dialog.Trigger",
+      "href": "https://base-ui.com/react/components/dialog"
+     }
+    ]
+   },
+   {
+    "name": "SheetClose",
+    "props": [],
+    "extends": [
+     {
+      "label": "Base UI Dialog.Close",
+      "href": "https://base-ui.com/react/components/dialog"
+     }
+    ]
+   },
+   {
+    "name": "SheetContent",
+    "props": [
+     {
+      "name": "side",
+      "type": "\"bottom\" | \"left\" | \"right\" | \"top\"",
+      "required": false,
+      "default": "\"right\"",
+      "own": true
+     },
+     {
+      "name": "showCloseButton",
+      "type": "boolean",
+      "required": false,
+      "default": "true",
+      "own": true
+     }
+    ],
+    "extends": [
+     {
+      "label": "Base UI Dialog.Popup",
+      "href": "https://base-ui.com/react/components/dialog"
+     }
+    ]
+   },
+   {
+    "name": "SheetHeader",
+    "props": [],
+    "extends": [
+     {
+      "label": "<div>"
+     }
+    ]
+   },
+   {
+    "name": "SheetFooter",
+    "props": [],
+    "extends": [
+     {
+      "label": "<div>"
+     }
+    ]
+   },
+   {
+    "name": "SheetTitle",
+    "props": [],
+    "extends": [
+     {
+      "label": "Base UI Dialog.Title",
+      "href": "https://base-ui.com/react/components/dialog"
+     }
+    ]
+   },
+   {
+    "name": "SheetDescription",
+    "props": [],
+    "extends": [
+     {
+      "label": "Base UI Dialog.Description",
+      "href": "https://base-ui.com/react/components/dialog"
+     }
+    ]
+   }
+  ],
+  "types": []
+ },
+ "drawer": {
+  "components": [
+   {
+    "name": "Drawer",
+    "props": [
+     {
+      "name": "showSwipeHandle",
+      "type": "boolean",
+      "required": false,
+      "own": true
+     },
+     {
+      "name": "open",
+      "type": "boolean",
+      "required": false,
+      "own": false
+     },
+     {
+      "name": "defaultOpen",
+      "type": "boolean",
+      "required": false,
+      "own": false
+     },
+     {
+      "name": "modal",
+      "type": "\"trap-focus\" | boolean",
+      "required": false,
+      "default": "true",
+      "own": false
+     },
+     {
+      "name": "onOpenChange",
+      "type": "((open: boolean, eventDetails: DrawerRootChangeEventDetails) => void)",
+      "required": false,
+      "own": false
+     },
+     {
+      "name": "swipeDirection",
+      "type": "SwipeDirection",
+      "required": false,
+      "default": "\"down\"",
+      "own": false
+     },
+     {
+      "name": "snapPoints",
+      "type": "DrawerSnapPoint[]",
+      "required": false,
+      "own": false
+     }
+    ],
+    "extends": [
+     {
+      "label": "Base UI Drawer.Root",
+      "href": "https://base-ui.com/react/components/drawer"
+     }
+    ]
+   },
+   {
+    "name": "DrawerPortal",
+    "props": [],
+    "extends": [
+     {
+      "label": "Base UI Drawer.Portal",
+      "href": "https://base-ui.com/react/components/drawer"
+     }
+    ]
+   },
+   {
+    "name": "DrawerOverlay",
+    "props": [],
+    "extends": [
+     {
+      "label": "Base UI Drawer.Backdrop",
+      "href": "https://base-ui.com/react/components/drawer"
+     }
+    ]
+   },
+   {
+    "name": "DrawerSwipeHandle",
+    "props": [],
+    "extends": [
+     {
+      "label": "<div>"
+     }
+    ]
+   },
+   {
+    "name": "DrawerTrigger",
+    "props": [],
+    "extends": [
+     {
+      "label": "Base UI Drawer.Trigger",
+      "href": "https://base-ui.com/react/components/drawer"
+     }
+    ]
+   },
+   {
+    "name": "DrawerClose",
+    "props": [],
+    "extends": [
+     {
+      "label": "Base UI Drawer.Close",
+      "href": "https://base-ui.com/react/components/drawer"
+     }
+    ]
+   },
+   {
+    "name": "DrawerContent",
+    "props": [],
+    "extends": [
+     {
+      "label": "Base UI Drawer.Popup",
+      "href": "https://base-ui.com/react/components/drawer"
+     }
+    ]
+   },
+   {
+    "name": "DrawerHeader",
+    "props": [],
+    "extends": [
+     {
+      "label": "<div>"
+     }
+    ]
+   },
+   {
+    "name": "DrawerFooter",
+    "props": [],
+    "extends": [
+     {
+      "label": "<div>"
+     }
+    ]
+   },
+   {
+    "name": "DrawerTitle",
+    "props": [],
+    "extends": [
+     {
+      "label": "Base UI Drawer.Title",
+      "href": "https://base-ui.com/react/components/drawer"
+     }
+    ]
+   },
+   {
+    "name": "DrawerDescription",
+    "props": [],
+    "extends": [
+     {
+      "label": "Base UI Drawer.Description",
+      "href": "https://base-ui.com/react/components/drawer"
+     }
+    ]
+   }
+  ],
+  "types": []
+ },
+ "popover": {
+  "components": [
+   {
+    "name": "Popover",
+    "props": [
+     {
+      "name": "defaultOpen",
+      "type": "boolean",
+      "required": false,
+      "own": false
+     },
+     {
+      "name": "open",
+      "type": "boolean",
+      "required": false,
+      "own": false
+     },
+     {
+      "name": "onOpenChange",
+      "type": "((open: boolean, eventDetails: PopoverRootChangeEventDetails) => void)",
+      "required": false,
+      "own": false
+     },
+     {
+      "name": "modal",
+      "type": "\"trap-focus\" | boolean",
+      "required": false,
+      "own": false
+     }
+    ],
+    "extends": [
+     {
+      "label": "Base UI Popover.Root",
+      "href": "https://base-ui.com/react/components/popover"
+     }
+    ]
+   },
+   {
+    "name": "PopoverContent",
+    "props": [
+     {
+      "name": "side",
+      "type": "Side",
+      "required": false,
+      "default": "\"bottom\"",
+      "own": false
+     },
+     {
+      "name": "sideOffset",
+      "type": "number | OffsetFunction",
+      "required": false,
+      "default": "4",
+      "own": false
+     },
+     {
+      "name": "align",
+      "type": "Align",
+      "required": false,
+      "default": "\"center\"",
+      "own": false
+     },
+     {
+      "name": "alignOffset",
+      "type": "number | OffsetFunction",
+      "required": false,
+      "default": "0",
+      "own": false
+     }
+    ],
+    "extends": [
+     {
+      "label": "Base UI Popover.Popup",
+      "href": "https://base-ui.com/react/components/popover"
+     },
+     {
+      "label": "Base UI Popover.Positioner",
+      "href": "https://base-ui.com/react/components/popover"
+     }
+    ]
+   },
+   {
+    "name": "PopoverDescription",
+    "props": [],
+    "extends": [
+     {
+      "label": "Base UI Popover.Description",
+      "href": "https://base-ui.com/react/components/popover"
+     }
+    ]
+   },
+   {
+    "name": "PopoverHeader",
+    "props": [],
+    "extends": [
+     {
+      "label": "<div>"
+     }
+    ]
+   },
+   {
+    "name": "PopoverTitle",
+    "props": [],
+    "extends": [
+     {
+      "label": "Base UI Popover.Title",
+      "href": "https://base-ui.com/react/components/popover"
+     }
+    ]
+   },
+   {
+    "name": "PopoverTrigger",
+    "props": [
+     {
+      "name": "delay",
+      "type": "number",
+      "required": false,
+      "own": false
+     }
+    ],
+    "extends": [
+     {
+      "label": "Base UI Popover.Trigger",
+      "href": "https://base-ui.com/react/components/popover"
+     }
+    ]
+   }
+  ],
+  "types": []
+ },
+ "tooltip": {
+  "components": [
+   {
+    "name": "Tooltip",
+    "props": [
+     {
+      "name": "defaultOpen",
+      "type": "boolean",
+      "required": false,
+      "own": false
+     },
+     {
+      "name": "open",
+      "type": "boolean",
+      "required": false,
+      "own": false
+     },
+     {
+      "name": "onOpenChange",
+      "type": "((open: boolean, eventDetails: TooltipRootChangeEventDetails) => void)",
+      "required": false,
+      "own": false
+     },
+     {
+      "name": "disabled",
+      "type": "boolean",
+      "required": false,
+      "own": false
+     }
+    ],
+    "extends": [
+     {
+      "label": "Base UI Tooltip.Root",
+      "href": "https://base-ui.com/react/components/tooltip"
+     }
+    ]
+   },
+   {
+    "name": "TooltipTrigger",
+    "props": [
+     {
+      "name": "delay",
+      "type": "number",
+      "required": false,
+      "own": false
+     },
+     {
+      "name": "disabled",
+      "type": "boolean",
+      "required": false,
+      "own": false
+     }
+    ],
+    "extends": [
+     {
+      "label": "Base UI Tooltip.Trigger",
+      "href": "https://base-ui.com/react/components/tooltip"
+     }
+    ]
+   },
+   {
+    "name": "TooltipContent",
+    "props": [
+     {
+      "name": "sideOffset",
+      "type": "number | OffsetFunction",
+      "required": false,
+      "default": "4",
+      "own": false
+     },
+     {
+      "name": "align",
+      "type": "Align",
+      "required": false,
+      "default": "\"center\"",
+      "own": false
+     },
+     {
+      "name": "alignOffset",
+      "type": "number | OffsetFunction",
+      "required": false,
+      "default": "0",
+      "own": false
+     },
+     {
+      "name": "side",
+      "type": "Side",
+      "required": false,
+      "default": "\"top\"",
+      "own": false
+     }
+    ],
+    "extends": [
+     {
+      "label": "Base UI Tooltip.Popup",
+      "href": "https://base-ui.com/react/components/tooltip"
+     },
+     {
+      "label": "Base UI Tooltip.Positioner",
+      "href": "https://base-ui.com/react/components/tooltip"
+     }
+    ]
+   },
+   {
+    "name": "TooltipProvider",
+    "props": [
+     {
+      "name": "delay",
+      "type": "number",
+      "required": false,
+      "default": "0",
+      "own": false
+     }
+    ],
+    "extends": [
+     {
+      "label": "Base UI Tooltip.Provider",
+      "href": "https://base-ui.com/react/components/tooltip"
+     }
+    ]
+   }
+  ],
+  "types": []
+ },
+ "dropdown-menu": {
+  "components": [
+   {
+    "name": "DropdownMenu",
+    "props": [
+     {
+      "name": "defaultOpen",
+      "type": "boolean",
+      "required": false,
+      "own": false
+     },
+     {
+      "name": "modal",
+      "type": "boolean",
+      "required": false,
+      "own": false
+     },
+     {
+      "name": "onOpenChange",
+      "type": "((open: boolean, eventDetails: MenuRootChangeEventDetails) => void)",
+      "required": false,
+      "own": false
+     },
+     {
+      "name": "open",
+      "type": "boolean",
+      "required": false,
+      "own": false
+     },
+     {
+      "name": "orientation",
+      "type": "MenuRootOrientation",
+      "required": false,
+      "own": false
+     },
+     {
+      "name": "disabled",
+      "type": "boolean",
+      "required": false,
+      "own": false
+     }
+    ],
+    "extends": [
+     {
+      "label": "Base UI Menu.Root",
+      "href": "https://base-ui.com/react/components/menu"
+     }
+    ]
+   },
+   {
+    "name": "DropdownMenuPortal",
+    "props": [],
+    "extends": [
+     {
+      "label": "Base UI Menu.Portal",
+      "href": "https://base-ui.com/react/components/menu"
+     }
+    ]
+   },
+   {
+    "name": "DropdownMenuTrigger",
+    "props": [
+     {
+      "name": "disabled",
+      "type": "boolean",
+      "required": false,
+      "own": false
+     },
+     {
+      "name": "delay",
+      "type": "number",
+      "required": false,
+      "own": false
+     }
+    ],
+    "extends": [
+     {
+      "label": "Base UI Menu.Trigger",
+      "href": "https://base-ui.com/react/components/menu"
+     }
+    ]
+   },
+   {
+    "name": "DropdownMenuContent",
+    "props": [
+     {
+      "name": "sideOffset",
+      "type": "number | OffsetFunction",
+      "required": false,
+      "default": "4",
+      "own": false
+     },
+     {
+      "name": "alignOffset",
+      "type": "number | OffsetFunction",
+      "required": false,
+      "default": "0",
+      "own": false
+     },
+     {
+      "name": "align",
+      "type": "Align",
+      "required": false,
+      "default": "\"start\"",
+      "own": false
+     },
+     {
+      "name": "side",
+      "type": "Side",
+      "required": false,
+      "default": "\"bottom\"",
+      "own": false
+     }
+    ],
+    "extends": [
+     {
+      "label": "Base UI Menu.Popup",
+      "href": "https://base-ui.com/react/components/menu"
+     },
+     {
+      "label": "Base UI Menu.Positioner",
+      "href": "https://base-ui.com/react/components/menu"
+     }
+    ]
+   },
+   {
+    "name": "DropdownMenuGroup",
+    "props": [],
+    "extends": [
+     {
+      "label": "Base UI Menu.Group",
+      "href": "https://base-ui.com/react/components/menu"
+     }
+    ]
+   },
+   {
+    "name": "DropdownMenuLabel",
+    "props": [
+     {
+      "name": "inset",
+      "type": "boolean",
+      "required": false,
+      "own": true
+     }
+    ],
+    "extends": [
+     {
+      "label": "Base UI Menu.GroupLabel",
+      "href": "https://base-ui.com/react/components/menu"
+     }
+    ]
+   },
+   {
+    "name": "DropdownMenuItem",
+    "props": [
+     {
+      "name": "inset",
+      "type": "boolean",
+      "required": false,
+      "own": true
+     },
+     {
+      "name": "variant",
+      "type": "\"default\" | \"destructive\"",
+      "required": false,
+      "default": "\"default\"",
+      "own": true
+     },
+     {
+      "name": "disabled",
+      "type": "boolean",
+      "required": false,
+      "own": false
+     }
+    ],
+    "extends": [
+     {
+      "label": "Base UI Menu.Item",
+      "href": "https://base-ui.com/react/components/menu"
+     }
+    ]
+   },
+   {
+    "name": "DropdownMenuCheckboxItem",
+    "props": [
+     {
+      "name": "inset",
+      "type": "boolean",
+      "required": false,
+      "own": true
+     },
+     {
+      "name": "checked",
+      "type": "boolean",
+      "required": false,
+      "own": false
+     },
+     {
+      "name": "defaultChecked",
+      "type": "boolean",
+      "required": false,
+      "own": false
+     },
+     {
+      "name": "onCheckedChange",
+      "type": "((checked: boolean, eventDetails: MenuRootChangeEventDetails) => void)",
+      "required": false,
+      "own": false
+     },
+     {
+      "name": "disabled",
+      "type": "boolean",
+      "required": false,
+      "own": false
+     }
+    ],
+    "extends": [
+     {
+      "label": "Base UI Menu.CheckboxItem",
+      "href": "https://base-ui.com/react/components/menu"
+     }
+    ]
+   },
+   {
+    "name": "DropdownMenuRadioGroup",
+    "props": [
+     {
+      "name": "value",
+      "type": "any",
+      "required": false,
+      "own": false
+     },
+     {
+      "name": "defaultValue",
+      "type": "any",
+      "required": false,
+      "own": false
+     },
+     {
+      "name": "onValueChange",
+      "type": "((value: any, eventDetails: MenuRootChangeEventDetails) => void)",
+      "required": false,
+      "own": false
+     },
+     {
+      "name": "disabled",
+      "type": "boolean",
+      "required": false,
+      "own": false
+     }
+    ],
+    "extends": [
+     {
+      "label": "Base UI Menu.RadioGroup",
+      "href": "https://base-ui.com/react/components/menu"
+     }
+    ]
+   },
+   {
+    "name": "DropdownMenuRadioItem",
+    "props": [
+     {
+      "name": "value",
+      "type": "any",
+      "required": true,
+      "own": false
+     },
+     {
+      "name": "inset",
+      "type": "boolean",
+      "required": false,
+      "own": true
+     },
+     {
+      "name": "disabled",
+      "type": "boolean",
+      "required": false,
+      "own": false
+     }
+    ],
+    "extends": [
+     {
+      "label": "Base UI Menu.RadioItem",
+      "href": "https://base-ui.com/react/components/menu"
+     }
+    ]
+   },
+   {
+    "name": "DropdownMenuSeparator",
+    "props": [
+     {
+      "name": "orientation",
+      "type": "Orientation",
+      "required": false,
+      "own": false
+     }
+    ],
+    "extends": [
+     {
+      "label": "Base UI Menu.Separator",
+      "href": "https://base-ui.com/react/components/menu"
+     }
+    ]
+   },
+   {
+    "name": "DropdownMenuShortcut",
+    "props": [],
+    "extends": [
+     {
+      "label": "<span>"
+     }
+    ]
+   },
+   {
+    "name": "DropdownMenuSub",
+    "props": [
+     {
+      "name": "onOpenChange",
+      "type": "((open: boolean, eventDetails: MenuRootChangeEventDetails) => void)",
+      "required": false,
+      "own": false
+     },
+     {
+      "name": "defaultOpen",
+      "type": "boolean",
+      "required": false,
+      "own": false
+     },
+     {
+      "name": "open",
+      "type": "boolean",
+      "required": false,
+      "own": false
+     },
+     {
+      "name": "orientation",
+      "type": "MenuRootOrientation",
+      "required": false,
+      "own": false
+     },
+     {
+      "name": "disabled",
+      "type": "boolean",
+      "required": false,
+      "own": false
+     }
+    ],
+    "extends": [
+     {
+      "label": "Base UI Menu.SubmenuRoot",
+      "href": "https://base-ui.com/react/components/menu"
+     }
+    ]
+   },
+   {
+    "name": "DropdownMenuSubTrigger",
+    "props": [
+     {
+      "name": "inset",
+      "type": "boolean",
+      "required": false,
+      "own": true
+     },
+     {
+      "name": "disabled",
+      "type": "boolean",
+      "required": false,
+      "own": false
+     },
+     {
+      "name": "delay",
+      "type": "number",
+      "required": false,
+      "own": false
+     }
+    ],
+    "extends": [
+     {
+      "label": "Base UI Menu.SubmenuTrigger",
+      "href": "https://base-ui.com/react/components/menu"
+     }
+    ]
+   },
+   {
+    "name": "DropdownMenuSubContent",
+    "props": [
+     {
+      "name": "sideOffset",
+      "type": "number | OffsetFunction",
+      "required": false,
+      "default": "0",
+      "own": false
+     },
+     {
+      "name": "alignOffset",
+      "type": "number | OffsetFunction",
+      "required": false,
+      "default": "-3",
+      "own": false
+     },
+     {
+      "name": "align",
+      "type": "Align",
+      "required": false,
+      "default": "\"start\"",
+      "own": false
+     },
+     {
+      "name": "side",
+      "type": "Side",
+      "required": false,
+      "default": "\"right\"",
+      "own": false
+     }
+    ],
+    "extends": [
+     {
+      "label": "DropdownMenuContent"
+     }
+    ]
+   }
+  ],
+  "types": []
+ },
+ "context-menu": {
+  "components": [
+   {
+    "name": "ContextMenu",
+    "props": [
+     {
+      "name": "onOpenChange",
+      "type": "((open: boolean, eventDetails: ContextMenuRootChangeEventDetails) => void)",
+      "required": false,
+      "own": false
+     },
+     {
+      "name": "defaultOpen",
+      "type": "boolean",
+      "required": false,
+      "own": false
+     },
+     {
+      "name": "open",
+      "type": "boolean",
+      "required": false,
+      "own": false
+     },
+     {
+      "name": "orientation",
+      "type": "MenuRootOrientation",
+      "required": false,
+      "own": false
+     },
+     {
+      "name": "disabled",
+      "type": "boolean",
+      "required": false,
+      "own": false
+     }
+    ],
+    "extends": [
+     {
+      "label": "Base UI ContextMenu.Root",
+      "href": "https://base-ui.com/react/components/context-menu"
+     }
+    ]
+   },
+   {
+    "name": "ContextMenuTrigger",
+    "props": [],
+    "extends": [
+     {
+      "label": "Base UI ContextMenu.Trigger",
+      "href": "https://base-ui.com/react/components/context-menu"
+     }
+    ]
+   },
+   {
+    "name": "ContextMenuContent",
+    "props": [
+     {
+      "name": "side",
+      "type": "Side",
+      "required": false,
+      "default": "\"right\"",
+      "own": false
+     },
+     {
+      "name": "sideOffset",
+      "type": "number | OffsetFunction",
+      "required": false,
+      "default": "0",
+      "own": false
+     },
+     {
+      "name": "align",
+      "type": "Align",
+      "required": false,
+      "default": "\"start\"",
+      "own": false
+     },
+     {
+      "name": "alignOffset",
+      "type": "number | OffsetFunction",
+      "required": false,
+      "default": "4",
+      "own": false
+     }
+    ],
+    "extends": [
+     {
+      "label": "Base UI ContextMenu.Popup",
+      "href": "https://base-ui.com/react/components/context-menu"
+     },
+     {
+      "label": "Base UI ContextMenu.Positioner",
+      "href": "https://base-ui.com/react/components/context-menu"
+     }
+    ]
+   },
+   {
+    "name": "ContextMenuItem",
+    "props": [
+     {
+      "name": "inset",
+      "type": "boolean",
+      "required": false,
+      "own": true
+     },
+     {
+      "name": "variant",
+      "type": "\"default\" | \"destructive\"",
+      "required": false,
+      "default": "\"default\"",
+      "own": true
+     },
+     {
+      "name": "disabled",
+      "type": "boolean",
+      "required": false,
+      "own": false
+     }
+    ],
+    "extends": [
+     {
+      "label": "Base UI ContextMenu.Item",
+      "href": "https://base-ui.com/react/components/context-menu"
+     }
+    ]
+   },
+   {
+    "name": "ContextMenuCheckboxItem",
+    "props": [
+     {
+      "name": "inset",
+      "type": "boolean",
+      "required": false,
+      "own": true
+     },
+     {
+      "name": "checked",
+      "type": "boolean",
+      "required": false,
+      "own": false
+     },
+     {
+      "name": "defaultChecked",
+      "type": "boolean",
+      "required": false,
+      "own": false
+     },
+     {
+      "name": "onCheckedChange",
+      "type": "((checked: boolean, eventDetails: MenuRootChangeEventDetails) => void)",
+      "required": false,
+      "own": false
+     },
+     {
+      "name": "disabled",
+      "type": "boolean",
+      "required": false,
+      "own": false
+     }
+    ],
+    "extends": [
+     {
+      "label": "Base UI ContextMenu.CheckboxItem",
+      "href": "https://base-ui.com/react/components/context-menu"
+     }
+    ]
+   },
+   {
+    "name": "ContextMenuRadioItem",
+    "props": [
+     {
+      "name": "value",
+      "type": "any",
+      "required": true,
+      "own": false
+     },
+     {
+      "name": "inset",
+      "type": "boolean",
+      "required": false,
+      "own": true
+     },
+     {
+      "name": "disabled",
+      "type": "boolean",
+      "required": false,
+      "own": false
+     }
+    ],
+    "extends": [
+     {
+      "label": "Base UI ContextMenu.RadioItem",
+      "href": "https://base-ui.com/react/components/context-menu"
+     }
+    ]
+   },
+   {
+    "name": "ContextMenuLabel",
+    "props": [
+     {
+      "name": "inset",
+      "type": "boolean",
+      "required": false,
+      "own": true
+     }
+    ],
+    "extends": [
+     {
+      "label": "Base UI ContextMenu.GroupLabel",
+      "href": "https://base-ui.com/react/components/context-menu"
+     }
+    ]
+   },
+   {
+    "name": "ContextMenuSeparator",
+    "props": [
+     {
+      "name": "orientation",
+      "type": "Orientation",
+      "required": false,
+      "own": false
+     }
+    ],
+    "extends": [
+     {
+      "label": "Base UI ContextMenu.Separator",
+      "href": "https://base-ui.com/react/components/context-menu"
+     }
+    ]
+   },
+   {
+    "name": "ContextMenuShortcut",
+    "props": [],
+    "extends": [
+     {
+      "label": "<span>"
+     }
+    ]
+   },
+   {
+    "name": "ContextMenuGroup",
+    "props": [],
+    "extends": [
+     {
+      "label": "Base UI ContextMenu.Group",
+      "href": "https://base-ui.com/react/components/context-menu"
+     }
+    ]
+   },
+   {
+    "name": "ContextMenuPortal",
+    "props": [],
+    "extends": [
+     {
+      "label": "Base UI ContextMenu.Portal",
+      "href": "https://base-ui.com/react/components/context-menu"
+     }
+    ]
+   },
+   {
+    "name": "ContextMenuSub",
+    "props": [
+     {
+      "name": "onOpenChange",
+      "type": "((open: boolean, eventDetails: MenuRootChangeEventDetails) => void)",
+      "required": false,
+      "own": false
+     },
+     {
+      "name": "defaultOpen",
+      "type": "boolean",
+      "required": false,
+      "own": false
+     },
+     {
+      "name": "open",
+      "type": "boolean",
+      "required": false,
+      "own": false
+     },
+     {
+      "name": "orientation",
+      "type": "MenuRootOrientation",
+      "required": false,
+      "own": false
+     },
+     {
+      "name": "disabled",
+      "type": "boolean",
+      "required": false,
+      "own": false
+     }
+    ],
+    "extends": [
+     {
+      "label": "Base UI ContextMenu.SubmenuRoot",
+      "href": "https://base-ui.com/react/components/context-menu"
+     }
+    ]
+   },
+   {
+    "name": "ContextMenuSubContent",
+    "props": [
+     {
+      "name": "side",
+      "type": "Side",
+      "required": false,
+      "own": false
+     },
+     {
+      "name": "sideOffset",
+      "type": "number | OffsetFunction",
+      "required": false,
+      "own": false
+     },
+     {
+      "name": "align",
+      "type": "Align",
+      "required": false,
+      "own": false
+     }
+    ],
+    "extends": [
+     {
+      "label": "ContextMenuContent"
+     }
+    ]
+   },
+   {
+    "name": "ContextMenuSubTrigger",
+    "props": [
+     {
+      "name": "inset",
+      "type": "boolean",
+      "required": false,
+      "own": true
+     },
+     {
+      "name": "disabled",
+      "type": "boolean",
+      "required": false,
+      "own": false
+     },
+     {
+      "name": "delay",
+      "type": "number",
+      "required": false,
+      "own": false
+     }
+    ],
+    "extends": [
+     {
+      "label": "Base UI ContextMenu.SubmenuTrigger",
+      "href": "https://base-ui.com/react/components/context-menu"
+     }
+    ]
+   },
+   {
+    "name": "ContextMenuRadioGroup",
+    "props": [
+     {
+      "name": "value",
+      "type": "any",
+      "required": false,
+      "own": false
+     },
+     {
+      "name": "defaultValue",
+      "type": "any",
+      "required": false,
+      "own": false
+     },
+     {
+      "name": "onValueChange",
+      "type": "((value: any, eventDetails: MenuRootChangeEventDetails) => void)",
+      "required": false,
+      "own": false
+     },
+     {
+      "name": "disabled",
+      "type": "boolean",
+      "required": false,
+      "own": false
+     }
+    ],
+    "extends": [
+     {
+      "label": "Base UI ContextMenu.RadioGroup",
+      "href": "https://base-ui.com/react/components/context-menu"
+     }
+    ]
+   }
+  ],
+  "types": []
+ },
+ "command": {
+  "components": [
+   {
+    "name": "Command",
+    "props": [
+     {
+      "name": "defaultValue",
+      "type": "string | (readonly string[] & string)",
+      "required": false,
+      "own": false
+     },
+     {
+      "name": "value",
+      "type": "string",
+      "required": false,
+      "own": false
+     },
+     {
+      "name": "onValueChange",
+      "type": "((value: string) => void)",
+      "required": false,
+      "own": false
+     }
+    ],
+    "extends": [
+     {
+      "label": "Command"
+     }
+    ]
+   },
+   {
+    "name": "CommandDialog",
+    "props": [
+     {
+      "name": "title",
+      "type": "string",
+      "required": false,
+      "own": true
+     },
+     {
+      "name": "description",
+      "type": "string",
+      "required": false,
+      "own": true
+     },
+     {
+      "name": "showCloseButton",
+      "type": "boolean",
+      "required": false,
+      "default": "false",
+      "own": true
+     },
+     {
+      "name": "open",
+      "type": "boolean",
+      "required": false,
+      "own": false
+     },
+     {
+      "name": "defaultOpen",
+      "type": "boolean",
+      "required": false,
+      "own": false
+     },
+     {
+      "name": "modal",
+      "type": "\"trap-focus\" | boolean",
+      "required": false,
+      "own": false
+     },
+     {
+      "name": "onOpenChange",
+      "type": "((open: boolean, eventDetails: DialogRootChangeEventDetails) => void)",
+      "required": false,
+      "own": false
+     }
+    ],
+    "extends": [
+     {
+      "label": "Dialog"
+     }
+    ]
+   },
+   {
+    "name": "CommandInput",
+    "props": [
+     {
+      "name": "value",
+      "type": "string",
+      "required": false,
+      "own": false
+     },
+     {
+      "name": "onValueChange",
+      "type": "((search: string) => void)",
+      "required": false,
+      "own": false
+     }
+    ],
+    "extends": [
+     {
+      "label": "Command.Input"
+     }
+    ]
+   },
+   {
+    "name": "CommandList",
+    "props": [],
+    "extends": [
+     {
+      "label": "Command.List"
+     }
+    ]
+   },
+   {
+    "name": "CommandEmpty",
+    "props": [],
+    "extends": [
+     {
+      "label": "Command.Empty"
+     }
+    ]
+   },
+   {
+    "name": "CommandGroup",
+    "props": [
+     {
+      "name": "value",
+      "type": "string",
+      "required": false,
+      "own": false
+     }
+    ],
+    "extends": [
+     {
+      "label": "Command.Group"
+     }
+    ]
+   },
+   {
+    "name": "CommandItem",
+    "props": [
+     {
+      "name": "disabled",
+      "type": "boolean",
+      "required": false,
+      "own": false
+     },
+     {
+      "name": "onSelect",
+      "type": "((value: string) => void)",
+      "required": false,
+      "own": false
+     },
+     {
+      "name": "value",
+      "type": "string",
+      "required": false,
+      "own": false
+     }
+    ],
+    "extends": [
+     {
+      "label": "Command.Item"
+     }
+    ]
+   },
+   {
+    "name": "CommandShortcut",
+    "props": [],
+    "extends": [
+     {
+      "label": "<span>"
+     }
+    ]
+   },
+   {
+    "name": "CommandSeparator",
+    "props": [],
+    "extends": [
+     {
+      "label": "Command.Separator"
+     }
+    ]
+   }
+  ],
+  "types": []
+ },
+ "sonner": {
+  "components": [
+   {
+    "name": "Toaster",
+    "props": [
+     {
+      "name": "position",
+      "type": "Position",
+      "required": false,
+      "own": false
+     },
+     {
+      "name": "duration",
+      "type": "number",
+      "required": false,
+      "own": false
+     }
+    ],
+    "extends": []
+   }
+  ],
+  "types": []
+ },
+ "tabs": {
+  "components": [
+   {
+    "name": "Tabs",
+    "props": [
+     {
+      "name": "value",
+      "type": "any",
+      "required": false,
+      "own": false
+     },
+     {
+      "name": "defaultValue",
+      "type": "any",
+      "required": false,
+      "own": false
+     },
+     {
+      "name": "orientation",
+      "type": "Orientation",
+      "required": false,
+      "default": "\"horizontal\"",
+      "own": false
+     },
+     {
+      "name": "onValueChange",
+      "type": "((value: any, eventDetails: TabsRootChangeEventDetails) => void)",
+      "required": false,
+      "own": false
+     }
+    ],
+    "extends": [
+     {
+      "label": "Base UI Tabs.Root",
+      "href": "https://base-ui.com/react/components/tabs"
+     }
+    ]
+   },
+   {
+    "name": "TabsList",
+    "props": [
+     {
+      "name": "variant",
+      "type": "\"default\" | \"line\"",
+      "required": false,
+      "default": "\"default\"",
+      "own": true
+     }
+    ],
+    "extends": [
+     {
+      "label": "Base UI Tabs.List",
+      "href": "https://base-ui.com/react/components/tabs"
+     }
+    ]
+   },
+   {
+    "name": "TabsTrigger",
+    "props": [
+     {
+      "name": "value",
+      "type": "any",
+      "required": true,
+      "own": false
+     },
+     {
+      "name": "disabled",
+      "type": "boolean",
+      "required": false,
+      "own": false
+     }
+    ],
+    "extends": [
+     {
+      "label": "Base UI Tabs.Tab",
+      "href": "https://base-ui.com/react/components/tabs"
+     }
+    ]
+   },
+   {
+    "name": "TabsContent",
+    "props": [
+     {
+      "name": "value",
+      "type": "any",
+      "required": true,
+      "own": false
+     }
+    ],
+    "extends": [
+     {
+      "label": "Base UI Tabs.Panel",
+      "href": "https://base-ui.com/react/components/tabs"
+     }
+    ]
+   }
+  ],
+  "types": []
+ },
+ "breadcrumb": {
+  "components": [
+   {
+    "name": "Breadcrumb",
+    "props": [],
+    "extends": [
+     {
+      "label": "<nav>"
+     }
+    ]
+   },
+   {
+    "name": "BreadcrumbList",
+    "props": [],
+    "extends": [
+     {
+      "label": "<ol>"
+     }
+    ]
+   },
+   {
+    "name": "BreadcrumbItem",
+    "props": [],
+    "extends": [
+     {
+      "label": "<li>"
+     }
+    ]
+   },
+   {
+    "name": "BreadcrumbLink",
+    "props": [
+     {
+      "name": "render",
+      "type": "ComponentRenderFn<HTMLProps, {}> | ReactElement<unknown, string | JSXElementConstructor…",
+      "required": false,
+      "own": false
+     }
+    ],
+    "extends": [
+     {
+      "label": "<a>"
+     }
+    ]
+   },
+   {
+    "name": "BreadcrumbPage",
+    "props": [],
+    "extends": [
+     {
+      "label": "<span>"
+     }
+    ]
+   },
+   {
+    "name": "BreadcrumbSeparator",
+    "props": [],
+    "extends": [
+     {
+      "label": "<li>"
+     }
+    ]
+   },
+   {
+    "name": "BreadcrumbEllipsis",
+    "props": [],
+    "extends": [
+     {
+      "label": "<span>"
+     }
+    ]
+   }
+  ],
+  "types": []
+ },
+ "pagination": {
+  "components": [
+   {
+    "name": "Pagination",
+    "props": [],
+    "extends": [
+     {
+      "label": "<nav>"
+     }
+    ]
+   },
+   {
+    "name": "PaginationContent",
+    "props": [],
+    "extends": [
+     {
+      "label": "<ul>"
+     }
+    ]
+   },
+   {
+    "name": "PaginationEllipsis",
+    "props": [],
+    "extends": [
+     {
+      "label": "<span>"
+     }
+    ]
+   },
+   {
+    "name": "PaginationItem",
+    "props": [],
+    "extends": [
+     {
+      "label": "<li>"
+     }
+    ]
+   },
+   {
+    "name": "PaginationLink",
+    "props": [
+     {
+      "name": "isActive",
+      "type": "boolean",
+      "required": false,
+      "own": true
+     },
+     {
+      "name": "size",
+      "type": "\"default\" | \"icon\" | \"icon-lg\" | \"icon-sm\" | \"icon-xs\" | \"lg\" | \"sm\" | \"xs\"",
+      "required": false,
+      "default": "\"icon\"",
+      "own": true
+     }
+    ],
+    "extends": []
+   },
+   {
+    "name": "PaginationNext",
+    "props": [
+     {
+      "name": "isActive",
+      "type": "boolean",
+      "required": false,
+      "own": true
+     },
+     {
+      "name": "size",
+      "type": "\"default\" | \"icon\" | \"icon-lg\" | \"icon-sm\" | \"icon-xs\" | \"lg\" | \"sm\" | \"xs\"",
+      "required": false,
+      "own": true
+     },
+     {
+      "name": "text",
+      "type": "string",
+      "required": false,
+      "own": true
+     }
+    ],
+    "extends": [
+     {
+      "label": "PaginationLink"
+     }
+    ]
+   },
+   {
+    "name": "PaginationPrevious",
+    "props": [
+     {
+      "name": "isActive",
+      "type": "boolean",
+      "required": false,
+      "own": true
+     },
+     {
+      "name": "size",
+      "type": "\"default\" | \"icon\" | \"icon-lg\" | \"icon-sm\" | \"icon-xs\" | \"lg\" | \"sm\" | \"xs\"",
+      "required": false,
+      "own": true
+     },
+     {
+      "name": "text",
+      "type": "string",
+      "required": false,
+      "own": true
+     }
+    ],
+    "extends": [
+     {
+      "label": "PaginationLink"
+     }
+    ]
+   }
+  ],
+  "types": []
+ },
+ "sidebar": {
+  "components": [
+   {
+    "name": "Sidebar",
+    "props": [
+     {
+      "name": "side",
+      "type": "\"left\" | \"right\"",
+      "required": false,
+      "default": "\"left\"",
+      "own": true
+     },
+     {
+      "name": "variant",
+      "type": "\"floating\" | \"inset\" | \"sidebar\"",
+      "required": false,
+      "default": "\"sidebar\"",
+      "own": true
+     },
+     {
+      "name": "collapsible",
+      "type": "\"icon\" | \"none\" | \"offcanvas\"",
+      "required": false,
+      "default": "\"offcanvas\"",
+      "own": true
+     },
+     {
+      "name": "dir",
+      "type": "string",
+      "required": false,
+      "own": false
+     }
+    ],
+    "extends": [
+     {
+      "label": "<div>"
+     }
+    ]
+   },
+   {
+    "name": "SidebarContent",
+    "props": [],
+    "extends": [
+     {
+      "label": "<div>"
+     }
+    ]
+   },
+   {
+    "name": "SidebarFooter",
+    "props": [],
+    "extends": [
+     {
+      "label": "<div>"
+     }
+    ]
+   },
+   {
+    "name": "SidebarGroup",
+    "props": [],
+    "extends": [
+     {
+      "label": "<div>"
+     }
+    ]
+   },
+   {
+    "name": "SidebarGroupAction",
+    "props": [
+     {
+      "name": "render",
+      "type": "ComponentRenderFn<HTMLProps, {}> | ReactElement<unknown, string | JSXElementConstructor…",
+      "required": false,
+      "own": false
+     }
+    ],
+    "extends": [
+     {
+      "label": "<button>"
+     }
+    ]
+   },
+   {
+    "name": "SidebarGroupContent",
+    "props": [],
+    "extends": [
+     {
+      "label": "<div>"
+     }
+    ]
+   },
+   {
+    "name": "SidebarGroupLabel",
+    "props": [
+     {
+      "name": "render",
+      "type": "ComponentRenderFn<HTMLProps, {}> | ReactElement<unknown, string | JSXElementConstructor…",
+      "required": false,
+      "own": false
+     }
+    ],
+    "extends": [
+     {
+      "label": "<div>"
+     }
+    ]
+   },
+   {
+    "name": "SidebarHeader",
+    "props": [],
+    "extends": [
+     {
+      "label": "<div>"
+     }
+    ]
+   },
+   {
+    "name": "SidebarInput",
+    "props": [
+     {
+      "name": "disabled",
+      "type": "boolean",
+      "required": false,
+      "own": false
+     },
+     {
+      "name": "placeholder",
+      "type": "string",
+      "required": false,
+      "own": false
+     },
+     {
+      "name": "value",
+      "type": "string | number | readonly string[]",
+      "required": false,
+      "own": false
+     },
+     {
+      "name": "defaultValue",
+      "type": "string | number | readonly string[]",
+      "required": false,
+      "own": false
+     }
+    ],
+    "extends": [
+     {
+      "label": "Input"
+     }
+    ]
+   },
+   {
+    "name": "SidebarInset",
+    "props": [],
+    "extends": [
+     {
+      "label": "<main>"
+     }
+    ]
+   },
+   {
+    "name": "SidebarMenu",
+    "props": [],
+    "extends": [
+     {
+      "label": "<ul>"
+     }
+    ]
+   },
+   {
+    "name": "SidebarMenuAction",
+    "props": [
+     {
+      "name": "showOnHover",
+      "type": "boolean",
+      "required": false,
+      "default": "false",
+      "own": true
+     },
+     {
+      "name": "render",
+      "type": "ComponentRenderFn<HTMLProps, {}> | ReactElement<unknown, string | JSXElementConstructor…",
+      "required": false,
+      "own": false
+     }
+    ],
+    "extends": [
+     {
+      "label": "<button>"
+     }
+    ]
+   },
+   {
+    "name": "SidebarMenuBadge",
+    "props": [],
+    "extends": [
+     {
+      "label": "<div>"
+     }
+    ]
+   },
+   {
+    "name": "SidebarMenuButton",
+    "props": [
+     {
+      "name": "isActive",
+      "type": "boolean",
+      "required": false,
+      "default": "false",
+      "own": true
+     },
+     {
+      "name": "tooltip",
+      "type": "string | (TooltipPopupProps & Pick<TooltipPositionerProps, \"align\" | \"alignOffset\" | \"s…",
+      "required": false,
+      "own": true
+     },
+     {
+      "name": "variant",
+      "type": "\"default\" | \"outline\"",
+      "required": false,
+      "default": "\"default\"",
+      "own": true
+     },
+     {
+      "name": "size",
+      "type": "\"default\" | \"lg\" | \"sm\"",
+      "required": false,
+      "default": "\"default\"",
+      "own": true
+     },
+     {
+      "name": "render",
+      "type": "ComponentRenderFn<HTMLProps, {}> | ReactElement<unknown, string | JSXElementConstructor…",
+      "required": false,
+      "own": false
+     }
+    ],
+    "extends": [
+     {
+      "label": "<button>"
+     },
+     {
+      "label": "TooltipContent"
+     }
+    ]
+   },
+   {
+    "name": "SidebarMenuItem",
+    "props": [],
+    "extends": [
+     {
+      "label": "<li>"
+     }
+    ]
+   },
+   {
+    "name": "SidebarMenuSkeleton",
+    "props": [
+     {
+      "name": "showIcon",
+      "type": "boolean",
+      "required": false,
+      "default": "false",
+      "own": true
+     }
+    ],
+    "extends": [
+     {
+      "label": "<div>"
+     }
+    ]
+   },
+   {
+    "name": "SidebarMenuSub",
+    "props": [],
+    "extends": [
+     {
+      "label": "<ul>"
+     }
+    ]
+   },
+   {
+    "name": "SidebarMenuSubButton",
+    "props": [
+     {
+      "name": "size",
+      "type": "\"md\" | \"sm\"",
+      "required": false,
+      "default": "\"md\"",
+      "own": true
+     },
+     {
+      "name": "isActive",
+      "type": "boolean",
+      "required": false,
+      "default": "false",
+      "own": true
+     },
+     {
+      "name": "render",
+      "type": "ComponentRenderFn<HTMLProps, {}> | ReactElement<unknown, string | JSXElementConstructor…",
+      "required": false,
+      "own": false
+     }
+    ],
+    "extends": [
+     {
+      "label": "<a>"
+     }
+    ]
+   },
+   {
+    "name": "SidebarMenuSubItem",
+    "props": [],
+    "extends": [
+     {
+      "label": "<li>"
+     }
+    ]
+   },
+   {
+    "name": "SidebarProvider",
+    "props": [
+     {
+      "name": "defaultOpen",
+      "type": "boolean",
+      "required": false,
+      "default": "true",
+      "own": true
+     },
+     {
+      "name": "open",
+      "type": "boolean",
+      "required": false,
+      "own": true
+     },
+     {
+      "name": "onOpenChange",
+      "type": "((open: boolean) => void)",
+      "required": false,
+      "own": true
+     }
+    ],
+    "extends": [
+     {
+      "label": "<div>"
+     }
+    ]
+   },
+   {
+    "name": "SidebarRail",
+    "props": [],
+    "extends": [
+     {
+      "label": "<button>"
+     }
+    ]
+   },
+   {
+    "name": "SidebarSeparator",
+    "props": [
+     {
+      "name": "orientation",
+      "type": "Orientation",
+      "required": false,
+      "own": false
+     }
+    ],
+    "extends": [
+     {
+      "label": "Separator"
+     }
+    ]
+   },
+   {
+    "name": "SidebarTrigger",
+    "props": [
+     {
+      "name": "variant",
+      "type": "\"default\" | \"destructive\" | \"ghost\" | \"link\" | \"outline\" | \"secondary\"",
+      "required": false,
+      "own": true
+     },
+     {
+      "name": "size",
+      "type": "\"default\" | \"icon\" | \"icon-lg\" | \"icon-sm\" | \"icon-xs\" | \"lg\" | \"sm\" | \"xs\"",
+      "required": false,
+      "own": true
+     },
+     {
+      "name": "loading",
+      "type": "boolean",
+      "required": false,
+      "own": true
+     },
+     {
+      "name": "onClick",
+      "type": "((event: BaseUIEvent<MouseEvent<HTMLButtonElement, MouseEvent>>) => void)",
+      "required": false,
+      "own": false
+     }
+    ],
+    "extends": [
+     {
+      "label": "Button"
+     }
+    ]
+   }
+  ],
+  "types": []
+ },
+ "accordion": {
+  "components": [
+   {
+    "name": "Accordion",
+    "props": [
+     {
+      "name": "value",
+      "type": "AccordionValue<any>",
+      "required": false,
+      "own": false
+     },
+     {
+      "name": "defaultValue",
+      "type": "AccordionValue<any>",
+      "required": false,
+      "own": false
+     },
+     {
+      "name": "disabled",
+      "type": "boolean",
+      "required": false,
+      "own": false
+     },
+     {
+      "name": "onValueChange",
+      "type": "((value: AccordionValue<any>, eventDetails: AccordionRootChangeEventDetails) => void)",
+      "required": false,
+      "own": false
+     },
+     {
+      "name": "multiple",
+      "type": "boolean",
+      "required": false,
+      "own": false
+     },
+     {
+      "name": "orientation",
+      "type": "Orientation",
+      "required": false,
+      "own": false
+     }
+    ],
+    "extends": [
+     {
+      "label": "Base UI Accordion.Root",
+      "href": "https://base-ui.com/react/components/accordion"
+     }
+    ]
+   },
+   {
+    "name": "AccordionItem",
+    "props": [
+     {
+      "name": "value",
+      "type": "any",
+      "required": false,
+      "own": false
+     },
+     {
+      "name": "onOpenChange",
+      "type": "((open: boolean, eventDetails: AccordionItemChangeEventDetails) => void)",
+      "required": false,
+      "own": false
+     },
+     {
+      "name": "disabled",
+      "type": "boolean",
+      "required": false,
+      "own": false
+     }
+    ],
+    "extends": [
+     {
+      "label": "Base UI Accordion.Item",
+      "href": "https://base-ui.com/react/components/accordion"
+     }
+    ]
+   },
+   {
+    "name": "AccordionTrigger",
+    "props": [],
+    "extends": [
+     {
+      "label": "Base UI Accordion.Trigger",
+      "href": "https://base-ui.com/react/components/accordion"
+     }
+    ]
+   },
+   {
+    "name": "AccordionContent",
+    "props": [],
+    "extends": [
+     {
+      "label": "Base UI Accordion.Panel",
+      "href": "https://base-ui.com/react/components/accordion"
+     }
+    ]
+   }
+  ],
+  "types": []
+ },
+ "collapsible": {
+  "components": [
+   {
+    "name": "Collapsible",
+    "props": [
+     {
+      "name": "open",
+      "type": "boolean",
+      "required": false,
+      "own": false
+     },
+     {
+      "name": "defaultOpen",
+      "type": "boolean",
+      "required": false,
+      "own": false
+     },
+     {
+      "name": "onOpenChange",
+      "type": "((open: boolean, eventDetails: CollapsibleRootChangeEventDetails) => void)",
+      "required": false,
+      "own": false
+     },
+     {
+      "name": "disabled",
+      "type": "boolean",
+      "required": false,
+      "own": false
+     }
+    ],
+    "extends": [
+     {
+      "label": "Base UI Collapsible.Root",
+      "href": "https://base-ui.com/react/components/collapsible"
+     }
+    ]
+   },
+   {
+    "name": "CollapsibleTrigger",
+    "props": [],
+    "extends": [
+     {
+      "label": "Base UI Collapsible.Trigger",
+      "href": "https://base-ui.com/react/components/collapsible"
+     }
+    ]
+   },
+   {
+    "name": "CollapsibleContent",
+    "props": [],
+    "extends": [
+     {
+      "label": "Base UI Collapsible.Panel",
+      "href": "https://base-ui.com/react/components/collapsible"
+     }
+    ]
+   }
+  ],
+  "types": []
+ },
+ "card": {
+  "components": [
+   {
+    "name": "Card",
+    "props": [
+     {
+      "name": "size",
+      "type": "\"default\" | \"sm\"",
+      "required": false,
+      "default": "\"default\"",
+      "own": true
+     }
+    ],
+    "extends": [
+     {
+      "label": "<div>"
+     }
+    ]
+   },
+   {
+    "name": "CardHeader",
+    "props": [],
+    "extends": [
+     {
+      "label": "<div>"
+     }
+    ]
+   },
+   {
+    "name": "CardFooter",
+    "props": [],
+    "extends": [
+     {
+      "label": "<div>"
+     }
+    ]
+   },
+   {
+    "name": "CardTitle",
+    "props": [],
+    "extends": [
+     {
+      "label": "<div>"
+     }
+    ]
+   },
+   {
+    "name": "CardAction",
+    "props": [],
+    "extends": [
+     {
+      "label": "<div>"
+     }
+    ]
+   },
+   {
+    "name": "CardDescription",
+    "props": [],
+    "extends": [
+     {
+      "label": "<div>"
+     }
+    ]
+   },
+   {
+    "name": "CardContent",
+    "props": [],
+    "extends": [
+     {
+      "label": "<div>"
+     }
+    ]
+   }
+  ],
+  "types": []
+ },
+ "badge": {
+  "components": [
+   {
+    "name": "Badge",
+    "props": [
+     {
+      "name": "variant",
+      "type": "\"default\" | \"destructive\" | \"ghost\" | \"link\" | \"outline\" | \"secondary\"",
+      "required": false,
+      "default": "\"default\"",
+      "own": true
+     },
+     {
+      "name": "render",
+      "type": "ComponentRenderFn<HTMLProps, {}> | ReactElement<unknown, string | JSXElementConstructor…",
+      "required": false,
+      "own": false
+     }
+    ],
+    "extends": [
+     {
+      "label": "<span>"
+     }
+    ]
+   }
+  ],
+  "types": []
+ },
+ "avatar": {
+  "components": [
+   {
+    "name": "Avatar",
+    "props": [
+     {
+      "name": "size",
+      "type": "\"default\" | \"lg\" | \"sm\"",
+      "required": false,
+      "default": "\"default\"",
+      "own": true
+     }
+    ],
+    "extends": [
+     {
+      "label": "Base UI Avatar.Root",
+      "href": "https://base-ui.com/react/components/avatar"
+     }
+    ]
+   },
+   {
+    "name": "AvatarImage",
+    "props": [],
+    "extends": [
+     {
+      "label": "Base UI Avatar.Image",
+      "href": "https://base-ui.com/react/components/avatar"
+     }
+    ]
+   },
+   {
+    "name": "AvatarFallback",
+    "props": [
+     {
+      "name": "delay",
+      "type": "number",
+      "required": false,
+      "own": false
+     }
+    ],
+    "extends": [
+     {
+      "label": "Base UI Avatar.Fallback",
+      "href": "https://base-ui.com/react/components/avatar"
+     }
+    ]
+   },
+   {
+    "name": "AvatarGroup",
+    "props": [],
+    "extends": [
+     {
+      "label": "<div>"
+     }
+    ]
+   },
+   {
+    "name": "AvatarGroupCount",
+    "props": [],
+    "extends": [
+     {
+      "label": "<div>"
+     }
+    ]
+   },
+   {
+    "name": "AvatarBadge",
+    "props": [],
+    "extends": [
+     {
+      "label": "<span>"
+     }
+    ]
+   }
+  ],
+  "types": []
+ },
+ "alert": {
+  "components": [
+   {
+    "name": "Alert",
+    "props": [
+     {
+      "name": "variant",
+      "type": "\"default\" | \"destructive\"",
+      "required": false,
+      "own": true
+     }
+    ],
+    "extends": [
+     {
+      "label": "<div>"
+     }
+    ]
+   },
+   {
+    "name": "AlertTitle",
+    "props": [],
+    "extends": [
+     {
+      "label": "<div>"
+     }
+    ]
+   },
+   {
+    "name": "AlertDescription",
+    "props": [],
+    "extends": [
+     {
+      "label": "<div>"
+     }
+    ]
+   },
+   {
+    "name": "AlertAction",
+    "props": [],
+    "extends": [
+     {
+      "label": "<div>"
+     }
+    ]
+   }
+  ],
+  "types": []
+ },
+ "empty": {
+  "components": [
+   {
+    "name": "Empty",
+    "props": [],
+    "extends": [
+     {
+      "label": "<div>"
+     }
+    ]
+   },
+   {
+    "name": "EmptyHeader",
+    "props": [],
+    "extends": [
+     {
+      "label": "<div>"
+     }
+    ]
+   },
+   {
+    "name": "EmptyTitle",
+    "props": [],
+    "extends": [
+     {
+      "label": "<div>"
+     }
+    ]
+   },
+   {
+    "name": "EmptyDescription",
+    "props": [],
+    "extends": [
+     {
+      "label": "<p>"
+     }
+    ]
+   },
+   {
+    "name": "EmptyContent",
+    "props": [],
+    "extends": [
+     {
+      "label": "<div>"
+     }
+    ]
+   },
+   {
+    "name": "EmptyMedia",
+    "props": [
+     {
+      "name": "variant",
+      "type": "\"default\" | \"icon\"",
+      "required": false,
+      "default": "\"default\"",
+      "own": true
+     }
+    ],
+    "extends": [
+     {
+      "label": "<div>"
+     }
+    ]
+   }
+  ],
+  "types": []
+ },
+ "table": {
+  "components": [
+   {
+    "name": "Table",
+    "props": [],
+    "extends": [
+     {
+      "label": "<table>"
+     }
+    ]
+   },
+   {
+    "name": "TableHeader",
+    "props": [],
+    "extends": [
+     {
+      "label": "<thead>"
+     }
+    ]
+   },
+   {
+    "name": "TableBody",
+    "props": [],
+    "extends": [
+     {
+      "label": "<tbody>"
+     }
+    ]
+   },
+   {
+    "name": "TableFooter",
+    "props": [],
+    "extends": [
+     {
+      "label": "<tfoot>"
+     }
+    ]
+   },
+   {
+    "name": "TableHead",
+    "props": [],
+    "extends": [
+     {
+      "label": "<th>"
+     }
+    ]
+   },
+   {
+    "name": "TableRow",
+    "props": [],
+    "extends": [
+     {
+      "label": "<tr>"
+     }
+    ]
+   },
+   {
+    "name": "TableCell",
+    "props": [],
+    "extends": [
+     {
+      "label": "<td>"
+     }
+    ]
+   },
+   {
+    "name": "TableCaption",
+    "props": [],
+    "extends": [
+     {
+      "label": "<caption>"
+     }
+    ]
+   }
+  ],
+  "types": []
+ },
+ "chart": {
+  "components": [
+   {
+    "name": "ChartContainer",
+    "props": [
+     {
+      "name": "config",
+      "type": "ChartConfig",
+      "required": true,
+      "own": true
+     },
+     {
+      "name": "initialDimension",
+      "type": "{ width: number; height: number; }",
+      "required": false,
+      "default": "{ width: 320, height: 200 }",
+      "own": true
+     },
+     {
+      "name": "id",
+      "type": "string",
+      "required": false,
+      "own": false
+     }
+    ],
+    "extends": [
+     {
+      "label": "<div>"
+     },
+     {
+      "label": "Recharts.ResponsiveContainer"
+     }
+    ]
+   },
+   {
+    "name": "ChartTooltip",
+    "props": [
+     {
+      "name": "position",
+      "type": "Partial<Coordinate>",
+      "required": false,
+      "own": false
+     }
+    ],
+    "extends": []
+   },
+   {
+    "name": "ChartTooltipContent",
+    "props": [
+     {
+      "name": "hideLabel",
+      "type": "boolean",
+      "required": false,
+      "default": "false",
+      "own": true
+     },
+     {
+      "name": "hideIndicator",
+      "type": "boolean",
+      "required": false,
+      "default": "false",
+      "own": true
+     },
+     {
+      "name": "indicator",
+      "type": "\"dashed\" | \"dot\" | \"line\"",
+      "required": false,
+      "default": "\"dot\"",
+      "own": true
+     },
+     {
+      "name": "nameKey",
+      "type": "string",
+      "required": false,
+      "own": true
+     },
+     {
+      "name": "labelKey",
+      "type": "string",
+      "required": false,
+      "own": true
+     },
+     {
+      "name": "labelClassName",
+      "type": "string",
+      "required": false,
+      "own": false
+     },
+     {
+      "name": "formatter",
+      "type": "(Formatter<ValueType, NameType> & ((value: ValueType, name: NameType, item: TooltipPayl…",
+      "required": false,
+      "own": false
+     },
+     {
+      "name": "labelFormatter",
+      "type": "(((label: ReactNode, payload: readonly Payload<ValueType, NameType>[]) => ReactNode) & …",
+      "required": false,
+      "own": false
+     },
+     {
+      "name": "active",
+      "type": "boolean",
+      "required": false,
+      "own": false
+     },
+     {
+      "name": "position",
+      "type": "Partial<Coordinate>",
+      "required": false,
+      "own": false
+     },
+     {
+      "name": "color",
+      "type": "string",
+      "required": false,
+      "own": false
+     },
+     {
+      "name": "label",
+      "type": "ReactNode",
+      "required": false,
+      "own": false
+     },
+     {
+      "name": "payload",
+      "type": "readonly Payload<ValueType, TooltipNameType>[]",
+      "required": false,
+      "own": false
+     }
+    ],
+    "extends": [
+     {
+      "label": "<div>"
+     },
+     {
+      "label": "Recharts.Tooltip"
+     }
+    ]
+   },
+   {
+    "name": "ChartLegend",
+    "props": [
+     {
+      "name": "align",
+      "type": "HorizontalAlignmentType",
+      "required": false,
+      "own": false
+     }
+    ],
+    "extends": []
+   },
+   {
+    "name": "ChartLegendContent",
+    "props": [
+     {
+      "name": "hideIcon",
+      "type": "boolean",
+      "required": false,
+      "default": "false",
+      "own": true
+     },
+     {
+      "name": "nameKey",
+      "type": "string",
+      "required": false,
+      "own": true
+     },
+     {
+      "name": "align",
+      "type": "HorizontalAlignmentType",
+      "required": false,
+      "own": false
+     },
+     {
+      "name": "verticalAlign",
+      "type": "VerticalAlignmentType",
+      "required": false,
+      "default": "\"bottom\"",
+      "own": false
+     },
+     {
+      "name": "payload",
+      "type": "readonly LegendPayload[]",
+      "required": false,
+      "own": false
+     }
+    ],
+    "extends": [
+     {
+      "label": "<div>"
+     }
+    ]
+   },
+   {
+    "name": "ChartStyle",
+    "props": [
+     {
+      "name": "id",
+      "type": "string",
+      "required": true,
+      "own": true
+     },
+     {
+      "name": "config",
+      "type": "ChartConfig",
+      "required": true,
+      "own": true
+     }
+    ],
+    "extends": []
+   }
+  ],
+  "types": [
+   "export type ChartConfig = Record<"
+  ]
+ },
+ "carousel": {
+  "components": [
+   {
+    "name": "Carousel",
+    "props": [
+     {
+      "name": "opts",
+      "type": "Partial<OptionsType>",
+      "required": false,
+      "own": true
+     },
+     {
+      "name": "plugins",
+      "type": "CreatePluginType<LoosePluginType, {}>[]",
+      "required": false,
+      "own": true
+     },
+     {
+      "name": "orientation",
+      "type": "\"horizontal\" | \"vertical\"",
+      "required": false,
+      "default": "\"horizontal\"",
+      "own": true
+     },
+     {
+      "name": "setApi",
+      "type": "((api: EmblaCarouselType | undefined) => void)",
+      "required": false,
+      "own": true
+     }
+    ],
+    "extends": [
+     {
+      "label": "<div>"
+     }
+    ]
+   },
+   {
+    "name": "CarouselContent",
+    "props": [],
+    "extends": [
+     {
+      "label": "<div>"
+     }
+    ]
+   },
+   {
+    "name": "CarouselItem",
+    "props": [],
+    "extends": [
+     {
+      "label": "<div>"
+     }
+    ]
+   },
+   {
+    "name": "CarouselPrevious",
+    "props": [
+     {
+      "name": "variant",
+      "type": "\"default\" | \"destructive\" | \"ghost\" | \"link\" | \"outline\" | \"secondary\"",
+      "required": false,
+      "default": "\"outline\"",
+      "own": true
+     },
+     {
+      "name": "size",
+      "type": "\"default\" | \"icon\" | \"icon-lg\" | \"icon-sm\" | \"icon-xs\" | \"lg\" | \"sm\" | \"xs\"",
+      "required": false,
+      "default": "\"icon-sm\"",
+      "own": true
+     },
+     {
+      "name": "loading",
+      "type": "boolean",
+      "required": false,
+      "own": true
+     }
+    ],
+    "extends": [
+     {
+      "label": "Button"
+     }
+    ]
+   },
+   {
+    "name": "CarouselNext",
+    "props": [
+     {
+      "name": "variant",
+      "type": "\"default\" | \"destructive\" | \"ghost\" | \"link\" | \"outline\" | \"secondary\"",
+      "required": false,
+      "default": "\"outline\"",
+      "own": true
+     },
+     {
+      "name": "size",
+      "type": "\"default\" | \"icon\" | \"icon-lg\" | \"icon-sm\" | \"icon-xs\" | \"lg\" | \"sm\" | \"xs\"",
+      "required": false,
+      "default": "\"icon-sm\"",
+      "own": true
+     },
+     {
+      "name": "loading",
+      "type": "boolean",
+      "required": false,
+      "own": true
+     }
+    ],
+    "extends": [
+     {
+      "label": "Button"
+     }
+    ]
+   }
+  ],
+  "types": []
+ },
+ "progress": {
+  "components": [
+   {
+    "name": "Progress",
+    "props": [
+     {
+      "name": "value",
+      "type": "number",
+      "required": true,
+      "own": false
+     },
+     {
+      "name": "max",
+      "type": "number",
+      "required": false,
+      "own": false
+     },
+     {
+      "name": "min",
+      "type": "number",
+      "required": false,
+      "own": false
+     }
+    ],
+    "extends": [
+     {
+      "label": "Base UI Progress.Root",
+      "href": "https://base-ui.com/react/components/progress"
+     }
+    ]
+   },
+   {
+    "name": "ProgressTrack",
+    "props": [],
+    "extends": [
+     {
+      "label": "Base UI Progress.Track",
+      "href": "https://base-ui.com/react/components/progress"
+     }
+    ]
+   },
+   {
+    "name": "ProgressIndicator",
+    "props": [],
+    "extends": [
+     {
+      "label": "Base UI Progress.Indicator",
+      "href": "https://base-ui.com/react/components/progress"
+     }
+    ]
+   },
+   {
+    "name": "ProgressLabel",
+    "props": [],
+    "extends": [
+     {
+      "label": "Base UI Progress.Label",
+      "href": "https://base-ui.com/react/components/progress"
+     }
+    ]
+   },
+   {
+    "name": "ProgressValue",
+    "props": [],
+    "extends": [
+     {
+      "label": "Base UI Progress.Value",
+      "href": "https://base-ui.com/react/components/progress"
+     }
+    ]
+   }
+  ],
+  "types": []
+ },
+ "spinner": {
+  "components": [
+   {
+    "name": "Spinner",
+    "props": [],
+    "extends": [
+     {
+      "label": "<svg>"
+     }
+    ]
+   }
+  ],
+  "types": []
+ },
+ "skeleton": {
+  "components": [
+   {
+    "name": "Skeleton",
+    "props": [],
+    "extends": [
+     {
+      "label": "<div>"
+     }
+    ]
+   }
+  ],
+  "types": []
+ },
+ "separator": {
+  "components": [
+   {
+    "name": "Separator",
+    "props": [
+     {
+      "name": "orientation",
+      "type": "Orientation",
+      "required": false,
+      "default": "\"horizontal\"",
+      "own": false
+     }
+    ],
+    "extends": [
+     {
+      "label": "Base UI Separator",
+      "href": "https://base-ui.com/react/components/separator"
+     }
+    ]
+   }
+  ],
+  "types": []
+ },
+ "scroll-area": {
+  "components": [
+   {
+    "name": "ScrollArea",
+    "props": [],
+    "extends": [
+     {
+      "label": "Base UI ScrollArea.Root",
+      "href": "https://base-ui.com/react/components/scroll-area"
+     }
+    ]
+   },
+   {
+    "name": "ScrollBar",
+    "props": [
+     {
+      "name": "orientation",
+      "type": "\"horizontal\" | \"vertical\"",
+      "required": false,
+      "default": "\"vertical\"",
+      "own": false
+     }
+    ],
+    "extends": [
+     {
+      "label": "Base UI ScrollArea.Scrollbar",
+      "href": "https://base-ui.com/react/components/scroll-area"
+     }
+    ]
+   }
+  ],
+  "types": []
+ },
+ "kbd": {
+  "components": [
+   {
+    "name": "Kbd",
+    "props": [],
+    "extends": [
+     {
+      "label": "<kbd>"
+     }
+    ]
+   },
+   {
+    "name": "KbdGroup",
+    "props": [],
+    "extends": [
+     {
+      "label": "<div>"
+     }
+    ]
+   }
+  ],
+  "types": []
+ },
+ "panel": {
+  "components": [
+   {
+    "name": "PanelSection",
+    "props": [
+     {
+      "name": "title",
+      "type": "ReactNode",
+      "required": true,
+      "own": true
+     }
+    ],
+    "extends": []
+   },
+   {
+    "name": "PropertyRow",
+    "props": [
+     {
+      "name": "label",
+      "type": "ReactNode",
+      "required": true,
+      "own": true
+     }
+    ],
+    "extends": []
+   }
+  ],
+  "types": []
+ },
+ "prompt-input": {
+  "components": [
+   {
+    "name": "PromptInput",
+    "props": [
+     {
+      "name": "value",
+      "type": "string",
+      "required": true,
+      "own": true
+     },
+     {
+      "name": "onValueChange",
+      "type": "(value: string) => void",
+      "required": true,
+      "own": true
+     },
+     {
+      "name": "onSubmit",
+      "type": "() => void",
+      "required": true,
+      "own": true
+     },
+     {
+      "name": "busy",
+      "type": "boolean",
+      "required": false,
+      "own": true
+     },
+     {
+      "name": "onStop",
+      "type": "(() => void)",
+      "required": false,
+      "own": true
+     },
+     {
+      "name": "files",
+      "type": "readonly PromptFile[]",
+      "required": false,
+      "default": "[]",
+      "own": true
+     },
+     {
+      "name": "onFiles",
+      "type": "((files: File[]) => void)",
+      "required": false,
+      "own": true
+     },
+     {
+      "name": "onRemoveFile",
+      "type": "((id: string) => void)",
+      "required": false,
+      "own": true
+     },
+     {
+      "name": "accept",
+      "type": "string",
+      "required": false,
+      "own": true
+     },
+     {
+      "name": "tools",
+      "type": "ReactNode",
+      "required": false,
+      "own": true
+     },
+     {
+      "name": "placeholder",
+      "type": "string",
+      "required": false,
+      "own": true
+     },
+     {
+      "name": "maxLength",
+      "type": "number",
+      "required": false,
+      "own": true
+     },
+     {
+      "name": "autoFocus",
+      "type": "boolean",
+      "required": false,
+      "own": true
+     },
+     {
+      "name": "expand",
+      "type": "\"dialog\" | \"sheet\" | false",
+      "required": false,
+      "default": "\"dialog\"",
+      "own": true
+     }
+    ],
+    "extends": []
+   }
+  ],
+  "types": [
+   "export type PromptFile = Attachment & { id: string }",
+   "export type Attachment = PreviewSource & { size?: number; uploading?: boolean }",
+   "export type PreviewSource = { name: string; file?: Blob; url?: string }"
+  ]
+ },
+ "file-type-icon": {
+  "components": [
+   {
+    "name": "FileTypeIcon",
+    "props": [
+     {
+      "name": "name",
+      "type": "string",
+      "required": true,
+      "own": true
+     }
+    ],
+    "extends": []
+   }
+  ],
+  "types": []
+ },
+ "attachment": {
+  "components": [
+   {
+    "name": "AttachmentCard",
+    "props": [
+     {
+      "name": "attachment",
+      "type": "Attachment",
+      "required": true,
+      "own": true
+     },
+     {
+      "name": "variant",
+      "type": "\"chip\" | \"message\"",
+      "required": false,
+      "default": "\"chip\"",
+      "own": true
+     },
+     {
+      "name": "onRemove",
+      "type": "(() => void)",
+      "required": false,
+      "own": true
+     },
+     {
+      "name": "renderPreview",
+      "type": "((source: PreviewSource) => ReactNode)",
+      "required": false,
+      "own": true
+     }
+    ],
+    "extends": []
+   }
+  ],
+  "types": [
+   "export type Attachment = PreviewSource & { size?: number; uploading?: boolean }",
+   "export type PreviewSource = { name: string; file?: Blob; url?: string }"
+  ]
+ },
+ "image-preview": {
+  "components": [
+   {
+    "name": "ImagePreview",
+    "props": [
+     {
+      "name": "images",
+      "type": "readonly PreviewImage[]",
+      "required": true,
+      "own": true
+     },
+     {
+      "name": "open",
+      "type": "boolean",
+      "required": true,
+      "own": true
+     },
+     {
+      "name": "onOpenChange",
+      "type": "(open: boolean) => void",
+      "required": true,
+      "own": true
+     },
+     {
+      "name": "index",
+      "type": "number",
+      "required": false,
+      "default": "0",
+      "own": true
+     }
+    ],
+    "extends": []
+   }
+  ],
+  "types": [
+   "export type PreviewImage = { url: string; name?: string }"
+  ]
+ },
+ "file-preview": {
+  "components": [
+   {
+    "name": "FilePreview",
+    "props": [
+     {
+      "name": "source",
+      "type": "PreviewSource",
+      "required": true,
+      "own": true
+     },
+     {
+      "name": "open",
+      "type": "boolean",
+      "required": true,
+      "own": true
+     },
+     {
+      "name": "onOpenChange",
+      "type": "(open: boolean) => void",
+      "required": true,
+      "own": true
+     },
+     {
+      "name": "renderPreview",
+      "type": "((source: PreviewSource) => ReactNode)",
+      "required": false,
+      "own": true
+     }
+    ],
+    "extends": []
+   }
+  ],
+  "types": [
+   "export type PreviewSource = { name: string; file?: Blob; url?: string }"
+  ]
+ },
+ "chat-message": {
+  "components": [
+   {
+    "name": "ChatMessage",
+    "props": [
+     {
+      "name": "from",
+      "type": "\"assistant\" | \"user\"",
+      "required": true,
+      "own": true
+     },
+     {
+      "name": "avatar",
+      "type": "ReactNode",
+      "required": false,
+      "own": true
+     },
+     {
+      "name": "actions",
+      "type": "ReactNode",
+      "required": false,
+      "own": true
+     },
+     {
+      "name": "attachments",
+      "type": "readonly Attachment[]",
+      "required": false,
+      "own": true
+     }
+    ],
+    "extends": []
+   },
+   {
+    "name": "ChatMessages",
+    "props": [
+     {
+      "name": "navigator",
+      "type": "boolean",
+      "required": false,
+      "default": "true",
+      "own": true
+     }
+    ],
+    "extends": [
+     {
+      "label": "<div>"
+     }
+    ]
+   },
+   {
+    "name": "ChatTyping",
+    "props": [
+     {
+      "name": "label",
+      "type": "string",
+      "required": false,
+      "own": true
+     }
+    ],
+    "extends": []
+   },
+   {
+    "name": "ChatSuggestions",
+    "props": [
+     {
+      "name": "items",
+      "type": "readonly string[]",
+      "required": true,
+      "own": true
+     },
+     {
+      "name": "onSelect",
+      "type": "(item: string) => void",
+      "required": true,
+      "own": true
+     }
+    ],
+    "extends": []
+   }
+  ],
+  "types": [
+   "export type Attachment = PreviewSource & { size?: number; uploading?: boolean }",
+   "export type PreviewSource = { name: string; file?: Blob; url?: string }"
+  ]
+ },
+ "chat-tools": {
+  "components": [
+   {
+    "name": "ChatTools",
+    "props": [
+     {
+      "name": "tools",
+      "type": "readonly ToolCall[]",
+      "required": true,
+      "own": true
+     }
+    ],
+    "extends": []
+   },
+   {
+    "name": "ChatThinking",
+    "props": [
+     {
+      "name": "active",
+      "type": "boolean",
+      "required": false,
+      "own": true
+     },
+     {
+      "name": "label",
+      "type": "string",
+      "required": false,
+      "own": true
+     }
+    ],
+    "extends": []
+   }
+  ],
+  "types": [
+   "export type ToolCall = { id: string; name: string; status: \"running\" | \"done\" | \"failed\"; input?: unknown; output?: unknown }"
+  ]
+ },
+ "markdown": {
+  "components": [
+   {
+    "name": "Markdown",
+    "props": [],
+    "extends": []
+   }
+  ],
+  "types": []
+ },
+ "rich-text-editor": {
+  "components": [
+   {
+    "name": "RichTextEditor",
+    "props": [
+     {
+      "name": "value",
+      "type": "string",
+      "required": false,
+      "own": true
+     },
+     {
+      "name": "defaultValue",
+      "type": "string",
+      "required": false,
+      "own": true
+     },
+     {
+      "name": "onValueChange",
+      "type": "((html: string) => void)",
+      "required": false,
+      "own": true
+     },
+     {
+      "name": "placeholder",
+      "type": "string",
+      "required": false,
+      "own": true
+     },
+     {
+      "name": "disabled",
+      "type": "boolean",
+      "required": false,
+      "own": true
+     },
+     {
+      "name": "toolbar",
+      "type": "boolean",
+      "required": false,
+      "default": "true",
+      "own": true
+     },
+     {
+      "name": "aria-label",
+      "type": "string",
+      "required": false,
+      "own": true
+     }
+    ],
+    "extends": []
+   }
+  ],
+  "types": []
+ },
+ "code-block": {
+  "components": [
+   {
+    "name": "CodeBlock",
+    "props": [
+     {
+      "name": "code",
+      "type": "string",
+      "required": true,
+      "own": true
+     },
+     {
+      "name": "language",
+      "type": "string",
+      "required": false,
+      "own": true
+     },
+     {
+      "name": "filename",
+      "type": "string",
+      "required": false,
+      "own": true
+     },
+     {
+      "name": "lineNumbers",
+      "type": "boolean",
+      "required": false,
+      "own": true
+     },
+     {
+      "name": "collapsedLines",
+      "type": "number",
+      "required": false,
+      "default": "18",
+      "own": true
+     }
+    ],
+    "extends": []
+   },
+   {
+    "name": "CopyButton",
+    "props": [
+     {
+      "name": "text",
+      "type": "string",
+      "required": true,
+      "own": true
+     },
+     {
+      "name": "label",
+      "type": "string",
+      "required": false,
+      "own": true
+     }
+    ],
+    "extends": []
+   },
+   {
+    "name": "Highlighted",
+    "props": [
+     {
+      "name": "code",
+      "type": "string",
+      "required": true,
+      "own": true
+     },
+     {
+      "name": "lineNumbers",
+      "type": "boolean",
+      "required": false,
+      "own": true
+     }
+    ],
+    "extends": []
+   }
+  ],
+  "types": []
+ },
+ "conversation-list": {
+  "components": [
+   {
+    "name": "ConversationList",
+    "props": [
+     {
+      "name": "items",
+      "type": "readonly Conversation[]",
+      "required": true,
+      "own": true
+     },
+     {
+      "name": "onSelect",
+      "type": "(id: string) => void",
+      "required": true,
+      "own": true
+     },
+     {
+      "name": "activeId",
+      "type": "string",
+      "required": false,
+      "own": true
+     },
+     {
+      "name": "onRename",
+      "type": "((id: string, title: string) => void)",
+      "required": false,
+      "own": true
+     },
+     {
+      "name": "onDelete",
+      "type": "((id: string) => void)",
+      "required": false,
+      "own": true
+     },
+     {
+      "name": "onTogglePin",
+      "type": "((id: string) => void)",
+      "required": false,
+      "own": true
+     }
+    ],
+    "extends": []
+   }
+  ],
+  "types": [
+   "export type Conversation = { id: string; title: string; updatedAt: Date | string | number; pinned?: boolean; busy?: boolean }"
+  ]
+ },
+ "shimmer-text": {
+  "components": [
+   {
+    "name": "ShimmerText",
+    "props": [],
+    "extends": []
+   }
+  ],
+  "types": []
+ },
+ "text-loop": {
+  "components": [
+   {
+    "name": "TextLoop",
+    "props": [
+     {
+      "name": "messages",
+      "type": "readonly string[]",
+      "required": true,
+      "own": true
+     },
+     {
+      "name": "interval",
+      "type": "number",
+      "required": false,
+      "default": "2000",
+      "own": true
+     }
+    ],
+    "extends": []
+   }
+  ],
+  "types": []
+ },
+ "number-ticker": {
+  "components": [
+   {
+    "name": "NumberTicker",
+    "props": [
+     {
+      "name": "value",
+      "type": "number",
+      "required": true,
+      "own": true
+     },
+     {
+      "name": "duration",
+      "type": "number",
+      "required": false,
+      "default": "1600",
+      "own": true
+     },
+     {
+      "name": "format",
+      "type": "((n: number) => string)",
+      "required": false,
+      "own": true
+     }
+    ],
+    "extends": []
+   }
+  ],
+  "types": []
+ },
+ "decode-text": {
+  "components": [
+   {
+    "name": "DecodeText",
+    "props": [
+     {
+      "name": "text",
+      "type": "string",
+      "required": true,
+      "own": true
+     },
+     {
+      "name": "duration",
+      "type": "number",
+      "required": false,
+      "default": "1400",
+      "own": true
+     }
+    ],
+    "extends": []
+   }
+  ],
+  "types": []
+ },
+ "reveal": {
+  "components": [
+   {
+    "name": "Reveal",
+    "props": [
+     {
+      "name": "delay",
+      "type": "number",
+      "required": false,
+      "default": "0",
+      "own": true
+     }
+    ],
+    "extends": []
+   }
+  ],
+  "types": []
+ },
+ "shine-border": {
+  "components": [
+   {
+    "name": "ShineBorder",
+    "props": [
+     {
+      "name": "duration",
+      "type": "number",
+      "required": false,
+      "default": "8",
+      "own": true
+     },
+     {
+      "name": "width",
+      "type": "number",
+      "required": false,
+      "default": "1.5",
+      "own": true
+     }
+    ],
+    "extends": []
+   }
+  ],
+  "types": []
+ },
+ "marquee": {
+  "components": [
+   {
+    "name": "Marquee",
+    "props": [
+     {
+      "name": "duration",
+      "type": "number",
+      "required": false,
+      "default": "30",
+      "own": true
+     }
+    ],
+    "extends": []
+   }
+  ],
+  "types": []
+ },
+ "sound-wave": {
+  "components": [
+   {
+    "name": "SoundWave",
+    "props": [
+     {
+      "name": "bars",
+      "type": "number",
+      "required": false,
+      "default": "32",
+      "own": true
+     },
+     {
+      "name": "playing",
+      "type": "boolean",
+      "required": false,
+      "default": "true",
+      "own": true
+     }
+    ],
+    "extends": []
+   }
+  ],
+  "types": []
+ },
+ "step-frame": {
+  "components": [
+   {
+    "name": "StepFrame",
+    "props": [
+     {
+      "name": "stepKey",
+      "type": "string",
+      "required": true,
+      "own": true
+     },
+     {
+      "name": "leaving",
+      "type": "boolean",
+      "required": false,
+      "own": true
+     },
+     {
+      "name": "direction",
+      "type": "StepDirection",
+      "required": false,
+      "default": "\"forward\"",
+      "own": true
+     },
+     {
+      "name": "contentClassName",
+      "type": "string",
+      "required": false,
+      "own": true
+     }
+    ],
+    "extends": []
+   }
+  ],
+  "types": [
+   "export type StepDirection = \"forward\" | \"back\""
+  ]
+ },
+ "file-upload": {
+  "components": [
+   {
+    "name": "Dropzone",
+    "props": [
+     {
+      "name": "onFiles",
+      "type": "(files: File[]) => void",
+      "required": true,
+      "own": true
+     },
+     {
+      "name": "accept",
+      "type": "string",
+      "required": false,
+      "own": true
+     },
+     {
+      "name": "maxSize",
+      "type": "number",
+      "required": false,
+      "own": true
+     },
+     {
+      "name": "multiple",
+      "type": "boolean",
+      "required": false,
+      "default": "true",
+      "own": true
+     },
+     {
+      "name": "disabled",
+      "type": "boolean",
+      "required": false,
+      "own": true
+     },
+     {
+      "name": "title",
+      "type": "string",
+      "required": false,
+      "own": true
+     },
+     {
+      "name": "hint",
+      "type": "string",
+      "required": false,
+      "own": true
+     },
+     {
+      "name": "screen",
+      "type": "boolean",
+      "required": false,
+      "default": "true",
+      "own": true
+     }
+    ],
+    "extends": []
+   },
+   {
+    "name": "FileItem",
+    "props": [
+     {
+      "name": "name",
+      "type": "string",
+      "required": true,
+      "own": true
+     },
+     {
+      "name": "size",
+      "type": "number",
+      "required": false,
+      "own": true
+     },
+     {
+      "name": "progress",
+      "type": "number",
+      "required": false,
+      "own": true
+     },
+     {
+      "name": "error",
+      "type": "string",
+      "required": false,
+      "own": true
+     },
+     {
+      "name": "onRemove",
+      "type": "(() => void)",
+      "required": false,
+      "own": true
+     }
+    ],
+    "extends": []
+   }
+  ],
+  "types": []
+ },
+ "otp-field": {
+  "components": [
+   {
+    "name": "OtpField",
+    "props": [
+     {
+      "name": "length",
+      "type": "number",
+      "required": false,
+      "default": "6",
+      "own": true
+     },
+     {
+      "name": "label",
+      "type": "string",
+      "required": false,
+      "own": true
+     },
+     {
+      "name": "id",
+      "type": "string",
+      "required": false,
+      "own": false
+     },
+     {
+      "name": "required",
+      "type": "boolean",
+      "required": false,
+      "own": false
+     },
+     {
+      "name": "disabled",
+      "type": "boolean",
+      "required": false,
+      "own": false
+     },
+     {
+      "name": "name",
+      "type": "string",
+      "required": false,
+      "own": false
+     },
+     {
+      "name": "value",
+      "type": "string",
+      "required": false,
+      "own": false
+     },
+     {
+      "name": "defaultValue",
+      "type": "string",
+      "required": false,
+      "own": false
+     },
+     {
+      "name": "onValueChange",
+      "type": "((value: string, eventDetails: OTPFieldRootChangeEventDetails) => void)",
+      "required": false,
+      "own": false
+     }
+    ],
+    "extends": []
+   }
+  ],
+  "types": []
+ },
+ "multi-select": {
+  "components": [
+   {
+    "name": "MultiSelect",
+    "props": [
+     {
+      "name": "options",
+      "type": "readonly string[]",
+      "required": true,
+      "own": true
+     },
+     {
+      "name": "value",
+      "type": "string[]",
+      "required": true,
+      "own": true
+     },
+     {
+      "name": "onChange",
+      "type": "(value: string[]) => void",
+      "required": true,
+      "own": true
+     },
+     {
+      "name": "ariaLabel",
+      "type": "string",
+      "required": true,
+      "own": true
+     },
+     {
+      "name": "placeholder",
+      "type": "string",
+      "required": false,
+      "own": true
+     }
+    ],
+    "extends": []
+   }
+  ],
+  "types": []
+ },
+ "date-range-picker": {
+  "components": [
+   {
+    "name": "DateRangePicker",
+    "props": [
+     {
+      "name": "onChange",
+      "type": "(value?: DateRange | undefined) => void",
+      "required": true,
+      "own": true
+     },
+     {
+      "name": "value",
+      "type": "DateRange",
+      "required": false,
+      "own": true
+     }
+    ],
+    "extends": []
+   }
+  ],
+  "types": []
+ },
+ "image-crop": {
+  "components": [
+   {
+    "name": "ImageCropDialog",
+    "props": [
+     {
+      "name": "onCancel",
+      "type": "() => void",
+      "required": true,
+      "own": true
+     },
+     {
+      "name": "onDone",
+      "type": "(image: Blob) => void",
+      "required": true,
+      "own": true
+     },
+     {
+      "name": "src",
+      "type": "string",
+      "required": false,
+      "own": true
+     },
+     {
+      "name": "aspect",
+      "type": "number",
+      "required": false,
+      "default": "1",
+      "own": true
+     },
+     {
+      "name": "round",
+      "type": "boolean",
+      "required": false,
+      "own": true
+     }
+    ],
+    "extends": []
+   }
+  ],
+  "types": []
+ },
+ "segmented-control": {
+  "components": [
+   {
+    "name": "SegmentedControl",
+    "props": [
+     {
+      "name": "label",
+      "type": "string",
+      "required": true,
+      "own": true
+     },
+     {
+      "name": "value",
+      "type": "T",
+      "required": true,
+      "own": true
+     },
+     {
+      "name": "options",
+      "type": "{ value: T; label: ReactNode; }[]",
+      "required": true,
+      "own": true
+     },
+     {
+      "name": "onValueChange",
+      "type": "(value: T) => void",
+      "required": true,
+      "own": true
+     }
+    ],
+    "extends": []
+   }
+  ],
+  "types": []
+ },
+ "data-table": {
+  "components": [
+   {
+    "name": "DataTable",
+    "props": [
+     {
+      "name": "columns",
+      "type": "readonly Column<T>[]",
+      "required": true,
+      "own": true
+     },
+     {
+      "name": "rows",
+      "type": "readonly T[]",
+      "required": true,
+      "own": true
+     },
+     {
+      "name": "rowKey",
+      "type": "(row: T) => string",
+      "required": true,
+      "own": true
+     },
+     {
+      "name": "pageSize",
+      "type": "number",
+      "required": false,
+      "default": "10",
+      "own": true
+     },
+     {
+      "name": "searchable",
+      "type": "boolean",
+      "required": false,
+      "own": true
+     },
+     {
+      "name": "loading",
+      "type": "boolean",
+      "required": false,
+      "own": true
+     },
+     {
+      "name": "empty",
+      "type": "string",
+      "required": false,
+      "own": true
+     },
+     {
+      "name": "actions",
+      "type": "ReactNode",
+      "required": false,
+      "own": true
+     }
+    ],
+    "extends": []
+   }
+  ],
+  "types": [
+   "export type Column<T> = {\n  key: keyof T & string\n  title: string\n  render?: (row: T) => ReactNode\n  sortable?: boolean\n}"
+  ]
+ },
+ "stat-card": {
+  "components": [
+   {
+    "name": "StatCard",
+    "props": [
+     {
+      "name": "label",
+      "type": "string",
+      "required": true,
+      "own": true
+     },
+     {
+      "name": "value",
+      "type": "ReactNode",
+      "required": true,
+      "own": true
+     },
+     {
+      "name": "change",
+      "type": "number",
+      "required": false,
+      "own": true
+     },
+     {
+      "name": "icon",
+      "type": "ReactNode",
+      "required": false,
+      "own": true
+     },
+     {
+      "name": "loading",
+      "type": "boolean",
+      "required": false,
+      "own": true
+     }
+    ],
+    "extends": []
+   }
+  ],
+  "types": []
+ },
+ "simple-bar-chart": {
+  "components": [
+   {
+    "name": "SimpleBarChart",
+    "props": [
+     {
+      "name": "values",
+      "type": "number[]",
+      "required": true,
+      "own": true
+     },
+     {
+      "name": "labels",
+      "type": "string[]",
+      "required": true,
+      "own": true
+     },
+     {
+      "name": "fullLabels",
+      "type": "string[]",
+      "required": false,
+      "default": "labels",
+      "own": true
+     },
+     {
+      "name": "format",
+      "type": "((value: number) => string)",
+      "required": false,
+      "default": "String",
+      "own": true
+     },
+     {
+      "name": "tick",
+      "type": "((value: number) => string)",
+      "required": false,
+      "default": "String",
+      "own": true
+     },
+     {
+      "name": "integer",
+      "type": "boolean",
+      "required": false,
+      "own": true
+     },
+     {
+      "name": "idle",
+      "type": "ReactNode",
+      "required": false,
+      "own": true
+     },
+     {
+      "name": "empty",
+      "type": "ReactNode",
+      "required": false,
+      "own": true
+     },
+     {
+      "name": "focus",
+      "type": "number",
+      "required": false,
+      "own": true
+     },
+     {
+      "name": "barClass",
+      "type": "string",
+      "required": false,
+      "default": "'bg-primary'",
+      "own": true
+     }
+    ],
+    "extends": []
+   }
+  ],
+  "types": []
+ },
+ "confirm-dialog": {
+  "components": [
+   {
+    "name": "ConfirmDialog",
+    "props": [
+     {
+      "name": "trigger",
+      "type": "ReactElement<unknown, string | JSXElementConstructor<any>>",
+      "required": true,
+      "own": true
+     },
+     {
+      "name": "title",
+      "type": "string",
+      "required": true,
+      "own": true
+     },
+     {
+      "name": "onConfirm",
+      "type": "() => void | Promise<unknown>",
+      "required": true,
+      "own": true
+     },
+     {
+      "name": "description",
+      "type": "ReactNode",
+      "required": false,
+      "own": true
+     },
+     {
+      "name": "confirmLabel",
+      "type": "string",
+      "required": false,
+      "own": true
+     },
+     {
+      "name": "destructive",
+      "type": "boolean",
+      "required": false,
+      "own": true
+     }
+    ],
+    "extends": []
+   }
+  ],
+  "types": []
+ },
+ "settings-dialog": {
+  "components": [
+   {
+    "name": "SettingsDialog",
+    "props": [
+     {
+      "name": "open",
+      "type": "boolean",
+      "required": true,
+      "own": true
+     },
+     {
+      "name": "title",
+      "type": "string",
+      "required": true,
+      "own": true
+     },
+     {
+      "name": "items",
+      "type": "SettingsItem<T>[]",
+      "required": true,
+      "own": true
+     },
+     {
+      "name": "value",
+      "type": "T",
+      "required": true,
+      "own": true
+     },
+     {
+      "name": "onValueChange",
+      "type": "(value: T) => void",
+      "required": true,
+      "own": true
+     },
+     {
+      "name": "onOpenChange",
+      "type": "((open: boolean, eventDetails: DialogRootChangeEventDetails) => void)",
+      "required": false,
+      "own": true
+     }
+    ],
+    "extends": [
+     {
+      "label": "Dialog"
+     }
+    ]
+   },
+   {
+    "name": "SettingsTitle",
+    "props": [
+     {
+      "name": "parent",
+      "type": "string",
+      "required": false,
+      "own": true
+     },
+     {
+      "name": "onBack",
+      "type": "(() => void)",
+      "required": false,
+      "own": true
+     }
+    ],
+    "extends": []
+   },
+   {
+    "name": "SettingsGroup",
+    "props": [
+     {
+      "name": "title",
+      "type": "string",
+      "required": false,
+      "own": true
+     },
+     {
+      "name": "description",
+      "type": "string",
+      "required": false,
+      "own": true
+     }
+    ],
+    "extends": []
+   }
+  ],
+  "types": [
+   "export interface SettingsItem<T extends string = string> {\n  id: T\n  label: string\n  icon?: React.ReactNode\n}"
+  ]
+ },
+ "update-prompt": {
+  "components": [
+   {
+    "name": "UpdatePrompt",
+    "props": [
+     {
+      "name": "buildId",
+      "type": "string",
+      "required": false,
+      "own": true
+     },
+     {
+      "name": "check",
+      "type": "(() => Promise<string | null>)",
+      "required": false,
+      "default": "readVersionFile",
+      "own": true
+     },
+     {
+      "name": "interval",
+      "type": "number",
+      "required": false,
+      "default": "5 * 60 * 1000",
+      "own": true
+     }
+    ],
+    "extends": []
+   }
+  ],
+  "types": []
+ },
+ "pricing-card": {
+  "components": [
+   {
+    "name": "PricingCard",
+    "props": [
+     {
+      "name": "name",
+      "type": "string",
+      "required": true,
+      "own": true
+     },
+     {
+      "name": "price",
+      "type": "string",
+      "required": true,
+      "own": true
+     },
+     {
+      "name": "features",
+      "type": "readonly string[]",
+      "required": true,
+      "own": true
+     },
+     {
+      "name": "action",
+      "type": "ReactNode",
+      "required": true,
+      "own": true
+     },
+     {
+      "name": "period",
+      "type": "string",
+      "required": false,
+      "own": true
+     },
+     {
+      "name": "description",
+      "type": "string",
+      "required": false,
+      "own": true
+     },
+     {
+      "name": "badge",
+      "type": "string",
+      "required": false,
+      "own": true
+     },
+     {
+      "name": "featured",
+      "type": "boolean",
+      "required": false,
+      "own": true
+     }
+    ],
+    "extends": []
+   }
+  ],
+  "types": []
+ },
+ "user-menu": {
+  "components": [
+   {
+    "name": "UserMenu",
+    "props": [
+     {
+      "name": "name",
+      "type": "string",
+      "required": true,
+      "own": true
+     },
+     {
+      "name": "email",
+      "type": "string",
+      "required": false,
+      "own": true
+     },
+     {
+      "name": "avatar",
+      "type": "string",
+      "required": false,
+      "own": true
+     },
+     {
+      "name": "onSignOut",
+      "type": "(() => void)",
+      "required": false,
+      "own": true
+     }
+    ],
+    "extends": []
+   }
+  ],
+  "types": []
+ },
+ "theme-selector": {
+  "components": [
+   {
+    "name": "ThemeSelector",
+    "props": [],
+    "extends": []
+   }
+  ],
+  "types": []
+ },
+ "audio-player": {
+  "components": [
+   {
+    "name": "AudioPlayer",
+    "props": [
+     {
+      "name": "src",
+      "type": "string",
+      "required": true,
+      "own": true
+     },
+     {
+      "name": "title",
+      "type": "string",
+      "required": false,
+      "own": true
+     },
+     {
+      "name": "subtitle",
+      "type": "string",
+      "required": false,
+      "own": true
+     },
+     {
+      "name": "downloadable",
+      "type": "boolean",
+      "required": false,
+      "own": true
+     },
+     {
+      "name": "variant",
+      "type": "\"compact\" | \"panel\"",
+      "required": false,
+      "default": "\"panel\"",
+      "own": true
+     }
+    ],
+    "extends": []
+   }
+  ],
+  "types": []
+ },
+ "feedback": {
+  "components": [
+   {
+    "name": "Feedback",
+    "props": [
+     {
+      "name": "onSubmit",
+      "type": "(value: { rating: \"down\" | \"up\"; reasons: string[]; comment: string; }) => void",
+      "required": true,
+      "own": true
+     }
+    ],
+    "extends": []
+   }
+  ],
+  "types": []
+ },
+ "cookie-banner": {
+  "components": [
+   {
+    "name": "CookieBanner",
+    "props": [
+     {
+      "name": "onChoice",
+      "type": "((accepted: boolean) => void)",
+      "required": false,
+      "own": true
+     },
+     {
+      "name": "inline",
+      "type": "boolean",
+      "required": false,
+      "own": true
+     }
+    ],
+    "extends": []
+   }
+  ],
+  "types": []
+ },
+ "sortable": {
+  "components": [
+   {
+    "name": "Sortable",
+    "props": [
+     {
+      "name": "items",
+      "type": "readonly { id: string; }[]",
+      "required": true,
+      "own": true
+     },
+     {
+      "name": "onReorder",
+      "type": "(from: number, to: number) => void",
+      "required": true,
+      "own": true
+     },
+     {
+      "name": "orientation",
+      "type": "\"grid\" | \"horizontal\" | \"vertical\"",
+      "required": false,
+      "default": "\"vertical\"",
+      "own": true
+     },
+     {
+      "name": "disabled",
+      "type": "boolean",
+      "required": false,
+      "own": true
+     }
+    ],
+    "extends": []
+   },
+   {
+    "name": "SortableItem",
+    "props": [
+     {
+      "name": "id",
+      "type": "string",
+      "required": true,
+      "own": true
+     },
+     {
+      "name": "render",
+      "type": "ComponentRenderFn<HTMLProps, {}> | ReactElement<unknown, string | JSXElementConstructor…",
+      "required": false,
+      "own": false
+     }
+    ],
+    "extends": [
+     {
+      "label": "<li>"
+     }
+    ]
+   },
+   {
+    "name": "SortableHandle",
+    "props": [
+     {
+      "name": "render",
+      "type": "ComponentRenderFn<HTMLProps, {}> | ReactElement<unknown, string | JSXElementConstructor…",
+      "required": false,
+      "own": false
+     }
+    ],
+    "extends": [
+     {
+      "label": "<button>"
+     }
+    ]
+   }
+  ],
+  "types": []
+ },
+ "stepper": {
+  "components": [
+   {
+    "name": "Stepper",
+    "props": [
+     {
+      "name": "steps",
+      "type": "readonly { title: string; description?: string | undefined; }[]",
+      "required": true,
+      "own": true
+     },
+     {
+      "name": "current",
+      "type": "number",
+      "required": true,
+      "own": true
+     },
+     {
+      "name": "busy",
+      "type": "boolean",
+      "required": false,
+      "own": true
+     },
+     {
+      "name": "orientation",
+      "type": "\"horizontal\" | \"vertical\"",
+      "required": false,
+      "default": "\"horizontal\"",
+      "own": true
+     }
+    ],
+    "extends": []
+   }
+  ],
+  "types": []
+ },
+ "error-state": {
+  "components": [
+   {
+    "name": "ErrorState",
+    "props": [
+     {
+      "name": "title",
+      "type": "string",
+      "required": false,
+      "own": true
+     },
+     {
+      "name": "description",
+      "type": "string",
+      "required": false,
+      "own": true
+     },
+     {
+      "name": "onRetry",
+      "type": "(() => void)",
+      "required": false,
+      "own": true
+     }
+    ],
+    "extends": []
+   }
+  ],
+  "types": []
+ },
+ "info-hint": {
+  "components": [
+   {
+    "name": "InfoHint",
+    "props": [
+     {
+      "name": "label",
+      "type": "ReactNode",
+      "required": true,
+      "own": true
+     },
+     {
+      "name": "hint",
+      "type": "ReactNode",
+      "required": true,
+      "own": true
+     }
+    ],
+    "extends": []
+   }
+  ],
+  "types": []
+ },
+ "video-player": {
+  "components": [
+   {
+    "name": "VideoPlayer",
+    "props": [
+     {
+      "name": "src",
+      "type": "string",
+      "required": true,
+      "own": true
+     },
+     {
+      "name": "poster",
+      "type": "string",
+      "required": false,
+      "own": true
+     },
+     {
+      "name": "label",
+      "type": "string",
+      "required": false,
+      "default": "\"Video\"",
+      "own": true
+     }
+    ],
+    "extends": []
+   }
+  ],
+  "types": []
+ },
+ "artifact": {
+  "components": [
+   {
+    "name": "ArtifactCard",
+    "props": [
+     {
+      "name": "artifact",
+      "type": "Artifact",
+      "required": true,
+      "own": true
+     },
+     {
+      "name": "onOpen",
+      "type": "() => void",
+      "required": true,
+      "own": true
+     },
+     {
+      "name": "active",
+      "type": "boolean",
+      "required": false,
+      "own": true
+     }
+    ],
+    "extends": []
+   },
+   {
+    "name": "ArtifactPanel",
+    "props": [
+     {
+      "name": "artifact",
+      "type": "Artifact",
+      "required": true,
+      "own": true
+     },
+     {
+      "name": "onClose",
+      "type": "(() => void)",
+      "required": false,
+      "own": true
+     },
+     {
+      "name": "maximized",
+      "type": "boolean",
+      "required": false,
+      "own": true
+     },
+     {
+      "name": "onToggleMaximize",
+      "type": "(() => void)",
+      "required": false,
+      "own": true
+     },
+     {
+      "name": "renderPreview",
+      "type": "((artifact: Artifact) => ReactNode)",
+      "required": false,
+      "own": true
+     },
+     {
+      "name": "actions",
+      "type": "ReactNode",
+      "required": false,
+      "own": true
+     }
+    ],
+    "extends": []
+   },
+   {
+    "name": "ArtifactSplit",
+    "props": [
+     {
+      "name": "panel",
+      "type": "ReactNode",
+      "required": false,
+      "own": true
+     },
+     {
+      "name": "maximized",
+      "type": "boolean",
+      "required": false,
+      "own": true
+     }
+    ],
+    "extends": []
+   }
+  ],
+  "types": [
+   "export type Artifact = {\n  id: string\n  title: string\n  type: string\n  content: string\n  streaming?: boolean\n}"
+  ]
+ },
+ "slide": {
+  "components": [
+   {
+    "name": "SlideFrame",
+    "props": [
+     {
+      "name": "width",
+      "type": "number",
+      "required": false,
+      "default": "1280",
+      "own": true
+     },
+     {
+      "name": "height",
+      "type": "number",
+      "required": false,
+      "default": "720",
+      "own": true
+     }
+    ],
+    "extends": [
+     {
+      "label": "<div>"
+     }
+    ]
+   }
+  ],
+  "types": []
+ },
+ "slide-rail": {
+  "components": [
+   {
+    "name": "SlideRail",
+    "props": [
+     {
+      "name": "slides",
+      "type": "readonly T[]",
+      "required": true,
+      "own": true
+     },
+     {
+      "name": "renderSlide",
+      "type": "(slide: T, index: number) => ReactNode",
+      "required": true,
+      "own": true
+     },
+     {
+      "name": "onSelect",
+      "type": "(id: string) => void",
+      "required": true,
+      "own": true
+     },
+     {
+      "name": "activeId",
+      "type": "string",
+      "required": false,
+      "own": true
+     },
+     {
+      "name": "onReorder",
+      "type": "((from: number, to: number) => void)",
+      "required": false,
+      "own": true
+     },
+     {
+      "name": "onDuplicate",
+      "type": "((id: string) => void)",
+      "required": false,
+      "own": true
+     },
+     {
+      "name": "onDelete",
+      "type": "((id: string) => void)",
+      "required": false,
+      "own": true
+     },
+     {
+      "name": "onAdd",
+      "type": "(() => void)",
+      "required": false,
+      "own": true
+     },
+     {
+      "name": "busyId",
+      "type": "string",
+      "required": false,
+      "own": true
+     },
+     {
+      "name": "pending",
+      "type": "number",
+      "required": false,
+      "default": "0",
+      "own": true
+     },
+     {
+      "name": "orientation",
+      "type": "\"horizontal\" | \"vertical\"",
+      "required": false,
+      "default": "\"vertical\"",
+      "own": true
+     }
+    ],
+    "extends": []
+   }
+  ],
+  "types": []
+ },
+ "slide-presenter": {
+  "components": [
+   {
+    "name": "SlidePresenter",
+    "props": [
+     {
+      "name": "open",
+      "type": "boolean",
+      "required": true,
+      "own": true
+     },
+     {
+      "name": "onOpenChange",
+      "type": "(open: boolean) => void",
+      "required": true,
+      "own": true
+     },
+     {
+      "name": "count",
+      "type": "number",
+      "required": true,
+      "own": true
+     },
+     {
+      "name": "index",
+      "type": "number",
+      "required": true,
+      "own": true
+     },
+     {
+      "name": "onIndexChange",
+      "type": "(index: number) => void",
+      "required": true,
+      "own": true
+     },
+     {
+      "name": "renderSlide",
+      "type": "(index: number) => ReactNode",
+      "required": true,
+      "own": true
+     },
+     {
+      "name": "notes",
+      "type": "ReactNode",
+      "required": false,
+      "own": true
+     },
+     {
+      "name": "ratio",
+      "type": "number",
+      "required": false,
+      "default": "16 / 9",
+      "own": true
+     },
+     {
+      "name": "loading",
+      "type": "boolean",
+      "required": false,
+      "own": true
+     }
+    ],
+    "extends": []
+   }
+  ],
+  "types": []
+ },
+ "outline-editor": {
+  "components": [
+   {
+    "name": "OutlineEditor",
+    "props": [
+     {
+      "name": "items",
+      "type": "readonly OutlineItem[]",
+      "required": true,
+      "own": true
+     },
+     {
+      "name": "onChange",
+      "type": "(items: OutlineItem[]) => void",
+      "required": true,
+      "own": true
+     },
+     {
+      "name": "renderContent",
+      "type": "((content: string) => ReactNode)",
+      "required": false,
+      "own": true
+     },
+     {
+      "name": "disabled",
+      "type": "boolean",
+      "required": false,
+      "own": true
+     },
+     {
+      "name": "loading",
+      "type": "number",
+      "required": false,
+      "default": "0",
+      "own": true
+     }
+    ],
+    "extends": []
+   }
+  ],
+  "types": [
+   "export type OutlineItem = { id: string; content: string }"
+  ]
+ },
+ "template-picker": {
+  "components": [
+   {
+    "name": "TemplatePicker",
+    "props": [
+     {
+      "name": "templates",
+      "type": "readonly SlideTemplate[]",
+      "required": true,
+      "own": true
+     },
+     {
+      "name": "onValueChange",
+      "type": "(id: string) => void",
+      "required": true,
+      "own": true
+     },
+     {
+      "name": "value",
+      "type": "string",
+      "required": false,
+      "own": true
+     }
+    ],
+    "extends": []
+   }
+  ],
+  "types": [
+   "export type SlideTemplate = { id: string; name: string; description?: string; colors?: string[]; cover: ReactNode }"
+  ]
+ },
+ "deck-card": {
+  "components": [
+   {
+    "name": "DeckCard",
+    "props": [
+     {
+      "name": "title",
+      "type": "string",
+      "required": true,
+      "own": true
+     },
+     {
+      "name": "onOpen",
+      "type": "() => void",
+      "required": true,
+      "own": true
+     },
+     {
+      "name": "meta",
+      "type": "ReactNode",
+      "required": false,
+      "own": true
+     },
+     {
+      "name": "cover",
+      "type": "ReactNode",
+      "required": false,
+      "own": true
+     },
+     {
+      "name": "status",
+      "type": "\"draft\" | \"generating\" | \"ready\"",
+      "required": false,
+      "own": true
+     },
+     {
+      "name": "busy",
+      "type": "boolean",
+      "required": false,
+      "own": true
+     },
+     {
+      "name": "onRename",
+      "type": "(() => void)",
+      "required": false,
+      "own": true
+     },
+     {
+      "name": "onDuplicate",
+      "type": "(() => void)",
+      "required": false,
+      "own": true
+     },
+     {
+      "name": "onDelete",
+      "type": "(() => void)",
+      "required": false,
+      "own": true
+     }
+    ],
+    "extends": []
+   }
+  ],
+  "types": []
+ },
+ "generation-progress": {
+  "components": [
+   {
+    "name": "GenerationProgress",
+    "props": [
+     {
+      "name": "steps",
+      "type": "readonly string[]",
+      "required": true,
+      "own": true
+     },
+     {
+      "name": "current",
+      "type": "number",
+      "required": true,
+      "own": true
+     },
+     {
+      "name": "slowAfter",
+      "type": "number",
+      "required": false,
+      "default": "15_000",
+      "own": true
+     },
+     {
+      "name": "slowHint",
+      "type": "string",
+      "required": false,
+      "own": true
+     }
+    ],
+    "extends": []
+   }
+  ],
+  "types": []
+ },
+ "chart-dialog": {
+  "components": [
+   {
+    "name": "ChartDialog",
+    "props": [
+     {
+      "name": "open",
+      "type": "boolean",
+      "required": true,
+      "own": true
+     },
+     {
+      "name": "onOpenChange",
+      "type": "(open: boolean) => void",
+      "required": true,
+      "own": true
+     },
+     {
+      "name": "onSubmit",
+      "type": "(chart: SlideChartData) => void",
+      "required": true,
+      "own": true
+     },
+     {
+      "name": "value",
+      "type": "SlideChartData",
+      "required": false,
+      "own": true
+     },
+     {
+      "name": "renderPreview",
+      "type": "((chart: SlideChartData) => ReactNode)",
+      "required": false,
+      "own": true
+     }
+    ],
+    "extends": []
+   }
+  ],
+  "types": [
+   "export type SlideChartData = {\n  type: SlideChartType\n  title: string\n  description?: string\n  categories: string[]\n  series: { name: string; data: number[] }[]\n  showLegend?: boolean\n  showGrid?: boolean\n  showAxis?: boolean\n  showValues?: boolean\n  valueLabelMode?: \"value\" | \"percent\" | \"both\"\n  showTotals?: boolean\n  legendPosition?: \"auto\" | \"bottom\" | \"right\" | \"left\"\n  palette?: string[]\n}",
+   "export type SlideChartType = (typeof CHART_CATEGORIES)[number][\"types\"][number]"
+  ]
+ },
+ "zoom-control": {
+  "components": [
+   {
+    "name": "ZoomControl",
+    "props": [
+     {
+      "name": "value",
+      "type": "number",
+      "required": true,
+      "own": true
+     },
+     {
+      "name": "onValueChange",
+      "type": "(value: number) => void",
+      "required": true,
+      "own": true
+     },
+     {
+      "name": "min",
+      "type": "number",
+      "required": false,
+      "default": "0.25",
+      "own": true
+     },
+     {
+      "name": "max",
+      "type": "number",
+      "required": false,
+      "default": "2",
+      "own": true
+     },
+     {
+      "name": "step",
+      "type": "number",
+      "required": false,
+      "default": "0.1",
+      "own": true
+     },
+     {
+      "name": "onFit",
+      "type": "(() => void)",
+      "required": false,
+      "own": true
+     }
+    ],
+    "extends": []
+   }
+  ],
+  "types": []
+ },
+ "table-size-picker": {
+  "components": [
+   {
+    "name": "TableSizePicker",
+    "props": [
+     {
+      "name": "onSelect",
+      "type": "(size: { rows: number; columns: number; }) => void",
+      "required": true,
+      "own": true
+     },
+     {
+      "name": "rows",
+      "type": "number",
+      "required": false,
+      "default": "8",
+      "own": true
+     },
+     {
+      "name": "columns",
+      "type": "number",
+      "required": false,
+      "default": "8",
+      "own": true
+     }
+    ],
+    "extends": []
+   }
+  ],
+  "types": []
+ }
+}

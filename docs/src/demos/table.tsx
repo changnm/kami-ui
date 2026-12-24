@@ -3,10 +3,13 @@ import { Table, TableBody, TableCell, TableHead, TableHeader, TableRow } from '@
 export default function Demo() {
   return (
     <Table>
-      <TableHeader><TableRow><TableHead>Name</TableHead><TableHead>Role</TableHead></TableRow></TableHeader>
+      <TableHeader>
+        <TableRow><TableHead>Date</TableHead><TableHead>Order</TableHead><TableHead className="text-right">Amount</TableHead></TableRow>
+      </TableHeader>
       <TableBody>
-        <TableRow><TableCell>Alice</TableCell><TableCell>Admin</TableCell></TableRow>
-        <TableRow><TableCell>Ben</TableCell><TableCell>Editor</TableCell></TableRow>
+        {[['01/12/2026', 'Standard plan', '199.000 ₫'], ['14/11/2026', '500 extra points', '99.000 ₫'], ['01/11/2026', 'Standard plan', '199.000 ₫']].map(([date, order, amount]) => (
+          <TableRow key={date}><TableCell>{date}</TableCell><TableCell>{order}</TableCell><TableCell className="text-right tabular-nums">{amount}</TableCell></TableRow>
+        ))}
       </TableBody>
     </Table>
   );

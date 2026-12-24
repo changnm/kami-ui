@@ -38,12 +38,12 @@ export function Home() {
 
       <section aria-label={t('Examples', 'Ví dụ')} className="rise mx-auto max-w-6xl px-4 md:px-8" style={{ animationDelay: '220ms' }}>
         <div className="mb-4 flex justify-center"><BrandPicker /></div>
-        <div className="rounded-[28px] border bg-muted/40 p-3 shadow-2xl shadow-brand/10 backdrop-blur md:p-4"><Showcase /></div>
+        <div className="rounded-[28px] border bg-muted/40 p-3 backdrop-blur md:p-4"><Showcase /></div>
       </section>
 
       <section className="mx-auto grid max-w-6xl gap-4 px-4 py-24 md:grid-cols-3 md:px-8">
         {features.map(({ icon: Icon, title, text, href, cta }) => (
-          <a key={title} href={href} className="focus-ring group rounded-3xl border bg-card p-6 transition-all hover:-translate-y-1 hover:border-brand/50 hover:shadow-xl hover:shadow-brand/10 motion-reduce:transform-none">
+          <a key={title} href={href} className="focus-ring group rounded-3xl border bg-card p-6 transition-all hover:-translate-y-1 hover:border-brand/50 motion-reduce:transform-none">
             <span className="grid size-11 place-items-center rounded-2xl bg-primary-soft text-primary"><Icon className="size-5" /></span>
             <h2 className="mt-5 text-lg font-semibold">{title}</h2>
             <p className="mt-2 text-muted-foreground">{text}</p>

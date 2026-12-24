@@ -3,10 +3,10 @@
 /* Sửa dàn ý trước khi sinh slide: mỗi slide một thẻ, kéo đổi thứ tự, bấm vào để sửa. */
 import { useMessages } from "./i18n.tsx"
 import { useState, type ReactNode } from "react"
-import { ArrowDownIcon, ArrowUpIcon, CopyIcon, GripVerticalIcon, PlusIcon, Trash2Icon } from "lucide-react"
+import { ArrowDownIcon, ArrowUpIcon, CopyIcon, PlusIcon, Trash2Icon } from "lucide-react"
 import { Button } from "./button.tsx"
 import { cn } from "./cn.ts"
-import { moveItem, useDragReorder } from "./slide.tsx"
+import { moveItem, Sortable, SortableHandle, SortableItem } from "./sortable.tsx"
 import { Skeleton } from "./skeleton.tsx"
 import { Textarea } from "./textarea.tsx"
 
@@ -26,17 +26,15 @@ export function OutlineEditor({
 }) {
   const m = useMessages()
   const [editing, setEditing] = useState<string>()
-  // Chỉ kéo bằng tay cầm, nếu không thì không bôi đen chữ trong ô sửa được.
-  const [armed, setArmed] = useState(false)
-  const dragProps = useDragReorder(disabled ? undefined : (from, to) => onChange(moveItem(items, from, to)))
 
   return (
     <div className={cn("flex flex-col gap-3", className)}>
+      <Sortable items={items} disabled={disabled} onReorder={(from, to) => onChange(moveItem(items, from, to))}>
       <ol className="flex flex-col gap-3">
         {items.map((item, index) => (
-          <li key={item.id} {...dragProps(index)} draggable={armed && !disabled} className="rounded-2xl border bg-card p-3 data-dragging:opacity-50 data-over:border-primary">
+          <SortableItem key={item.id} id={item.id} className="rounded-2xl border bg-card p-3">
             <div className="mb-2 flex items-center gap-1">
-              <span aria-hidden onPointerDown={() => setArmed(true)} onPointerUp={() => setArmed(false)} className="cursor-grab p-1 text-muted-foreground active:cursor-grabbing pointer-coarse:hidden"><GripVerticalIcon className="size-4" /></span>
+              <SortableHandle />
               <span className="mr-auto text-sm font-semibold">Slide {index + 1}</span>
               <Button variant="ghost" size="icon-sm" aria-label={m.moveSlideUp(index + 1)} disabled={disabled || index === 0} onClick={() => onChange(moveItem(items, index, index - 1))}><ArrowUpIcon /></Button>
               <Button variant="ghost" size="icon-sm" aria-label={m.moveSlideDown(index + 1)} disabled={disabled || index === items.length - 1} onClick={() => onChange(moveItem(items, index, index + 1))}><ArrowDownIcon /></Button>
@@ -58,9 +56,10 @@ export function OutlineEditor({
                 {item.content.trim() ? (renderContent?.(item.content) ?? item.content) : <span className="text-muted-foreground">{m.emptySlide}</span>}
               </button>
             )}
-          </li>
+          </SortableItem>
         ))}
       </ol>
+      </Sortable>
       {Array.from({ length: loading }, (_, i) => <Skeleton key={i} className="h-28 w-full rounded-2xl" />)}
       <Button variant="outline" disabled={disabled} onClick={() => { const id = crypto.randomUUID(); onChange([...items, { id, content: "" }]); setEditing(id) }}><PlusIcon />{m.addSlide}</Button>
     </div>

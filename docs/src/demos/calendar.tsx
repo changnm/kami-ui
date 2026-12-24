@@ -8,8 +8,8 @@ export default function Demo() {
   const [range, setRange] = useState<DateRange | undefined>({ from: later(-6), to: new Date() });
   return (
     <div className="flex flex-wrap items-start justify-center gap-4">
-      <Calendar mode="single" selected={date} onSelect={setDate} className="rounded-3xl border shadow-sm" />
-      <Calendar mode="range" selected={range} onSelect={setRange} className="rounded-3xl border shadow-sm" />
+      <Calendar mode="single" selected={date} onSelect={setDate} className="rounded-3xl border " />
+      <Calendar mode="range" selected={range} onSelect={setRange} className="rounded-3xl border " />
     </div>
   );
 }

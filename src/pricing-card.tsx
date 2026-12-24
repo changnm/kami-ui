@@ -16,7 +16,7 @@ export function PricingCard({ name, price, period, description, features, action
   className?: string
 }) {
   return (
-    <div className={cn("relative flex w-full flex-col gap-4 rounded-3xl border bg-card p-6 text-left", featured && "border-brand/50 shadow-xl shadow-brand/10", className)}>
+    <div className={cn("relative flex w-full flex-col gap-4 rounded-3xl border bg-card p-6 text-left", featured && "border-brand/50 ", className)}>
       {featured && <ShineBorder />}
       <div className="flex items-center justify-between gap-2"><h3 className="text-lg font-semibold">{name}</h3>{badge && <Badge>{badge}</Badge>}</div>
       <p><span className="text-4xl font-bold tracking-tight">{price}</span>{period && <span className="text-muted-foreground"> {period}</span>}</p>

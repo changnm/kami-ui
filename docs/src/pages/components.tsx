@@ -23,7 +23,7 @@ export function Components() {
             {found.filter((d) => d.group === g).map((d) => {
               const Demo = demos[`../demos/${d.id}.tsx`];
               return (
-                <li key={d.id} className="group relative overflow-hidden rounded-3xl border bg-card transition-all hover:border-brand/50 hover:shadow-xl hover:shadow-brand/10">
+                <li key={d.id} className="group relative overflow-hidden rounded-3xl border bg-card transition-all hover:border-brand/50 ">
                   {/* Ảnh xem trước: demo thật, thu nhỏ, không tương tác được. */}
                   <div aria-hidden inert className="flex h-40 items-center justify-center overflow-hidden bg-muted/30 bg-dots">
                     <div className="flex w-[125%] shrink-0 scale-[0.72] justify-center px-4 *:max-w-full"><Demo /></div>

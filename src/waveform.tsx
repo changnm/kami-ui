@@ -77,7 +77,7 @@ export function Waveform({ seed, progress, onSeek, label, disabled, count = 56, 
           key={i}
           aria-hidden="true"
           style={{ height: `${height * 100}%` }}
-          className={cn("min-w-px flex-1 rounded-full transition-colors duration-150", i < Math.round(progress * count) ? "bg-primary shadow-[0_0_10px] shadow-brand/40" : "bg-foreground/20")}
+          className={cn("min-w-px flex-1 rounded-full transition-colors duration-150", i < Math.round(progress * count) ? "bg-primary " : "bg-foreground/20")}
         />
       ))}
     </div>

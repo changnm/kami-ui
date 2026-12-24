@@ -1,12 +1,13 @@
 import type { Locale } from '@nmeowt/kami-ui';
 
-export type Block = { h: string } | { p: string } | { list: string[] } | { lang: string; code: string };
+export type Block = { prompt: string } | { h: string } | { p: string } | { list: string[] } | { lang: string; code: string };
 export type Guide = { id: string; title: string; blocks: Block[] };
 
 const en: Guide[] = [
   {
     id: 'getting-started', title: 'Getting started',
     blocks: [
+      { prompt: 'Set up @nmeowt/kami-ui in this app: install it, load its CSS and wrap the app in KamiProvider.' },
       { p: 'Kami UI is the shared React component library for KamiMind products, with the Kami theme and look. It requires React 19 and a bundler such as Vite or Next.js.' },
       { h: 'Foundation: Base UI' },
       { p: 'Kami UI components are built on Base UI (@base-ui/react), which handles keyboard, focus, overlays and screen readers. A few specialised parts use their own libraries: Calendar (react-day-picker), Command (cmdk), Carousel (embla), Chart (recharts), Toast (sonner). New components should use Base UI primitives; do not add Radix.' },
@@ -38,6 +39,7 @@ export function Root() {
   {
     id: 'local-dev', title: 'Local development',
     blocks: [
+      { prompt: 'Link my local ../kami-ui folder into this app so component edits show up immediately, with the Vite dedupe and fs.allow settings.' },
       { p: 'There are two ways to try the library in a real app before publishing. The examples assume two sibling folders: kami-ui and kami-slides.' },
       { h: 'Link: while editing the library' },
       { p: 'The app points straight at the kami-ui folder, so component edits show up immediately.' },
@@ -51,7 +53,7 @@ export default defineConfig({
 });` },
       { h: 'Pack: check before publishing' },
       { p: 'Build the exact file npm would publish and install it. This catches missing files or wrong exports that linking hides.' },
-      { lang: 'bash', code: '# in kami-ui, creates nmeowt-kami-ui-0.4.0.tgz\nbun pm pack\n\n# in kami-slides\nbun add ../kami-ui/nmeowt-kami-ui-0.4.0.tgz' },
+      { lang: 'bash', code: '# in kami-ui, creates nmeowt-kami-ui-0.5.0.tgz\nbun pm pack\n\n# in kami-slides\nbun add ../kami-ui/nmeowt-kami-ui-0.5.0.tgz' },
       { p: 'Bump the version each time you pack again, because the package manager may use a cached copy.' },
       { h: 'Switch to the published version' },
       { lang: 'bash', code: 'bun add @nmeowt/kami-ui@latest' },
@@ -61,9 +63,19 @@ export default defineConfig({
   {
     id: 'theme', title: 'Theme',
     blocks: [
-      { p: 'Components, font (Be Vietnam Pro), type sizes and corner radius are the same in every app. Apps differ only in color. The default is the KamiMind color. To change it, add one variable to the app CSS after the Kami UI import:' },
+      { prompt: "Theme Kami UI with my brand color [#7048e8] by setting --brand; don't override component styles." },
+      { p: 'Components are the same in every app. Apps differ only in theme variables. The default is the KamiMind look. To change the color, add one variable to the app CSS after the Kami UI import:' },
       { lang: 'css', code: ':root { --brand: #7048e8; }' },
       { p: '--primary, --primary-foreground, --primary-soft, --ring, --sidebar-primary and the --chart-1…5 scale are all derived from the brand color, for light and dark.' },
+      { h: 'Other settings' },
+      { lang: 'css', code: ':root {\n  --brand: #3d5afe;                 /* primary, ring, charts, sidebar */\n  --primary-image: linear-gradient(105deg, #38c8ff, #3d5afe);  /* primary buttons */\n  --primary-hover-filter: brightness(1.1);\n  --primary-foreground: #fff;       /* text on primary, if the automatic one is wrong */\n  --radius: 1.25rem;                /* cards and panels */\n  --control-radius: 0.5rem;         /* buttons, inputs, tabs (pills by default) */\n  --kami-font: "Inter", system-ui, sans-serif;\n  --tint-strength: 6%;              /* needs <html data-tint> */\n}' },
+      { p: 'All are optional. For a per-user theme, pass the same settings from code; applyTheme() does the same outside KamiProvider. Use CSS for values fixed per app, to avoid a flash on load.' },
+      { lang: 'tsx', code: `import { KamiProvider } from '@nmeowt/kami-ui';
+
+<KamiProvider theme={{ brand: user.color, controlRadius: '0.5rem', tint: 6 }}>
+  <App />
+</KamiProvider>` },
+      { p: 'tint uses color-mix(), which DOM capture tools such as html2canvas cannot read, so it is off by default.' },
       { h: 'Changing other colors' },
       { p: 'Tokens such as --background, --card, --muted and --border can be overridden. Write light-dark(light, dark), because a single value applies to both themes:' },
       { lang: 'css', code: ':root {\n  --background: light-dark(#f4f6fc, #050813);\n  --card: light-dark(#ffffff, #121628);\n}' },
@@ -88,13 +100,15 @@ export function ThemeSwitch() {
   {
     id: 'optional-deps', title: 'Optional dependencies',
     blocks: [
+      { prompt: 'I want to use Kami UI [Chart] in this app: install the optional package it needs and import it from its subpath.' },
       { p: 'These components are not in the @nmeowt/kami-ui entry point. Import them from a subpath and install the extra library:' },
-      { list: ['@nmeowt/kami-ui/calendar: react-day-picker, date-fns', '@nmeowt/kami-ui/carousel: embla-carousel-react', '@nmeowt/kami-ui/chart: recharts', '@nmeowt/kami-ui/command: cmdk', '@nmeowt/kami-ui/date-range-picker: react-day-picker, date-fns', '@nmeowt/kami-ui/image-crop: react-easy-crop', '@nmeowt/kami-ui/markdown: react-markdown, remark-gfm'] },
+      { list: ['@nmeowt/kami-ui/calendar: react-day-picker, date-fns', '@nmeowt/kami-ui/carousel: embla-carousel-react', '@nmeowt/kami-ui/chart: recharts', '@nmeowt/kami-ui/command: cmdk', '@nmeowt/kami-ui/date-range-picker: react-day-picker, date-fns', '@nmeowt/kami-ui/image-crop: react-easy-crop', '@nmeowt/kami-ui/markdown: react-markdown, remark-gfm', '@nmeowt/kami-ui/rich-text-editor: @tiptap/react, @tiptap/starter-kit, @tiptap/extensions, @tiptap/pm'] },
     ],
   },
   {
     id: 'publish', title: 'Publish',
     blocks: [
+      { prompt: 'Release a new version of @nmeowt/kami-ui: bump the version, update CHANGELOG.md, dry-run, and ask me before publishing.' },
       { p: 'The package is published to npm as @nmeowt/kami-ui: public, MIT licensed. Anyone can download and read the published code.' },
       { h: 'npm' },
       { lang: 'bash', code: 'npm login\nbun publish --dry-run   # preview the file list without uploading\nbun publish' },
@@ -113,6 +127,7 @@ const vi: Guide[] = [
   {
     id: 'getting-started', title: 'Bắt đầu',
     blocks: [
+      { prompt: 'Cài @nmeowt/kami-ui vào app này: cài gói, nạp CSS và bọc app bằng KamiProvider.' },
       { p: 'Kami UI là thư viện component React dùng chung cho các sản phẩm KamiMind: theme và kiểu dáng Kami. Cần React 19 và một bundler như Vite hoặc Next.js.' },
       { h: 'Nền: Base UI' },
       { p: 'Component của Kami UI dựng trên Base UI (@base-ui/react): bàn phím, focus, lớp nổi và trình đọc màn hình do Base UI lo. Một số phần chuyên biệt dùng thư viện riêng: Calendar (react-day-picker), Command (cmdk), Carousel (embla), Chart (recharts), Toast (sonner). Khi viết component mới, dùng primitive của Base UI, không thêm Radix.' },
@@ -144,6 +159,7 @@ export function Root() {
   {
     id: 'local-dev', title: 'Dùng local',
     blocks: [
+      { prompt: 'Link thư mục ../kami-ui vào app này để sửa component là thấy ngay, kèm cấu hình dedupe và fs.allow của Vite.' },
       { p: 'Có hai cách thử thư viện trong app thật trước khi publish. Ví dụ dưới đây giả định hai thư mục nằm cạnh nhau: kami-ui và kami-slides.' },
       { h: 'Link: khi đang sửa thư viện' },
       { p: 'App trỏ thẳng vào thư mục kami-ui. Sửa component là app cập nhật ngay.' },
@@ -157,7 +173,7 @@ export default defineConfig({
 });` },
       { h: 'Pack: kiểm tra trước khi publish' },
       { p: 'Tạo đúng file mà npm sẽ phát hành rồi cài file đó. Cách này bắt được lỗi thiếu file hay sai exports mà link không thấy.' },
-      { lang: 'bash', code: '# trong kami-ui, tạo nmeowt-kami-ui-0.4.0.tgz\nbun pm pack\n\n# trong kami-slides\nbun add ../kami-ui/nmeowt-kami-ui-0.4.0.tgz' },
+      { lang: 'bash', code: '# trong kami-ui, tạo nmeowt-kami-ui-0.5.0.tgz\nbun pm pack\n\n# trong kami-slides\nbun add ../kami-ui/nmeowt-kami-ui-0.5.0.tgz' },
       { p: 'Mỗi lần pack lại nên tăng version, vì trình quản lý gói có thể dùng bản đã cache.' },
       { h: 'Chuyển sang bản đã publish' },
       { lang: 'bash', code: 'bun add @nmeowt/kami-ui@latest' },
@@ -167,9 +183,19 @@ export default defineConfig({
   {
     id: 'theme', title: 'Theme',
     blocks: [
-      { p: 'Component, font (Be Vietnam Pro), cỡ chữ và bo góc giống nhau ở mọi app. App chỉ khác nhau về màu. Mặc định là màu KamiMind. Muốn đổi, thêm một biến trong CSS của app, sau dòng import Kami UI:' },
+      { prompt: 'Đổi theme Kami UI theo màu thương hiệu [#7048e8] bằng biến --brand, không ghi đè style của component.' },
+      { p: 'Component giống nhau ở mọi app. App chỉ khác nhau ở biến theme. Mặc định là giao diện KamiMind. Muốn đổi màu, thêm một biến trong CSS của app, sau dòng import Kami UI:' },
       { lang: 'css', code: ':root { --brand: #7048e8; }' },
       { p: '--primary, --primary-foreground, --primary-soft, --ring, --sidebar-primary và dải --chart-1…5 đều tự tính từ brand, cho cả sáng và tối.' },
+      { h: 'Các tùy chỉnh khác' },
+      { lang: 'css', code: ':root {\n  --brand: #3d5afe;                 /* primary, ring, charts, sidebar */\n  --primary-image: linear-gradient(105deg, #38c8ff, #3d5afe);  /* primary buttons */\n  --primary-hover-filter: brightness(1.1);\n  --primary-foreground: #fff;       /* text on primary, if the automatic one is wrong */\n  --radius: 1.25rem;                /* cards and panels */\n  --control-radius: 0.5rem;         /* buttons, inputs, tabs (pills by default) */\n  --kami-font: "Inter", system-ui, sans-serif;\n  --tint-strength: 6%;              /* needs <html data-tint> */\n}' },
+      { p: 'Biến nào cũng tùy chọn. Muốn mỗi người dùng một giao diện thì truyền từ code; ngoài KamiProvider dùng applyTheme(). Giá trị cố định của app nên đặt trong CSS để không nháy khi tải trang.' },
+      { lang: 'tsx', code: `import { KamiProvider } from '@nmeowt/kami-ui';
+
+<KamiProvider theme={{ brand: user.color, controlRadius: '0.5rem', tint: 6 }}>
+  <App />
+</KamiProvider>` },
+      { p: 'tint dùng color-mix(), công cụ chụp DOM như html2canvas không đọc được, nên mặc định tắt.' },
       { h: 'Đổi thêm màu khác' },
       { p: 'Tên token gồm (--background, --card, --muted, --border…) và ghi đè được. Viết light-dark(sáng, tối), vì một giá trị đơn sẽ áp cho cả hai giao diện:' },
       { lang: 'css', code: ':root {\n  --background: light-dark(#f4f6fc, #050813);\n  --card: light-dark(#ffffff, #121628);\n}' },
@@ -194,13 +220,15 @@ export function ThemeSwitch() {
   {
     id: 'optional-deps', title: 'Gói kèm thư viện',
     blocks: [
+      { prompt: 'Tôi muốn dùng [Chart] của Kami UI trong app này: cài gói kèm theo nó cần và import từ đúng subpath.' },
       { p: 'Các component này không nằm trong @nmeowt/kami-ui, import qua subpath và cài thêm thư viện:' },
-      { list: ['@nmeowt/kami-ui/calendar: react-day-picker, date-fns', '@nmeowt/kami-ui/carousel: embla-carousel-react', '@nmeowt/kami-ui/chart: recharts', '@nmeowt/kami-ui/command: cmdk', '@nmeowt/kami-ui/date-range-picker: react-day-picker, date-fns', '@nmeowt/kami-ui/image-crop: react-easy-crop', '@nmeowt/kami-ui/markdown: react-markdown, remark-gfm'] },
+      { list: ['@nmeowt/kami-ui/calendar: react-day-picker, date-fns', '@nmeowt/kami-ui/carousel: embla-carousel-react', '@nmeowt/kami-ui/chart: recharts', '@nmeowt/kami-ui/command: cmdk', '@nmeowt/kami-ui/date-range-picker: react-day-picker, date-fns', '@nmeowt/kami-ui/image-crop: react-easy-crop', '@nmeowt/kami-ui/markdown: react-markdown, remark-gfm', '@nmeowt/kami-ui/rich-text-editor: @tiptap/react, @tiptap/starter-kit, @tiptap/extensions, @tiptap/pm'] },
     ],
   },
   {
     id: 'publish', title: 'Publish',
     blocks: [
+      { prompt: 'Phát hành bản mới của @nmeowt/kami-ui: tăng version, cập nhật CHANGELOG.md, chạy thử dry-run và hỏi tôi trước khi publish.' },
       { p: 'Gói phát hành lên npm với tên @nmeowt/kami-ui: công khai, giấy phép MIT. Ai cũng tải và đọc được mã đã phát hành.' },
       { h: 'npm' },
       { lang: 'bash', code: 'npm login\nbun publish --dry-run   # xem trước danh sách file, chưa đẩy lên\nbun publish' },

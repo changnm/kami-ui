@@ -28,7 +28,7 @@ export function DateRangePicker({ value, onChange, className }: { value?: DateRa
         <div className="flex flex-wrap gap-1">
           {PRESETS.map((days) => <Button key={days} size="sm" variant="secondary" onClick={() => { onChange(back(days - 1)); setOpen(false) }}>{days === 1 ? m.presetToday : m.presetDays(days)}</Button>)}
         </div>
-        <Calendar mode="range" selected={value} onSelect={onChange} />
+        <Calendar mode="range" selected={value} onSelect={onChange} className="w-full" />
       </PopoverContent>
     </Popover>
   )

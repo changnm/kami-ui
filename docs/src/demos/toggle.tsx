@@ -1,8 +1,8 @@
 import { Toggle } from '@nmeowt/kami-ui';
-import { Bold } from 'lucide-react';
+import { Heart } from 'lucide-react';
 
 export default function Demo() {
   return (
-    <Toggle variant="outline" aria-label="Bold text"><Bold /></Toggle>
+    <Toggle variant="outline" aria-label="Add to favourites"><Heart className="group-aria-pressed/toggle:fill-current" />Favourite</Toggle>
   );
 }

@@ -2,11 +2,12 @@
 
 /* Khung slide và dải slide. Thư viện không vẽ nội dung slide: app đưa vào (DOM, canvas, ảnh). */
 import { useMessages } from "./i18n.tsx"
-import { useEffect, useState, type ComponentProps, type CSSProperties, type DragEvent, type ReactNode } from "react"
+import { useEffect, useState, type ComponentProps, type CSSProperties, type ReactNode } from "react"
 import { ArrowDownIcon, ArrowUpIcon, CopyIcon, MoreHorizontalIcon, PlusIcon, Trash2Icon } from "lucide-react"
 import { Button } from "./button.tsx"
 import { cn } from "./cn.ts"
 import { DropdownMenu, DropdownMenuContent, DropdownMenuItem, DropdownMenuTrigger } from "./dropdown-menu.tsx"
+import { Sortable, SortableHandle, SortableItem } from "./sortable.tsx"
 import { Spinner } from "./spinner.tsx"
 
 export const SLIDE_SIZE = { width: 1280, height: 720 }
@@ -40,27 +41,6 @@ export function SlideFrame({ children, width = SLIDE_SIZE.width, height = SLIDE_
   )
 }
 
-/** Kéo thả để đổi thứ tự bằng API có sẵn của trình duyệt. Màn cảm ứng và bàn phím dùng menu "Chuyển lên/xuống". */
-export function useDragReorder(onReorder?: (from: number, to: number) => void) {
-  const [drag, setDrag] = useState<{ from: number; over: number }>()
-  return (index: number) => ({
-    draggable: Boolean(onReorder),
-    "data-dragging": drag?.from === index || undefined,
-    "data-over": (drag && drag.over === index && drag.from !== index) || undefined,
-    onDragStart: (e: DragEvent) => { e.dataTransfer.effectAllowed = "move"; e.dataTransfer.setData("text/plain", String(index)); setDrag({ from: index, over: index }) },
-    onDragOver: (e: DragEvent) => { if (!drag) return; e.preventDefault(); if (drag.over !== index) setDrag({ ...drag, over: index }) },
-    onDrop: (e: DragEvent) => { if (!drag) return; e.preventDefault(); if (drag.from !== index) onReorder?.(drag.from, index); setDrag(undefined) },
-    onDragEnd: () => setDrag(undefined),
-  })
-}
-
-/** Trả về mảng mới với phần tử `from` chuyển tới `to`. */
-export function moveItem<T>(items: readonly T[], from: number, to: number) {
-  const next = [...items]
-  next.splice(to, 0, ...next.splice(from, 1))
-  return next
-}
-
 export function SlideRail<T extends { id: string }>({
   slides, activeId, renderSlide, onSelect, onReorder, onDuplicate, onDelete, onAdd, busyId, pending = 0, orientation = "vertical", className,
 }: {
@@ -82,15 +62,15 @@ export function SlideRail<T extends { id: string }>({
 }) {
   const m = useMessages()
   const row = orientation === "horizontal"
-  const dragProps = useDragReorder(onReorder)
   const hasMenu = onReorder || onDuplicate || onDelete
   return (
     <nav aria-label={m.slideList} className={cn("flex shrink-0 gap-2 p-2", row ? "w-full items-start overflow-x-auto" : "w-52 flex-col overflow-y-auto", className)}>
+      <Sortable items={slides} orientation={orientation} disabled={!onReorder} onReorder={(from, to) => onReorder?.(from, to)}>
       <ol className={cn("flex gap-2", !row && "flex-col")}>
         {slides.map((slide, index) => (
-          <li key={slide.id} {...dragProps(index)} className={cn("group/slide relative flex gap-2 rounded-lg data-dragging:opacity-50 data-over:bg-brand-soft", row && "w-44 shrink-0")}>
+          <SortableItem key={slide.id} id={slide.id} className={cn("group/slide flex gap-2 rounded-lg", row && "w-44 shrink-0")}>
             <span className="w-4 shrink-0 pt-1 text-right text-xs text-muted-foreground tabular-nums">{index + 1}</span>
-            <button
+            <SortableHandle render={<button
               type="button"
               aria-label={`Slide ${index + 1}`}
               aria-current={slide.id === activeId || undefined}
@@ -103,10 +83,10 @@ export function SlideRail<T extends { id: string }>({
                 onReorder?.(index, to)
               }}
               className="focus-ring block min-w-0 flex-1 overflow-hidden rounded-md border-2 border-transparent ring-1 ring-border aria-current:border-primary aria-current:ring-0"
-            >
+            />}>
               <span aria-hidden inert className="pointer-events-none block">{renderSlide(slide, index)}</span>
               {slide.id === busyId && <span className="absolute inset-0 flex items-center justify-center bg-background/70"><Spinner /></span>}
-            </button>
+            </SortableHandle>
             {hasMenu && (
               <DropdownMenu>
                 <DropdownMenuTrigger render={<Button variant="secondary" size="icon-xs" aria-label={m.slideOptions(index + 1)} className="absolute top-1 right-1 opacity-0 group-hover/slide:opacity-100 focus-visible:opacity-100 data-popup-open:opacity-100 pointer-coarse:opacity-100" />}><MoreHorizontalIcon /></DropdownMenuTrigger>
@@ -118,7 +98,7 @@ export function SlideRail<T extends { id: string }>({
                 </DropdownMenuContent>
               </DropdownMenu>
             )}
-          </li>
+          </SortableItem>
         ))}
         {Array.from({ length: pending }, (_, i) => (
           <li key={`pending-${i}`} className={cn("flex gap-2", row && "w-44 shrink-0")}>
@@ -127,6 +107,7 @@ export function SlideRail<T extends { id: string }>({
           </li>
         ))}
       </ol>
+      </Sortable>
       {onAdd && <Button variant="outline" size="sm" className={row ? "shrink-0" : "ml-6"} onClick={onAdd}><PlusIcon />{m.addSlide}</Button>}
     </nav>
   )

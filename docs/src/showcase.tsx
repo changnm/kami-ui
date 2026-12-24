@@ -1,35 +1,39 @@
 import {
   Avatar, AvatarFallback, AvatarGroup, Badge, Button, Card, CardContent, CardDescription, CardHeader, CardTitle, Checkbox,
-  InputGroup, InputGroupAddon, InputGroupButton, InputGroupTextarea, Label, Progress, Slider, Switch,
+  Label, PromptInput, Progress, Slider, Switch,
   ToggleGroup, ToggleGroupItem, cn, toast,
 } from '@nmeowt/kami-ui';
-import { ArrowUp, Check, Image, Mic, Music, Pause, SkipBack, SkipForward, Sparkles, TrendingUp, Video } from 'lucide-react';
+import { useState } from 'react';
+import { Check, Image, Mic, Music, Pause, SkipBack, SkipForward, Sparkles, TrendingUp, Video } from 'lucide-react';
 
 // All data in these cards is sample data.
 const TEAM = [['AN', 'Alex Nguyen', 'alex@kami.test', 'Admin'], ['BL', 'Ben Lee', 'ben@kami.test', 'Editor'], ['CT', 'Chloe Tran', 'chloe@kami.test', 'Viewer']];
 const BARS = [38, 52, 44, 66, 58, 74, 62, 88, 70, 96, 84, 100];
 
 function Composer() {
+  const [text, setText] = useState('');
   return (
     <Card className="lg:col-span-7">
       <CardHeader><CardTitle className="flex items-center gap-2"><Sparkles className="size-4 text-primary" />What do you want to create today?</CardTitle></CardHeader>
       <CardContent className="flex flex-col gap-3">
-        <InputGroup>
-          <InputGroupTextarea aria-label="Description" placeholder="A 30-second product video with a warm tone…" rows={3} />
-          <InputGroupAddon align="block-end" className="justify-between">
-            <ToggleGroup defaultValue={['video']} size="sm" aria-label="Content type">
-              <ToggleGroupItem value="video"><Video />Video</ToggleGroupItem>
-              <ToggleGroupItem value="music"><Music />Music</ToggleGroupItem>
-              <ToggleGroupItem value="image"><Image />Image</ToggleGroupItem>
-            </ToggleGroup>
-            <span className="flex gap-1">
-              <InputGroupButton size="icon-sm" aria-label="Record audio"><Mic /></InputGroupButton>
-              <InputGroupButton size="icon-sm" variant="default" aria-label="Send" onClick={() => toast('This is an example, nothing was generated')}><ArrowUp /></InputGroupButton>
-            </span>
-          </InputGroupAddon>
-        </InputGroup>
+        <PromptInput
+          placeholder="A 30-second product video with a warm tone…"
+          value={text}
+          onValueChange={setText}
+          onSubmit={() => { toast('This is an example, nothing was generated'); setText(''); }}
+          tools={
+            <div className="flex flex-1 items-center gap-1">
+              <ToggleGroup defaultValue={['video']} size="sm" aria-label="Content type">
+                <ToggleGroupItem value="video"><Video />Video</ToggleGroupItem>
+                <ToggleGroupItem value="music"><Music />Music</ToggleGroupItem>
+                <ToggleGroupItem value="image"><Image />Image</ToggleGroupItem>
+              </ToggleGroup>
+              <Button variant="ghost" size="icon" className="ml-auto text-muted-foreground" aria-label="Record audio"><Mic /></Button>
+            </div>
+          }
+        />
         <div className="flex flex-wrap gap-2">
-          {['Short film trailer', 'Lo-fi background music', 'Event poster'].map((s) => <Button key={s} variant="outline" size="sm">{s}</Button>)}
+          {['Short film trailer', 'Lo-fi background music', 'Event poster'].map((s) => <Button key={s} variant="outline" size="sm" onClick={() => setText(s)}>{s}</Button>)}
         </div>
       </CardContent>
     </Card>

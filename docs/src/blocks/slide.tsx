@@ -103,7 +103,7 @@ export default function KamiSlide() {
             />
             <div ref={stageRef} className="flex min-h-0 min-w-0 flex-1 overflow-auto bg-muted/40 p-4">
               {/* 100% fits the frame width. */}
-              <div className="m-auto shrink-0 shadow-lg" style={{ width: Math.min(stage.width, (stage.height * 16) / 9) * zoom }}>
+              <div className="m-auto shrink-0 " style={{ width: Math.min(stage.width, (stage.height * 16) / 9) * zoom }}>
                 {draw(active)}
               </div>
             </div>

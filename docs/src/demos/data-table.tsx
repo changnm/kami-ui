@@ -1,18 +1,22 @@
 import { Badge, DataTable } from '@nmeowt/kami-ui';
 
-const ROWS = ['Alice', 'Ben', 'Chloe', 'David', 'Emma', 'Frank', 'Grace', 'Henry', 'Ivy'].map((name, i) => ({ id: String(i), name, plan: i % 3 ? 'Basic' : 'Standard', usage: (i * 137) % 900 }));
+const ROWS = [
+  ['Tết campaign teaser', 'Video', 160], ['Q4 sales review', 'Slide', 45], ['Coffee shop jingle', 'Music', 30],
+  ['Onboarding deck', 'Slide', 60], ['Product unboxing', 'Video', 220], ['Lo-fi study loop', 'Music', 25],
+  ['Investor update', 'Slide', 55], ['Summer sale reel', 'Video', 140],
+].map(([title, kind, points], i) => ({ id: String(i), title: title as string, kind: kind as string, points: points as number }));
 
 export default function Demo() {
   return (
     <DataTable
       rows={ROWS}
       rowKey={(r) => r.id}
-      pageSize={4}
+      pageSize={5}
       searchable
       columns={[
-        { key: 'name', title: 'Name', sortable: true },
-        { key: 'plan', title: 'Plan', render: (r) => <Badge variant="secondary">{r.plan}</Badge> },
-        { key: 'usage', title: 'Usage', sortable: true },
+        { key: 'title', title: 'Project', sortable: true },
+        { key: 'kind', title: 'Type', render: (r) => <Badge variant="secondary">{r.kind}</Badge> },
+        { key: 'points', title: 'Points', sortable: true },
       ]}
     />
   );

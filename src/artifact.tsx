@@ -40,7 +40,7 @@ export function ArtifactCard({ artifact, active, onOpen }: { artifact: Artifact;
       </span>
       {/* Tờ giấy nghiêng hiện vài dòng đầu của nội dung. */}
       <span aria-hidden="true" className="relative mr-5 w-24 shrink-0">
-        <span className="absolute inset-x-0 top-4 h-24 rotate-6 overflow-hidden rounded-lg bg-foreground p-2 font-mono text-[0.35rem] leading-tight break-all whitespace-pre-wrap text-background shadow-md transition-transform duration-300 group-hover/artifact:scale-105 group-hover/artifact:rotate-3">
+        <span className="absolute inset-x-0 top-4 h-24 rotate-6 overflow-hidden rounded-lg bg-foreground p-2 font-mono text-[0.35rem] leading-tight break-all whitespace-pre-wrap text-background transition-transform duration-300 group-hover/artifact:scale-105 group-hover/artifact:rotate-3">
           {artifact.content.slice(0, 260)}
         </span>
       </span>

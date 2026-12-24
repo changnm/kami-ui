@@ -1,11 +1,11 @@
 import { Button, ButtonGroup } from '@nmeowt/kami-ui';
+import { ChevronDown, Download } from 'lucide-react';
 
 export default function Demo() {
   return (
     <ButtonGroup>
-      <Button variant="outline">Day</Button>
-      <Button variant="outline">Week</Button>
-      <Button variant="outline">Month</Button>
+      <Button variant="outline"><Download />Export PPTX</Button>
+      <Button variant="outline" size="icon" className="size-10" aria-label="Other formats"><ChevronDown /></Button>
     </ButtonGroup>
   );
 }

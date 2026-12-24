@@ -60,7 +60,7 @@ export function AudioPlayer({ src, title, subtitle, downloadable, variant = "pan
   const failed = status === "error"
   const label = failed ? m.retry : status === "playing" ? m.pause : m.play
   const play = (
-    <Button size={compact ? "icon" : "icon-lg"} aria-label={label} onClick={toggle} className={cn("shrink-0 rounded-full shadow-[0_8px_20px_-8px] shadow-brand/70 active:scale-95", !compact && "size-12")}>
+    <Button size={compact ? "icon" : "icon-lg"} aria-label={label} onClick={toggle} className={cn("shrink-0 rounded-full active:scale-95", !compact && "size-12")}>
       {failed ? <TriangleAlertIcon /> : status === "loading" ? <Spinner /> : status === "playing" ? <PauseIcon className="fill-current" /> : <PlayIcon className="translate-x-px fill-current" />}
     </Button>
   )

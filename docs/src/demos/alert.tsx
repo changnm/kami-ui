@@ -1,12 +1,12 @@
 import { Alert, AlertDescription, AlertTitle } from '@nmeowt/kami-ui';
-import { Info } from 'lucide-react';
+import { TriangleAlert } from 'lucide-react';
 
 export default function Demo() {
   return (
-    <Alert className="max-w-sm">
-      <Info />
-      <AlertTitle>Running low on storage</AlertTitle>
-      <AlertDescription>You have used 90%.</AlertDescription>
+    <Alert className="max-w-md">
+      <TriangleAlert />
+      <AlertTitle>120 points left</AlertTitle>
+      <AlertDescription>Enough for about 3 short videos. Your plan renews on 1 January.</AlertDescription>
     </Alert>
   );
 }

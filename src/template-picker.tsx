@@ -17,7 +17,7 @@ export function TemplatePicker({ templates, value, onValueChange, className }: {
       {templates.map((t) => (
         <Radio.Root key={t.id} value={t.id} aria-label={t.name} className="group/template focus-ring relative cursor-pointer overflow-hidden rounded-2xl border-2 bg-card text-left transition-colors hover:border-primary/50 data-checked:border-primary">
           <span aria-hidden inert className="pointer-events-none block">{t.cover}</span>
-          <Radio.Indicator className="absolute top-2 right-2 flex size-6 items-center justify-center rounded-full bg-primary text-primary-foreground shadow"><CheckIcon className="size-4" /></Radio.Indicator>
+          <Radio.Indicator className="absolute top-2 right-2 flex size-6 items-center justify-center rounded-full bg-primary text-primary-foreground "><CheckIcon className="size-4" /></Radio.Indicator>
           <span className="flex items-center gap-2 border-t px-3 py-2">
             <span className="min-w-0 flex-1">
               <span className="block truncate text-sm font-medium">{t.name}</span>

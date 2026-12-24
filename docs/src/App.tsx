@@ -4,8 +4,8 @@ import { Menu, Moon, Search, Sun } from 'lucide-react';
 import { useEffect, useState, useSyncExternalStore } from 'react';
 import { useDocsLocale, setLocale, useT } from './locale.ts';
 import { Flag } from './flags.tsx';
+import { Footer } from './footer.tsx';
 import { Logo } from './logo.tsx';
-import pkg from '../../package.json';
 import ChatApp from './blocks/chat.tsx';
 import { Blocks } from './pages/blocks.tsx';
 import { Components } from './pages/components.tsx';
@@ -61,7 +61,7 @@ export function App() {
 
   return (
     <div className="flex min-h-dvh flex-col">
-      <header className="sticky top-0 z-40 border-b border-border/60 bg-background/70 backdrop-blur-xl">
+      <header className="sticky top-0 z-40 border-b border-border/60 bg-background">
         <div className="mx-auto flex h-14 max-w-7xl items-center gap-2 px-4 md:px-8">
           <Sheet open={menu} onOpenChange={setMenu}>
             <SheetTrigger render={<Button variant="ghost" size="icon" className="md:hidden" aria-label={t('Open menu', 'Mở menu')} />}><Menu /></SheetTrigger>
@@ -107,7 +107,8 @@ export function App() {
 
       <main className="flex-1">{Page ? <Page /> : <DocsPage id={id} />}</main>
 
-      <footer className="border-t py-6 text-center text-muted-foreground">Kami UI {pkg.version} · {t('The KamiMind UI library', 'Thư viện giao diện của KamiMind')} · <a href={GITHUB} target="_blank" rel="noreferrer" className="focus-ring rounded-sm underline-offset-4 hover:underline">GitHub</a> · <a href={NPM} target="_blank" rel="noreferrer" className="focus-ring rounded-sm underline-offset-4 hover:underline">npm</a></footer>
+      {/* Docs pages put the footer in their content column, so it never pushes the sidebar. */}
+      {id in PAGES && <Footer />}
     </div>
   );
 }

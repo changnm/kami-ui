@@ -27,12 +27,12 @@ export function DeckCard({
 }) {
   const m = useMessages()
   return (
-    <article data-slot="deck-card" aria-busy={busy} className={cn("group/deck relative overflow-hidden rounded-2xl border bg-card transition-shadow hover:shadow-lg", className)}>
+    <article data-slot="deck-card" aria-busy={busy} className={cn("group/deck relative overflow-hidden rounded-2xl border bg-card transition-colors hover:border-foreground/25", className)}>
       <div aria-hidden inert className="flex aspect-video items-center justify-center overflow-hidden bg-muted text-muted-foreground">
         {cover ?? <PresentationIcon className="size-8" />}
       </div>
       {status && (
-        <Badge variant="secondary" className="absolute top-2 left-2 shadow-sm">
+        <Badge variant="secondary" className="absolute top-2 left-2 ">
           {status === "generating" && <Spinner />}
           {m.deckStatus[status]}
         </Badge>

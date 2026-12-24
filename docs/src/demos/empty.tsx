@@ -1,13 +1,15 @@
-import { Button, Empty, EmptyContent, EmptyDescription, EmptyHeader, EmptyTitle } from '@nmeowt/kami-ui';
+import { Button, Empty, EmptyContent, EmptyDescription, EmptyHeader, EmptyMedia, EmptyTitle } from '@nmeowt/kami-ui';
+import { Music, Plus } from 'lucide-react';
 
 export default function Demo() {
   return (
     <Empty>
       <EmptyHeader>
-        <EmptyTitle>No projects yet</EmptyTitle>
-        <EmptyDescription>Create your first project to get started.</EmptyDescription>
+        <EmptyMedia variant="icon"><Music /></EmptyMedia>
+        <EmptyTitle>No songs yet</EmptyTitle>
+        <EmptyDescription>Describe a mood or paste your lyrics, and your first song shows up here.</EmptyDescription>
       </EmptyHeader>
-      <EmptyContent><Button>Create project</Button></EmptyContent>
+      <EmptyContent><Button><Plus />Create a song</Button></EmptyContent>
     </Empty>
   );
 }

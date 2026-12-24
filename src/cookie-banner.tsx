@@ -21,7 +21,7 @@ export function CookieBanner({ children, onChoice, inline, className }: { childr
   }
   if (!visible) return null
   return (
-    <div role="region" aria-label="Cookie" className={cn("flex w-full max-w-2xl flex-col gap-3 rounded-3xl border bg-popover p-4 shadow-xl sm:flex-row sm:items-center", !inline && "fixed inset-x-4 bottom-4 z-50 mx-auto w-auto", className)}>
+    <div role="region" aria-label="Cookie" className={cn("flex w-full max-w-2xl flex-col gap-3 rounded-3xl border bg-popover p-4 sm:flex-row sm:items-center", !inline && "fixed inset-x-4 bottom-4 z-50 mx-auto w-auto", className)}>
       <p className="flex-1">{children ?? m.cookieText}</p>
       <div className="flex justify-end gap-2">
         <Button variant="outline" onClick={() => choose(false)}>{m.cookieEssential}</Button>

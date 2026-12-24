@@ -1,13 +1,13 @@
 import { Combobox, ComboboxContent, ComboboxEmpty, ComboboxInput, ComboboxItem, ComboboxList } from '@nmeowt/kami-ui';
 
-const CITIES = ['Hanoi', 'Da Nang', 'Ho Chi Minh City', 'Can Tho'];
+const CITIES = ['Hà Nội', 'TP. Hồ Chí Minh', 'Đà Nẵng', 'Hải Phòng', 'Cần Thơ', 'Huế', 'Khánh Hòa', 'Lâm Đồng'];
 
 export default function Demo() {
   return (
     <Combobox items={CITIES}>
-      <ComboboxInput placeholder="Select a city" className="w-56" />
+      <ComboboxInput placeholder="Province or city" className="w-64" />
       <ComboboxContent>
-        <ComboboxEmpty>No results.</ComboboxEmpty>
+        <ComboboxEmpty>No matching province.</ComboboxEmpty>
         <ComboboxList>{(city: string) => <ComboboxItem key={city} value={city}>{city}</ComboboxItem>}</ComboboxList>
       </ComboboxContent>
     </Combobox>
