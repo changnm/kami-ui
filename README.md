@@ -22,8 +22,8 @@
 ## Features
 
 - **Accessible primitives.** Keyboard, focus, overlays and screen reader support come from Base UI.
-- **One-variable theming.** Set `--brand` and the primary, ring and chart colors follow, in light and dark.
-- **Beyond the basics.** Chat UI, conversation history, artifacts, audio and video players, slide decks and motion effects.
+- **One-variable theming.** Set `--brand` and the primary, ring and chart colors follow, in light and dark. Themes can also be set per user at runtime.
+- **Beyond the basics.** Chat UI, conversation history, artifacts, file attachments and previews, rich text editing, drag and drop, audio and video players, slide decks and motion effects.
 - **Two languages.** Built-in text in English and Vietnamese.
 - **TypeScript and ESM.** Type declarations are included.
 - **Works with or without Tailwind.** Import the theme, or the prebuilt stylesheet.
@@ -129,10 +129,11 @@ export function ThemeSwitch() {
 | Group | Components |
 | --- | --- |
 | Actions | Button, ButtonGroup, Toggle, ToggleGroup, Toolbar |
-| Forms | Input, Textarea, Field, InputGroup, Label, NumberField, Select, Combobox, Checkbox, RadioGroup, Switch, Slider, ColorPicker, SegmentedControl, Calendar, Dropzone, OtpField, MultiSelect, DateRangePicker, ImageCropDialog |
+| Forms | Input, Textarea, Field, InputGroup, Label, NumberField, Select, Combobox, Checkbox, RadioGroup, Switch, Slider, ColorPicker, SegmentedControl, RichTextEditor, Calendar, Dropzone, OtpField, MultiSelect, DateRangePicker, ImageCropDialog |
 | Overlays | Dialog, AlertDialog, Sheet, Drawer, Popover, Tooltip, DropdownMenu, ContextMenu, Command, Toast, ConfirmDialog, SettingsDialog, UpdatePrompt |
 | Navigation | Tabs, Breadcrumb, Pagination, Sidebar, Accordion, Collapsible |
 | Display | Card, Badge, Avatar, Alert, Empty, Table, Chart, Carousel, Progress, Spinner, Skeleton, Separator, ScrollArea, Kbd, Panel, Stepper, ErrorState, InfoHint |
+| Files | FileItem, FileTypeIcon, AttachmentCard, ImagePreview, FilePreview |
 | Chat | PromptInput, ChatMessage, ChatMessages, ChatTools, Markdown, CodeBlock, Artifact |
 | Sidebar | ConversationList |
 | Effects | ShimmerText, TextLoop, NumberTicker, DecodeText, Reveal, ShineBorder, Marquee, SoundWave, StepFrame |
